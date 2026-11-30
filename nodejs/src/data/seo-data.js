@@ -53,6 +53,14 @@ export const LOCATIONS = [
     mapUrl: "https://maps.google.com/?q=ORL+Palwal+Clinic",
   },
   {
+    slug: "dhampur",
+    name: "Dhampur",
+    region: "Bijnor, UP",
+    clinicSlug: "dhampur",
+    nearbyAreas: ["Nagina", "Seohara", "Najibabad", "Bijnor"],
+    mapUrl: "https://maps.google.com/?q=RSM+Tiraha+Moradabad+Road+Dhampur+Uttar+Pradesh",
+  },
+  {
     slug: "delhi",
     name: "Delhi",
     region: "Delhi NCR",

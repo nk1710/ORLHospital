@@ -4,7 +4,7 @@ import PatientCareFinder from "@/components/home/components/PatientCareFinder/Pa
 
 export async function generateMetadata() {
   return {
-    title: "Best ENT Surgeon in Palwal, Haryana | ENT Specialist & Doctor",
+    title: "Best ENT Doctor in Palwal, Haryana | Dr. Dhirendra Singh Kushwah",
     description:
       "Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon in Palwal, Haryana. Expert care for sinus, ear, hearing, nose, throat and voice conditions at Asha Tower, New Sohna Road.",
     keywords: [
@@ -315,7 +315,7 @@ export default function PalwalLocationPage() {
             </span>
 
             <h1 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-              Best ENT Surgeon in Palwal, Haryana
+              Best ENT Doctor in Palwal, Haryana
             </h1>
 
             <p className="mt-6 text-lg md:text-xl leading-8 text-slate-300 max-w-3xl">

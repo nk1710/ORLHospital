@@ -1,4 +1,5 @@
 import { getAllBlogs } from "@/lib/blog";
+import { getAllValidPaths } from "@/lib/seo-utils";
 
 export default async function sitemap() {
   const baseUrl = "https://www.drdhirendrasinghkushwah.com";
@@ -103,12 +104,21 @@ export default async function sitemap() {
     console.error("Error generating blog sitemaps:", err);
   }
 
+  const programmaticRoutes = getAllValidPaths()
+    .filter((p) => !p.intent)
+    .map(({ location, problem }) => ({
+      url: `${baseUrl}/${location}/${problem}`,
+      priority: 0.8,
+      changeFrequency: "weekly",
+    }));
+
   const allUrls = [
     ...coreRoutes,
     ...locationRoutes,
     ...conditionRoutes,
     ...specialityRoutes,
     ...surgeryRoutes,
+    ...programmaticRoutes,
     ...blogRoutes,
   ];
 

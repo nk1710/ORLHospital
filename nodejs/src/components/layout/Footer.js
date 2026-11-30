@@ -195,10 +195,10 @@ export default async function Footer() {
           <strong className="block text-slate-200 mb-2 uppercase tracking-wider font-semibold">Our Branches:</strong>
           <ul className="space-y-1">
             <li><Link href="/location/jasola" className="hover:text-teal-300">Best ENT Doctor in Jasola (ORL Hospital)</Link></li>
-            <li><Link href="/location/cr-park" className="hover:text-teal-300">CR Park Clinic</Link></li>
-            <li><Link href="/location/arjun-nagar" className="hover:text-teal-300">Safdarjung Clinic</Link></li>
-            <li><Link href="/location/palwal" className="hover:text-teal-300">Palwal Center (Haryana)</Link></li>
-            <li><Link href="/location/dhampur" className="hover:text-teal-300">Dhampur Hospital (UP)</Link></li>
+            <li><Link href="/location/cr-park" className="hover:text-teal-300">Best ENT Doctor in CR Park</Link></li>
+            <li><Link href="/location/arjun-nagar" className="hover:text-teal-300">Best ENT Doctor in Arjun Nagar (Safdarjung)</Link></li>
+            <li><Link href="/location/palwal" className="hover:text-teal-300">Best ENT Doctor in Palwal (Haryana)</Link></li>
+            <li><Link href="/location/dhampur" className="hover:text-teal-300">Best ENT Doctor in Dhampur (UP)</Link></li>
           </ul>
         </div>
 

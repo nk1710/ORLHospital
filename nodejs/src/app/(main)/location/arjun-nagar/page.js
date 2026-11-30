@@ -73,7 +73,7 @@ const AddressOne = () => (
 export async function generateMetadata() {
   return {
     title:
-      "Best ENT Doctor & Surgeon in Safdarjung Enclave, South Delhi | Near Me | Dr. Dhirendra Singh Kushwah",
+      "Best ENT Doctor in Arjun Nagar, Safdarjung | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah, top-rated ENT specialist & surgeon near you in Safdarjung Enclave & Arjun Nagar, South Delhi. 25+ yrs experience.",
@@ -563,7 +563,7 @@ export default async function ArjunNagarPage() {
             </span>
 
             <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-              Best ENT Surgeon in Arjun Nagar, Safdarjung Enclave
+              Best ENT Doctor in Arjun Nagar, Safdarjung Enclave
             </h1>
 
             <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">

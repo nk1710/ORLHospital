@@ -71,7 +71,7 @@ const AddressOne = () => (
 export async function generateMetadata() {
   return {
     title:
-      "Best ENT Doctor & Surgeon in CR Park, South Delhi | Near Me | Dr. Dhirendra Singh Kushwah",
+      "Best ENT Doctor in CR Park, South Delhi | Dr. Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah, top-rated ENT specialist & surgeon near you in CR Park, Chittaranjan Park, Greater Kailash & Kalkaji, South Delhi. 25+ yrs experience.",
@@ -551,7 +551,7 @@ export default async function CRParkPage() {
             </span>
 
             <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-              Best ENT Surgeon in CR Park, South Delhi
+              Best ENT Doctor in CR Park, South Delhi
             </h1>
 
             <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">

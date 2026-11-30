@@ -416,28 +416,28 @@ const Navbar = () => {
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    CR Park &mdash; Clinic Center
+                    CR Park &mdash; Best ENT Doctor &amp; Clinic
                   </Link>
                   <Link
                     href="/location/arjun-nagar"
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    Arjun Nagar &mdash; Safdarjung Clinic
+                    Arjun Nagar &mdash; Best ENT Doctor (Safdarjung)
                   </Link>
                   <Link
                     href="/location/palwal"
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    Palwal &mdash; Hospital Center
+                    Palwal &mdash; Best ENT Doctor &amp; Hospital
                   </Link>
                   <Link
                     href="/location/dhampur"
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    Dhampur &mdash; Regional Hospital
+                    Dhampur &mdash; Best ENT Doctor &amp; Hospital
                   </Link>
                   <Link
                     href="/our-branches"
@@ -648,16 +648,16 @@ const Navbar = () => {
                     Jasola &mdash; Best ENT Doctor &amp; Hospital
                   </Link>
                   <Link href="/location/cr-park" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    CR Park &mdash; Clinic Center
+                    CR Park &mdash; Best ENT Doctor &amp; Clinic
                   </Link>
                   <Link href="/location/arjun-nagar" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Arjun Nagar &mdash; Safdarjung Clinic
+                    Arjun Nagar &mdash; Best ENT Doctor (Safdarjung)
                   </Link>
                   <Link href="/location/palwal" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Palwal &mdash; Hospital Center
+                    Palwal &mdash; Best ENT Doctor &amp; Hospital
                   </Link>
                   <Link href="/location/dhampur" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Dhampur &mdash; Regional Hospital
+                    Dhampur &mdash; Best ENT Doctor &amp; Hospital
                   </Link>
                 </div>
               )}

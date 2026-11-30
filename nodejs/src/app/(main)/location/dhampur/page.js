@@ -4,7 +4,7 @@ import PatientCareFinder from "@/components/home/components/PatientCareFinder/Pa
 
 export async function generateMetadata() {
   return {
-    title: "Best ENT Surgeon in Dhampur, UP | ENT Specialist & Doctor",
+    title: "Best ENT Doctor in Dhampur, UP | Dr. Dhirendra Singh Kushwah",
     description:
       "Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon near RSM Tiraha, Muradabad Road, Dhampur. Expert care for sinus, ear, hearing, nose, throat and vertigo conditions.",
     keywords: [
@@ -341,7 +341,7 @@ export default async function DhampurLocationPage() {
             </span>
 
             <h1 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-              Best ENT Surgeon in Dhampur, Uttar Pradesh
+              Best ENT Doctor in Dhampur, Uttar Pradesh
             </h1>
 
             <p className="mt-6 text-lg md:text-xl leading-8 text-slate-300 max-w-3xl">
