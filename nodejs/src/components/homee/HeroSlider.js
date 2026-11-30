@@ -10,7 +10,7 @@ const slidesData = [
     tag: "ENT Excellence · 25+ Yrs Experience",
     title: "Best ENT Specialist & Surgeon in Delhi",
     desc: "Advanced diagnosis and compassionate surgical care for ear, nose, throat, head & neck disorders. Trusted by 50,000+ patients.",
-    img: "/images/banner/dr-kushwah-banner.png",
+    img: "/images/dr-kushwah-banner.webp",
     alt: "Dr. (Prof.) Dhirendra Singh Kushwah - Best ENT Specialist and Surgeon in Delhi"
   },
   {
@@ -18,7 +18,7 @@ const slidesData = [
     tag: "Painless Rhinoplasty & Septoplasty",
     title: "Pioneer in Packless Sinus & Nose Surgery",
     desc: "Advanced minimally invasive and endoscopic procedures with fastest recovery. No painful nasal packing required.",
-    img: "/images/banner/breathe-banner.png",
+    img: "/images/breathe-banner.webp",
     alt: "Minimally Invasive Packless Sinus and Septoplasty Surgery Delhi"
   },
   {
@@ -26,7 +26,7 @@ const slidesData = [
     tag: "Bionic Hearing & Microsurgery",
     title: "Advanced Hearing & Cochlear Implant Center",
     desc: "Restoring sound for children and adults. Stitchless tympanoplasty, stapedotomy, and advanced cochlear implantation.",
-    img: "/images/banner/throat-banner.png",
+    img: "/images/throat-banner.webp",
     alt: "Advanced Hearing Restoration and Cochlear Implants Center Delhi"
   },
   {
@@ -34,7 +34,7 @@ const slidesData = [
     tag: "Specialized Voice & Airway Clinic",
     title: "Comprehensive Voice & Swallowing Care",
     desc: "High-precision laryngology, coblation tonsillectomy, and sleep apnea (OSA) solutions for lasting relief.",
-    img: "/images/banner/hearing-banner.png",
+    img: "/images/hearing-banner.webp",
     alt: "Voice and Swallowing Disorder Clinic South Delhi"
   }
 ];
@@ -212,6 +212,8 @@ export default function HeroSlider() {
         <img
           src={currentSlide.img}
           alt={currentSlide.alt}
+          fetchPriority={currentIndex === 0 ? "high" : "auto"}
+          decoding="async"
           className={`bg-image ${isLeaving ? "leaving" : ""} ${isEntering ? "entering" : ""}`}
         />
 
