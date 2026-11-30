@@ -35,8 +35,6 @@ const About = () => (
     id="about"
     className="about-hospital-section section-pad py-16 bg-white"
     aria-labelledby="about-h2"
-    itemScope
-    itemType="https://schema.org/Physician"
   >
     <div className="inner max-w-7xl mx-auto px-4 sm:px-6">
       <div className="about-grid grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -56,12 +54,12 @@ const About = () => (
               />
               <div className="doctor-experience-ribbon absolute bottom-3 left-3 bg-teal-800/95 backdrop-blur-xs text-white px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl shadow-lg flex items-center gap-2">
                 <span className="ribbon-num text-xl sm:text-2xl font-black">25+</span>
-                <span className="ribbon-text text-[10px] sm:text-xs font-semibold leading-tight">Years Surgical<br />Experience</span>
+                <span className="ribbon-text text-xs font-semibold leading-tight">Years Surgical<br />Experience</span>
               </div>
             </div>
 
             <div className="doctor-quick-info mt-4 pt-3 border-t border-slate-200/60">
-              <p className="m-0 text-slate-900 font-bold text-lg" itemProp="name">
+              <p className="m-0 text-slate-900 font-bold text-lg">
                 Dr. (Prof.) Dhirendra Singh Kushwah
               </p>
               <p className="text-teal-800 text-xs font-semibold m-0 mt-0.5">

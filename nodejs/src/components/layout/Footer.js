@@ -36,49 +36,54 @@ export default async function Footer() {
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider hidden lg:inline-block">
               Connect Online:
             </span>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2.5">
               <a
                 aria-label="Facebook"
+                title="Facebook Page"
                 href="https://www.facebook.com/people/Dr-Dhirendra-Singh-Kushwah/61560817359879/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
+                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
               >
                 <Facebook size={16} />
               </a>
               <a
                 aria-label="Instagram"
+                title="Instagram"
                 href="https://www.instagram.com/dr.dhirendrasinghkushwah"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-pink-400 hover:bg-slate-800 transition-colors"
+                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-pink-400 hover:bg-slate-800 transition-colors"
               >
                 <Instagram size={16} />
               </a>
               <a
                 aria-label="YouTube"
+                title="YouTube Channel"
                 href="https://www.youtube.com/@dr.dhirendrasingh"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-red-500 hover:bg-slate-800 transition-colors"
+                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-red-500 hover:bg-slate-800 transition-colors"
               >
                 <Youtube size={16} />
               </a>
               <a
                 aria-label="LinkedIn"
+                title="LinkedIn"
                 href="https://www.linkedin.com/in/dr-prof-dhirendra-singh-kushwah-87735a321/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-blue-400 hover:bg-slate-800 transition-colors"
+                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-blue-400 hover:bg-slate-800 transition-colors"
               >
                 <Linkedin size={16} />
               </a>
               <a
                 aria-label="X"
+                title="X (Twitter)"
                 href="https://x.com/DrDhirendraENT"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
+                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
               >
                 <X size={16} />
               </a>

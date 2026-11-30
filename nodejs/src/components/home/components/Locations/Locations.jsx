@@ -101,8 +101,6 @@ const Locations = () => (
             key={loc.id}
             id={loc.id}
             className="hospital-loc-card bg-white rounded-2xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between"
-            itemScope
-            itemType="https://schema.org/MedicalClinic"
           >
             <div>
               <div className="loc-card-top flex items-center justify-between mb-3">
@@ -114,7 +112,7 @@ const Locations = () => (
                 </span>
               </div>
 
-              <h3 className="loc-title text-xl font-bold text-slate-900 mb-4" itemProp="name">
+              <h3 className="loc-title text-xl font-bold text-slate-900 mb-4">
                 <Link href={loc.pageUrl} className="hover:text-teal-700 transition-colors">
                   {loc.title}
                 </Link>
@@ -123,7 +121,7 @@ const Locations = () => (
               <div className="loc-card-body space-y-3 text-sm text-slate-600 mb-6">
                 <div className="loc-row flex items-start gap-2.5">
                   <MapPin size={17} className="text-teal-600 shrink-0 mt-0.5" aria-hidden="true" />
-                  <div itemProp="address">
+                  <div>
                     <strong className="block text-slate-900 font-semibold">Address</strong>
                     <span className="text-slate-600">{loc.address}</span>
                   </div>

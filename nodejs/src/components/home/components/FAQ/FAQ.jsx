@@ -79,8 +79,6 @@ const FAQ = () => {
       id="faq"
       className="faq-section section-pad py-16 bg-white"
       aria-labelledby="faq-h2"
-      itemScope
-      itemType="https://schema.org/FAQPage"
     >
       <div className="inner max-w-5xl mx-auto px-4 sm:px-6">
         
@@ -108,9 +106,6 @@ const FAQ = () => {
                     ? 'border-teal-300 bg-teal-50/30 shadow-xs'
                     : 'border-slate-200/80 bg-white hover:border-slate-300'
                 }`}
-                itemScope
-                itemProp="mainEntity"
-                itemType="https://schema.org/Question"
               >
                 <button
                   type="button"
@@ -126,7 +121,7 @@ const FAQ = () => {
                       <span className="block text-xs font-bold uppercase tracking-wider text-teal-800 mb-0.5">
                         {faq.category}
                       </span>
-                      <h3 className="faq-question-title text-base sm:text-lg font-bold text-slate-900" itemProp="name">
+                      <h3 className="faq-question-title text-base sm:text-lg font-bold text-slate-900">
                         {faq.q}
                       </h3>
                     </div>
@@ -140,11 +135,8 @@ const FAQ = () => {
                 {isOpen && (
                   <div
                     className="faq-answer-wrap px-5 pb-5 pt-1 text-slate-600 text-sm leading-relaxed border-t border-teal-100/60"
-                    itemScope
-                    itemProp="acceptedAnswer"
-                    itemType="https://schema.org/Answer"
                   >
-                    <div itemProp="text">
+                    <div>
                       <p>{faq.a}</p>
                     </div>
                   </div>

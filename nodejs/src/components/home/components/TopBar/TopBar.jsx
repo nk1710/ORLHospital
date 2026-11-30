@@ -27,7 +27,7 @@ const TopBar = () => (
           <span>Mon &ndash; Sat: 9:00 AM &ndash; 9:00 PM</span>
         </div>
 
-        <div className="flex items-center gap-1.5 text-emerald-400 font-medium text-[11px] sm:text-xs shrink-0">
+        <div className="flex items-center gap-1.5 text-emerald-400 font-medium text-xs shrink-0">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
           <span className="hidden xs:inline">Same-Day OPD Available</span>
           <span className="xs:hidden">OPD Open</span>
@@ -35,15 +35,15 @@ const TopBar = () => (
       </div>
 
       {/* Social Profiles */}
-      <div className="flex items-center gap-2 sm:gap-3 text-slate-400 shrink-0">
+      <div className="flex items-center gap-1.5 sm:gap-2 text-slate-400 shrink-0">
         <a
           aria-label="Facebook Profile"
           href="https://www.facebook.com/people/Dr-Dhirendra-Singh-Kushwah/61560817359879/"
           target="_blank"
           rel="noopener noreferrer"
-          className="hover:text-blue-400 transition-colors p-0.5"
+          className="hover:text-blue-400 transition-colors p-1.5"
         >
-          <Facebook size={13} />
+          <Facebook size={14} />
         </a>
 
         <a
@@ -51,9 +51,9 @@ const TopBar = () => (
           href="https://www.instagram.com/dr.dhirendrasinghkushwah"
           target="_blank"
           rel="noopener noreferrer"
-          className="hover:text-pink-400 transition-colors p-0.5"
+          className="hover:text-pink-400 transition-colors p-1.5"
         >
-          <Instagram size={13} />
+          <Instagram size={14} />
         </a>
 
         <a
@@ -61,9 +61,9 @@ const TopBar = () => (
           href="https://www.youtube.com/@dr.dhirendrasingh"
           target="_blank"
           rel="noopener noreferrer"
-          className="hover:text-red-500 transition-colors p-0.5"
+          className="hover:text-red-500 transition-colors p-1.5"
         >
-          <Youtube size={13} />
+          <Youtube size={14} />
         </a>
 
         <a
@@ -71,9 +71,9 @@ const TopBar = () => (
           href="https://www.linkedin.com/in/dr-prof-dhirendra-singh-kushwah-87735a321/"
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden sm:inline-flex hover:text-blue-400 transition-colors p-0.5"
+          className="hidden sm:inline-flex hover:text-blue-400 transition-colors p-1.5"
         >
-          <Linkedin size={13} />
+          <Linkedin size={14} />
         </a>
 
         <a
@@ -81,9 +81,9 @@ const TopBar = () => (
           href="https://x.com/DrDhirendraENT"
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden sm:inline-flex hover:text-white transition-colors p-0.5"
+          className="hidden sm:inline-flex hover:text-white transition-colors p-1.5"
         >
-          <X size={13} />
+          <X size={14} />
         </a>
       </div>
 

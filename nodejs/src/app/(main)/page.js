@@ -39,7 +39,7 @@ export async function generateMetadata() {
   return {
     title: "Dr. Dhirendra Singh Kushwah | Best ENT Doctor in South Delhi",
     description:
-      "Consult Dr. (Prof.) Dhirendra Singh Kushwah, top ENT surgeon in South Delhi & Jasola Vihar. 25+ yrs expertise in sinus, stitchless ear surgery & hearing care.",
+      "Consult Dr. Dhirendra Singh Kushwah, top ENT specialist in South Delhi & Jasola. 25+ yrs expertise in sinus, ear & hearing care.",
     keywords: [
       "best ent doctor near me",
       "best ent doctor in south delhi",
@@ -75,7 +75,11 @@ export async function generateMetadata() {
     language: "English",
     revisitAfter: "1 days",
     alternates: {
-      canonical: "https://www.drdhirendrasinghkushwah.com/"
+      canonical: "https://www.drdhirendrasinghkushwah.com/",
+      languages: {
+        "en-IN": "https://www.drdhirendrasinghkushwah.com/",
+        "x-default": "https://www.drdhirendrasinghkushwah.com/",
+      },
     },
     openGraph: {
       title: "Best ENT Specialist in Delhi | Dr. Dhirendra Singh Kushwah",
@@ -145,13 +149,6 @@ export default async function Home() {
 
           }
 
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "bestRating": "5",
-          "ratingCount": "725",
-          "reviewAspect": "patient satisfaction"
         },
         "knowsAbout": [
           "Best ENT Specialist in Delhi",
@@ -230,10 +227,12 @@ export default async function Home() {
         "url": "https://www.drdhirendrasinghkushwah.com/",
         "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
         "telephone": "+91-9311449825",
-        "priceRange": "₹₹₹",
         "sameAs": [
           "https://www.facebook.com/people/Dr-Dhirendra-Singh-Kushwah/61560817359879/",
-          "https://www.instagram.com/dr.dhirendrasinghkushwah"
+          "https://www.instagram.com/dr.dhirendrasinghkushwah",
+          "https://www.youtube.com/@dr.dhirendrasingh",
+          "https://www.linkedin.com/in/dr-prof-dhirendra-singh-kushwah-87735a321/",
+          "https://x.com/DrDhirendraENT"
         ],
         "areaServed": [
           { "@type": "City", "name": "Delhi" },
@@ -319,6 +318,9 @@ export default async function Home() {
         "@type": "MedicalClinic",
         "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-crpark",
         "name": "Dr Dhirendra Singh Kushwah ENT Clinic - CR Park",
+        "url": "https://www.drdhirendrasinghkushwah.com/location/cr-park",
+        "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
+        "priceRange": "₹₹",
         "telephone": "+91-9311449825",
         "address": {
           "@type": "PostalAddress",
@@ -345,6 +347,7 @@ export default async function Home() {
         "@type": "MedicalClinic",
         "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-jasola",
         "name": "Dr Dhirendra Singh Kushwah ENT Clinic - Jasola",
+        "url": "https://www.drdhirendrasinghkushwah.com/location/jasola",
         "telephone": "+91-9311449825",
         "priceRange": "₹₹",
         "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
@@ -352,8 +355,7 @@ export default async function Home() {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
           "bestRating": "5",
-          "ratingCount": "725",
-          "reviewCount": "725"
+          "ratingCount": "725"
         },
         "address": {
           "@type": "PostalAddress",
@@ -380,6 +382,9 @@ export default async function Home() {
         "@type": "MedicalClinic",
         "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-arjun",
         "name": "Dr Dhirendra Singh Kushwah ENT Clinic - Arjun Nagar",
+        "url": "https://www.drdhirendrasinghkushwah.com/location/arjun-nagar",
+        "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
+        "priceRange": "₹₹",
         "telephone": "+91-9311449825",
         "address": {
           "@type": "PostalAddress",
@@ -400,6 +405,9 @@ export default async function Home() {
         "@type": "MedicalClinic",
         "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-dhampur",
         "name": "Dr Dhirendra Singh Kushwah ENT Clinic - Dhampur",
+        "url": "https://www.drdhirendrasinghkushwah.com/location/dhampur",
+        "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
+        "priceRange": "₹₹",
         "telephone": "+91-9311449825",
         "address": {
           "@type": "PostalAddress",
@@ -420,6 +428,9 @@ export default async function Home() {
         "@type": "MedicalClinic",
         "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-palwal",
         "name": "Dr Dhirendra Singh Kushwah ENT Clinic - Palwal",
+        "url": "https://www.drdhirendrasinghkushwah.com/location/palwal",
+        "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
+        "priceRange": "₹₹",
         "telephone": "+91-9311449825",
         "address": {
           "@type": "PostalAddress",
@@ -440,12 +451,13 @@ export default async function Home() {
         "@type": "BreadcrumbList",
         "@id": "https://www.drdhirendrasinghkushwah.com/#breadcrumbs",
         "itemListElement": [
-          { "@type": "ListItem", "position": 2, "name": "Book Appointment", "item": "https://www.drdhirendrasinghkushwah.com/contact.html" },
-          { "@type": "ListItem", "position": 4, "name": "Best Septoplasty (Pain free pack less septoplasty) Surgery In Delhi", "item": "https://www.drdhirendrasinghkushwah.com/septoplasty.html" },
-          { "@type": "ListItem", "position": 5, "name": "Cochlear and Hearing Implants Available in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/cochlear-hearing.html" },
-          { "@type": "ListItem", "position": 6, "name": "Children (Paediatric) ENT Doctors In Delhi", "item": "https://www.drdhirendrasinghkushwah.com/diagnchildern.html" },
-          { "@type": "ListItem", "position": 7, "name": "Stapedotomy Surgery In Delhi, India", "item": "https://www.drdhirendrasinghkushwah.com/stapedo.html" },
-          { "@type": "ListItem", "position": 8, "name": "Voice And Throat (Laryngology) Surgery In Delhi", "item": "https://www.drdhirendrasinghkushwah.com/voice-throat.html" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.drdhirendrasinghkushwah.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Book Appointment", "item": "https://www.drdhirendrasinghkushwah.com/contact" },
+          { "@type": "ListItem", "position": 3, "name": "Best Septoplasty (Pain-Free Packless) Surgery in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/septoplasty" },
+          { "@type": "ListItem", "position": 4, "name": "Cochlear and Hearing Implants in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/cochlear-hearing-implants" },
+          { "@type": "ListItem", "position": 5, "name": "Pediatric ENT Doctors in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/pediatric-ent" },
+          { "@type": "ListItem", "position": 6, "name": "Stapedotomy Surgery in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/stapedotomy-surgery" },
+          { "@type": "ListItem", "position": 7, "name": "Voice and Throat (Laryngology) Surgery in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/laryngology" }
         ]
       },
 
@@ -458,6 +470,14 @@ export default async function Home() {
         "priceRange": "₹₹",
         "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
         "medicalSpecialty": "Otolaryngologic",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plot No. 89, Pocket-1, Near Living Style Mall, Jasola Vihar",
+          "addressLocality": "New Delhi",
+          "addressRegion": "Delhi",
+          "postalCode": "110025",
+          "addressCountry": "IN"
+        },
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
@@ -465,25 +485,97 @@ export default async function Home() {
           "ratingCount": "725"
         },
         "department": [
+          { "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-jasola" },
+          { "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-crpark" },
+          { "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-arjun" },
+          { "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-palwal" },
+          { "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-dhampur" }
+        ]
+      },
+
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.drdhirendrasinghkushwah.com/#faq",
+        "mainEntity": [
           {
-            "@type": "MedicalClinic",
-            "name": "Ear & Hearing Institute (Otology)"
+            "@type": "Question",
+            "name": "Who is the best ENT Specialist in Delhi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dr. (Prof.) Dhirendra Singh Kushwah is widely regarded as one of the best ENT Specialists and ENT Surgeons in Delhi, with over 25 years of experience in Otorhinolaryngology. He holds an MBBS (Jiwaji University, 1999) and MS in Otorhinolaryngology (Rani Durgawati University, 2005). He consults across South Delhi (Jasola Vihar, CR Park, and Safdarjung Enclave / Arjun Nagar)."
+            }
           },
           {
-            "@type": "MedicalClinic",
-            "name": "Rhinology & Sinus Care Center"
+            "@type": "Question",
+            "name": "What are the qualifications of Dr. (Prof.) Dhirendra Singh Kushwah?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dr. (Prof.) Dhirendra Singh Kushwah is a Senior ENT Specialist and Head-Neck Surgeon based in South Delhi with 25+ years of clinical and operative experience. He specializes in stitchless ear surgeries, pain-free packless septoplasty, cochlear implants, anterior skull base surgery, FESS sinus surgery, paediatric ENT, and vertigo management. Contact: +91-9311449825."
+            }
           },
           {
-            "@type": "MedicalClinic",
-            "name": "Vertigo & Neuro-Otology Center"
+            "@type": "Question",
+            "name": "What is Tympanoplasty and how is stitchless eardrum repair performed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tympanoplasty is a precision microsurgical procedure to repair a perforated eardrum caused by chronic ear infections (CSOM) or trauma. When the delicate middle ear bones are also eroded, ossiculoplasty is performed simultaneously. Dr. (Prof.) Dhirendra Singh Kushwah performs stitchless tympanoplasty with minimal downtime and high graft success rates."
+            }
           },
           {
-            "@type": "MedicalClinic",
-            "name": "Cochlear Implant & Bionic Hearing Unit"
+            "@type": "Question",
+            "name": "What is the pain-free packless Septoplasty technique?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dr. (Prof.) Dhirendra Singh Kushwah utilizes a specialized packless technique for correcting a deviated nasal septum (DNS). Unlike traditional procedures, this technique completely eliminates painful nasal packing after surgery — resulting in minimal discomfort, immediate normal nasal breathing, and rapid recovery within 3 to 5 days."
+            }
           },
           {
-            "@type": "MedicalClinic",
-            "name": "Paediatric ENT Clinic"
+            "@type": "Question",
+            "name": "Is Dr. (Prof.) Dhirendra Singh Kushwah a cochlear implant surgeon in Delhi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Dr. (Prof.) Dhirendra Singh Kushwah is among Delhi’s premier cochlear implant surgeons with over two decades of otologic surgery experience. He performs cochlear implantation for both children with congenital sensorineural hearing loss and adults with profound progressive deafness."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are vertigo and dizziness diagnosed and treated?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vertigo is commonly triggered by inner-ear balance disorders such as BPPV, Meniere’s disease, vestibular neuritis, or labyrinthitis. Dr. Kushwah conducts systematic vestibular testing followed by targeted particle repositioning (Epley manoeuvre) and clinical balance therapy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Dr. Kushwah treat ENT conditions in infants and children?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Dr. Kushwah provides comprehensive Paediatric ENT care across Delhi NCR for glue ear, recurrent tonsillitis, adenoid hypertrophy, congenital hearing loss, paediatric sleep apnea, and noisy breathing (laryngomalacia)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where are the hospital and clinic branches located in Delhi NCR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dr. Kushwah operates across 5 centers: Jasola Vihar (South Delhi), CR Park Clinic, Arjun Nagar / Safdarjung Enclave Clinic, Palwal Center (Haryana), and Dhampur Center (Western UP). Helpline: +91-9311449825."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I book an in-person OPD consultation or video call?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can book directly by calling or sending a WhatsApp to +91-9311449825, submitting the online appointment form on this website, or visiting the nearest hospital center desk. Same-day emergency consultations and verified video teleconsultations are readily available."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the hospital provide cashless mediclaim for ENT surgeries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All surgical procedures performed by Dr. Kushwah at hospital centers (such as Tympanoplasty, Mastoidectomy, Septoplasty, FESS, Coblation Tonsillectomy, and Cochlear Implants) support cashless insurance claims and reimbursement across major TPAs and private health insurance providers."
+            }
           }
         ]
       }
@@ -500,7 +592,7 @@ export default async function Home() {
 
       {/* Semantic H1 for Search Engines & Accessibility */}
       <h1 className="sr-only">
-        Dr. (Prof.) Dhirendra Singh Kushwah — Best ENT Doctor &amp; Surgeon in Jasola &amp; South Delhi
+        Dr. Dhirendra Singh Kushwah — Best ENT Doctor in South Delhi
       </h1>
 
       {/* 1. Hero Showcase */}
