@@ -14,5 +14,5 @@ export async function logoutAction() {
 
   clearSession();
 
-  redirect("/login");
+  redirect("/auth/login");
 }

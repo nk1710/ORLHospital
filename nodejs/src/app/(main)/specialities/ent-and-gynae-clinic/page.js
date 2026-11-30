@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 export async function generateMetadata() {
-  const url = "https://www.drdhirendrasinghkushwah.com/ent-and-gyane-clinic"
+  const url = "https://www.drdhirendrasinghkushwah.com/specialities/ent-and-gynae-clinic"
 
   return {
     title:

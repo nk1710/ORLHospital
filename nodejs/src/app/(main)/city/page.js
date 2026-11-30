@@ -40,9 +40,9 @@ export default function Page() {
       {/* Internal Links */}
       <h2>Explore Treatments</h2>
       <ul>
-        <li><a href="/treatment/sinus-treatment-delhi">Sinus Treatment</a></li>
-        <li><a href="/treatment/hearing-loss-treatment-delhi">Hearing Loss Treatment</a></li>
-        <li><a href="/surgery/cochlear-implant-delhi">Cochlear Implant Surgery</a></li>
+        <li><a href="/conditions/sinusitis">Sinus Treatment</a></li>
+        <li><a href="/conditions/hearingloss">Hearing Loss Treatment</a></li>
+        <li><a href="/specialities/cochlear-hearing-implants">Cochlear Implant Surgery</a></li>
       </ul>
 
       {/* FAQ */}

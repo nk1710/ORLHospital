@@ -31,8 +31,8 @@ export default function Page() {
       {/* Internal Links */}
       <h2>Related Pages</h2>
       <ul>
-        <li><a href="/treatment/ear-infection-treatment-delhi">Ear Infection Treatment</a></li>
-        <li><a href="/ent-specialist-delhi">ENT Specialist</a></li>
+        <li><a href="/conditions/ear-infections">Ear Infection Treatment</a></li>
+        <li><a href="/about/drdhirendrasinghkushwah">ENT Specialist</a></li>
       </ul>
 
       {/* FAQ */}

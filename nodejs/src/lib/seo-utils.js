@@ -113,7 +113,7 @@ export function buildLocalBusinessSchema(location) {
     "@context": "https://schema.org",
     "@type": "MedicalClinic",
     name: `${DOCTOR.name} – ${loc.name} ENT Clinic`,
-    url: `${DOCTOR.domain}/clinics/${loc.clinicSlug}/`,
+    url: `${DOCTOR.domain}/location/${loc.clinicSlug}`,
     telephone: DOCTOR.phone,
     email: DOCTOR.email,
     address: {
@@ -187,34 +187,55 @@ export function getCostData(problem) {
 
 // ── Internal linking helper ───────────────────────────────────
 // Returns an array of { href, label } for the "related pages" section.
+const PROBLEM_RELATED_ROUTES = {
+  sinusitis: [
+    { href: "/conditions/sinusitis", label: "Sinusitis Overview & Care" },
+    { href: "/specialities/nose-sinus-rhinology", label: "Endoscopic Sinus & Rhinology Surgery" },
+    { href: "/surgery/sinus-fess-cost-delhi", label: "Sinus FESS Surgery Cost in Delhi" },
+  ],
+  "hearing-loss": [
+    { href: "/conditions/hearingloss", label: "Hearing Loss Evaluation & Treatment" },
+    { href: "/specialities/cochlear-hearing-implants", label: "Cochlear & Hearing Implants" },
+    { href: "/surgery/cochlear-implant-cost-india", label: "Cochlear Implant Cost Guide" },
+  ],
+  tonsillitis: [
+    { href: "/conditions/tonsillitis", label: "Tonsillitis Symptoms & Care" },
+    { href: "/specialities/tonsillectomy-surgery", label: "Coblation Tonsillectomy Surgery" },
+    { href: "/surgery/coblation-tonsillectomy-cost-delhi", label: "Tonsillectomy Cost in Delhi" },
+  ],
+  "nasal-polyps": [
+    { href: "/conditions/nasal-blockage", label: "Nasal Blockage & Polyps Care" },
+    { href: "/specialities/nose-sinus-rhinology", label: "Nose & Sinus Rhinology" },
+    { href: "/surgery/sinus-fess-cost-delhi", label: "Sinus FESS Surgery Cost in Delhi" },
+  ],
+  vertigo: [
+    { href: "/conditions/vertigo", label: "Vertigo & Balance Disorders" },
+    { href: "/specialities/neuro-otology", label: "Neuro-Otology & Vestibular Care" },
+    { href: "/conditions/ear-hearing", label: "Ear & Hearing Care" },
+  ],
+};
+
 export function getInternalLinks(location, problem, intent) {
   const loc = getLocation(location);
   const prob = getProblem(problem);
   const int = intent ? getIntent(intent) : null;
   const links = [];
 
-  // 1. Sibling intents for this problem + location
-  const relatedIntentSlugs = int?.related ?? (prob?.intentPages?.slice(0, 3) ?? []);
-  for (const slug of relatedIntentSlugs) {
-    if (slug === intent) continue;
-    const rel = getIntent(slug);
-    if (rel) {
-      links.push({
-        href: `/${loc.slug}/${prob.slug}/${slug}/`,
-        label: `${prob.displayName} ${rel.label} in ${loc.name}`,
-        type: "sibling-intent",
-      });
-    }
+  // 1. Valid condition, speciality & surgery pages for this problem
+  const relatedPages = PROBLEM_RELATED_ROUTES[prob.slug] ?? [];
+  for (const item of relatedPages) {
+    links.push({
+      href: item.href,
+      label: item.label,
+      type: "sibling-intent",
+    });
   }
 
-  // 2. Same intent in other locations (nearby clinics)
+  // 2. Same problem in other locations (nearby clinics)
   for (const otherLoc of LOCATIONS) {
     if (otherLoc.slug === location) continue;
-    const href = intent
-      ? `/${otherLoc.slug}/${prob.slug}/${intent}/`
-      : `/${otherLoc.slug}/${prob.slug}/`;
     links.push({
-      href,
+      href: `/${otherLoc.slug}/${prob.slug}`,
       label: `${prob.displayName} ${int?.label ?? "Specialist"} in ${otherLoc.name}`,
       type: "nearby-location",
     });
@@ -223,7 +244,7 @@ export function getInternalLinks(location, problem, intent) {
   // 3. Parent page (base problem page for this location)
   if (intent) {
     links.push({
-      href: `/${loc.slug}/${prob.slug}/`,
+      href: `/${loc.slug}/${prob.slug}`,
       label: `${prob.name} – Overview in ${loc.name}`,
       type: "parent",
     });
@@ -231,7 +252,7 @@ export function getInternalLinks(location, problem, intent) {
 
   // 4. Clinic page
   links.push({
-    href: `/clinics/${loc.clinicSlug}/`,
+    href: `/location/${loc.clinicSlug}`,
     label: `${loc.name} ENT Clinic – Directions & Hours`,
     type: "clinic",
   });

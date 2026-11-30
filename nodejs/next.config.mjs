@@ -177,6 +177,96 @@ const nextConfig = {
         destination: "/location/palwal",
         permanent: true,
       },
+      {
+        source: "/conditions/hearing-loss",
+        destination: "/conditions/hearingloss",
+        permanent: true,
+      },
+      {
+        source: "/conditions/ear-infection",
+        destination: "/conditions/ear-infections",
+        permanent: true,
+      },
+      {
+        source: "/conditions/tinnitus",
+        destination: "/conditions/ear-hearing",
+        permanent: true,
+      },
+      {
+        source: "/conditions/cholesteatoma",
+        destination: "/specialities/mastoidectomy",
+        permanent: true,
+      },
+      {
+        source: "/services/cochlear-implant",
+        destination: "/specialities/cochlear-hearing-implants",
+        permanent: true,
+      },
+      {
+        source: "/treatments/fess",
+        destination: "/specialities/nose-sinus-rhinology",
+        permanent: true,
+      },
+      {
+        source: "/clinics/:slug",
+        destination: "/location/:slug",
+        permanent: true,
+      },
+      {
+        source: "/ear",
+        destination: "/specialities/otology",
+        permanent: true,
+      },
+      {
+        source: "/neuro-otology",
+        destination: "/specialities/neuro-otology",
+        permanent: true,
+      },
+      {
+        source: "/login",
+        destination: "/auth/login",
+        permanent: true,
+      },
+      {
+        source: "/ent-specialist-delhi",
+        destination: "/about/drdhirendrasinghkushwah",
+        permanent: true,
+      },
+      {
+        source: "/treatment/sinus-treatment-delhi",
+        destination: "/conditions/sinusitis",
+        permanent: true,
+      },
+      {
+        source: "/treatment/hearing-loss-treatment-delhi",
+        destination: "/conditions/hearingloss",
+        permanent: true,
+      },
+      {
+        source: "/treatment/ear-infection-treatment-delhi",
+        destination: "/conditions/ear-infections",
+        permanent: true,
+      },
+      {
+        source: "/surgery/cochlear-implant-delhi",
+        destination: "/specialities/cochlear-hearing-implants",
+        permanent: true,
+      },
+      {
+        source: "/surgery/fess-surgery-delhi",
+        destination: "/surgery/sinus-fess-cost-delhi",
+        permanent: true,
+      },
+      {
+        source: "/conditions/skull-base",
+        destination: "/specialities/skull-base-surgery",
+        permanent: true,
+      },
+      {
+        source: "/conditions/throat-voice",
+        destination: "/conditions/voice-throat-disorders-treatment-delhi",
+        permanent: true,
+      },
     ];
   },
 };

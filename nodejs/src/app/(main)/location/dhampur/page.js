@@ -443,7 +443,7 @@ export default async function DhampurLocationPage() {
                 title: "Hearing Loss",
                 text:
                   "Assessment of hearing difficulties and guidance regarding appropriate treatment options.",
-                href: "/conditions/hearing-loss",
+                href: "/conditions/hearingloss",
               },
               {
                 title: "Sinus & Nose",

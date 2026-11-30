@@ -167,7 +167,7 @@ export default async function Facilities() {
       icon: Microscope,
       desc: "High-magnification German optical microscopes providing unmatched depth perception for delicate stitchless tympanoplasty, ossicular chain reconstruction, and stapedotomy.",
       points: ["Sub-millimeter surgical accuracy", "Maximum hearing preservation"],
-      image: "/images/clinical-moments/dr-dhirendra-kushwah-ent-surgery-operation-theater-02.webp",
+      image: "/images/clinical-moments/dr-dhirendra-kushwah-ent-surgery-operation-theater-06.webp",
     },
     {
       title: "Karl Storz 4K HD Video Endoscopy",
@@ -175,7 +175,7 @@ export default async function Facilities() {
       icon: Eye,
       desc: "Ultra-high definition video endoscopy towers allowing clear visualization of intricate nasal sinuses, polyps, and skull base structures with zero external incisions.",
       points: ["4K real-time surgical visualization", "Minimally invasive with rapid recovery"],
-      image: "/images/clinical-moments/dr-dhirendra-kushwah-ent-surgery-operation-theater-03.webp",
+      image: "/images/clinical-moments/dr-dhirendra-kushwah-ent-surgery-operation-theater-07.webp",
     },
     {
       title: "Coblation Plasma Surgical System",

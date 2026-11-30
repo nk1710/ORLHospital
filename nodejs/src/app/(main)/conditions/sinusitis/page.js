@@ -18,6 +18,9 @@ export const metadata = {
     "endoscopic sinus surgery Delhi",
     "ENT specialist for sinusitis Delhi",
   ],
+  alternates: {
+    canonical: "https://www.drdhirendrasinghkushwah.com/conditions/sinusitis",
+  },
 };
 
 export default function SinusitisPage() {
@@ -691,7 +694,7 @@ export default function SinusitisPage() {
                 treatment may be considered for FESS.
               </p>
 
-              <Link href="/treatments/fess" className="text-link">
+              <Link href="/specialities/nose-sinus-rhinology" className="text-link">
                 Learn About FESS →
               </Link>
             </div>
@@ -733,7 +736,7 @@ export default function SinusitisPage() {
               </p>
 
               <Link
-                href="/treatments/fess"
+                href="/surgery/sinus-fess-cost-delhi"
                 className="sinus-btn sinus-btn-primary"
               >
                 Explore FESS Treatment

@@ -1,6 +1,15 @@
 import Link from "next/link";
 import "./EarInfections.css";
 
+export const metadata = {
+  title: "Ear Infection Treatment in Delhi | Dr. Dhirendra Singh Kushwah",
+  description:
+    "Consult Dr. (Prof.) Dhirendra Singh Kushwah in South Delhi for ear infection diagnosis, ear discharge care, eardrum evaluation, and micro-ear surgery.",
+  alternates: {
+    canonical: "https://www.drdhirendrasinghkushwah.com/conditions/ear-infections",
+  },
+};
+
 export default function EarInfectionsPage() {
   return (
     <main className="ear-page">
@@ -716,14 +725,14 @@ export default function EarInfectionsPage() {
 
           <div className="links-grid">
 
-            <Link href="/conditions/hearing-loss">
+            <Link href="/conditions/hearingloss">
               <strong>Hearing Loss</strong>
               <span>
                 Learn about hearing loss evaluation and treatment.
               </span>
             </Link>
 
-            <Link href="/conditions/tinnitus">
+            <Link href="/conditions/ear-hearing">
               <strong>Tinnitus</strong>
               <span>
                 Understand ringing or buzzing sounds in the ears.
@@ -737,14 +746,14 @@ export default function EarInfectionsPage() {
               </span>
             </Link>
 
-            <Link href="/conditions/cholesteatoma">
+            <Link href="/specialities/mastoidectomy">
               <strong>Cholesteatoma</strong>
               <span>
                 Learn about this chronic middle-ear condition.
               </span>
             </Link>
 
-            <Link href="/services/cochlear-implant">
+            <Link href="/specialities/cochlear-hearing-implants">
               <strong>Cochlear Implant</strong>
               <span>
                 Explore cochlear implant evaluation and treatment.

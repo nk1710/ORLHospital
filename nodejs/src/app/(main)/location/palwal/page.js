@@ -406,7 +406,7 @@ export default function PalwalLocationPage() {
               {
                 title: "Hearing Loss",
                 text: "Assessment of hearing problems and guidance regarding appropriate medical, hearing or implant-based treatment.",
-                href: "/conditions/hearing-loss",
+                href: "/conditions/hearingloss",
               },
               {
                 title: "Sinus & Nose",

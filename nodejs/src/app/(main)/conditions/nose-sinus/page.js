@@ -83,7 +83,7 @@ export default async function NoseSinusPage() {
             </h1>
         </div>
 <div className="text-center mb-10 md:mb-14">
-    <img src="/images/Ear-Hearing-Banner.png"  alt="Nose & Sinus Treatment(Rhinology) by Dr. Dhirendra Singh Kushwah in New Delhi"  className="w-full h-full object-contain" />
+    <img src="/images/breathe-banner.webp"  alt="Nose & Sinus Treatment(Rhinology) by Dr. Dhirendra Singh Kushwah in New Delhi"  className="w-full h-full object-contain" />
 </div>
         {/* 50% CONTENT + 50% IMAGE */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">

@@ -50,7 +50,7 @@ export async function registerAction(_, formData) {
 
     setSession(sessionId);
 
-    redirect("/login");
+    redirect("/auth/login");
   } catch (e) {
     return { error: e.message };
   }

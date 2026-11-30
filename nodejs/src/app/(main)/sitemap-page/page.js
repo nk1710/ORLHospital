@@ -3,6 +3,15 @@ import { getAllValidPaths } from "@/lib/seo-utils";
 
 export const revalidate = 86400;
 
+export const metadata = {
+  title: "Visual Sitemap | Dr. (Prof.) Dhirendra Singh Kushwah ENT Clinic",
+  description:
+    "Browse all ENT treatment, condition, and clinic location pages across South Delhi, Jasola, CR Park, Arjun Nagar, and Palwal.",
+  alternates: {
+    canonical: "https://www.drdhirendrasinghkushwah.com/sitemap-page",
+  },
+};
+
 export default async function VisualSitemap() {
   const baseUrl =
     process.env.NEXT_PUBLIC_SITE_URL ||

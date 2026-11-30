@@ -4,7 +4,7 @@ import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
 import { Award, ShieldCheck, CheckCircle2, Phone, Stethoscope } from "lucide-react";
 
 export async function generateMetadata() {
-  const url = "https://www.drdhirendrasinghkushwah.com/laryngology"
+  const url = "https://www.drdhirendrasinghkushwah.com/specialities/laryngology"
 
   return {
     title:
@@ -66,8 +66,8 @@ export default async function DepartmentPage() {
   
       {
         "@type": "MedicalWebPage",
-        "@id": "https://www.drdhirendrasinghkushwah.com/laryngoloy",
-        "url": "https://www.drdhirendrasinghkushwah.com/laryngology",
+        "@id": "https://www.drdhirendrasinghkushwah.com/specialities/laryngology",
+        "url": "https://www.drdhirendrasinghkushwah.com/specialities/laryngology",
         "name": "Best Laryngology Surgeon in India – Dr. Dhirendra Singh Kushwah",
         "description": "Expert laryngology care for voice, throat, and vocal cord disorders including hoarseness, swallowing difficulty, and airway issues.",
         "medicalAudience": {

@@ -47,7 +47,7 @@ export async function generateMetadata() {
       locale: "en_IN",
       images: [
         {
-          url: "https://www.drdhirendrasinghkushwah.com/images/clinical-moments/dr-dhirendra-kushwah-ent-surgery-operation-theater-01.webp",
+          url: "https://www.drdhirendrasinghkushwah.com/images/clinical-moments/dr-dhirendra-kushwah-ent-surgery-operation-theater-06.webp",
           width: 1200,
           height: 800,
           alt: "Dr. (Prof.) Dhirendra Singh Kushwah in Operation Theater",

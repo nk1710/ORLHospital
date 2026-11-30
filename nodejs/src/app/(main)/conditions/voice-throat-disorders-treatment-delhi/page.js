@@ -240,7 +240,7 @@ export default async function VoiceThroatPage() {
 
                     <div className="text-center mb-10 md:mb-14">
                         <img
-                            src="/images/Ear-Hearing-Banner.png"
+                            src="/images/Ear-Hearing-Banner.jpeg"
                             alt="Voice and throat treatment by Dr. Dhirendra Singh Kushwah in New Delhi"
                             className="w-full h-full object-contain"
                         />

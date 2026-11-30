@@ -8,7 +8,14 @@ export const metadata = {
 };
 
 export default function Page() {
-  const schemaData = {}
+  const schemaData = {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    name: "Sinus Treatment in Delhi | Best ENT Specialist",
+    url: "https://www.drdhirendrasinghkushwah.com/treatment",
+    description:
+      "Get advanced sinus treatment in Delhi for chronic sinusitis, nasal blockage, and infections.",
+  };
   return (
     <>
     <script
@@ -38,8 +45,8 @@ export default function Page() {
       {/* Internal Links */}
       <h2>Related Pages</h2>
       <ul>
-        <li><a href="/ent-specialist-delhi">ENT Specialist Delhi</a></li>
-        <li><a href="/surgery/fess-surgery-delhi">FESS Surgery</a></li>
+        <li><a href="/about/drdhirendrasinghkushwah">ENT Specialist Delhi</a></li>
+        <li><a href="/surgery/sinus-fess-cost-delhi">FESS Surgery</a></li>
       </ul>
 
       {/* FAQ */}

@@ -5,7 +5,7 @@ import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
 import { Award, ShieldCheck, CheckCircle2, Phone, Stethoscope } from "lucide-react";
 
 export async function generateMetadata() {
-  const url = "https://www.drdhirendrasinghkushwah.com/ear" // update if needed
+  const url = "https://www.drdhirendrasinghkushwah.com/specialities/otology"
 
   return {
     title:
@@ -67,7 +67,7 @@ export default async function OtologyPage() {
     "name": "Dr. Dhirendra Singh Kushwah ENT & Otology Clinic",
     "url": "https://www.drdhirendrasinghkushwah.com",
     "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/9.webp",
-    "logo": "https://www.drdhirendrasinghkushwah.com/.png",
+    "logo": "https://www.drdhirendrasinghkushwah.com/images/medical-logo.png",
     "description": "Expert Otology care in Delhi, India. Dr. Dhirendra Singh Kushwah specializes in diagnosing and treating ear conditions, hearing loss, tinnitus, vertigo, eardrum perforations, and congenital ear disorders, using advanced ear surgery techniques.",
     "address": {
       "@type": "PostalAddress",

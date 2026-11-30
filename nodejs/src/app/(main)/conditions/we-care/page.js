@@ -2,6 +2,15 @@ import React from 'react';
 import { DoctorImage, FaqAccordion } from "@/components/ui/custom";
 import { Award, Calendar, Ear, AirVent, Mic, Wind, Moon, Brain, Stethoscope, FileText } from "lucide-react";
 
+export const metadata = {
+  title: "ENT Conditions & Comprehensive Care in Delhi | Dr. D.S. Kushwah",
+  description:
+    "Explore comprehensive diagnosis and treatment for ear, nose, throat, sinus, allergy, hearing, vertigo, and voice disorders by Dr. Dhirendra Singh Kushwah in Delhi.",
+  alternates: {
+    canonical: "https://www.drdhirendrasinghkushwah.com/conditions/we-care",
+  },
+};
+
 export default function WeCarePage() {
     const faqItems = [
         { q: "What conditions does an ENT specialist treat?", a: "An ENT specialist diagnoses and treats conditions related to the ear, nose, throat, sinus, hearing, allergies, breathing, voice, snoring, sleep-related airway issues, and selected head & neck disorders." },

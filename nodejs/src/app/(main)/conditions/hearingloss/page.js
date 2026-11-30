@@ -1512,7 +1512,7 @@ export default function HearingLossPage() {
 
           <div className="links-grid">
 
-            <Link href="/conditions/ear-infection">
+            <Link href="/conditions/ear-infections">
 
               <strong>
                 Ear Infection
@@ -1525,7 +1525,7 @@ export default function HearingLossPage() {
             </Link>
 
 
-            <Link href="/conditions/tinnitus">
+            <Link href="/conditions/ear-hearing">
 
               <strong>
                 Tinnitus
@@ -1551,7 +1551,7 @@ export default function HearingLossPage() {
             </Link>
 
 
-            <Link href="/conditions/cholesteatoma">
+            <Link href="/specialities/mastoidectomy">
 
               <strong>
                 Cholesteatoma
@@ -1564,7 +1564,7 @@ export default function HearingLossPage() {
             </Link>
 
 
-            <Link href="/services/cochlear-implant">
+            <Link href="/specialities/cochlear-hearing-implants">
 
               <strong>
                 Cochlear Implant

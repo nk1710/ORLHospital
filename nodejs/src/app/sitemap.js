@@ -43,8 +43,6 @@ export default async function sitemap() {
     "/conditions/allergies",
     "/conditions/ear-infections",
     "/conditions/nasal-blockage",
-    "/conditions/skull-base",
-    "/conditions/throat-voice",
     "/conditions/we-care",
   ].map((path) => ({
     url: `${baseUrl}${path}`,
