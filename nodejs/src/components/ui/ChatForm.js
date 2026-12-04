@@ -1,53 +1,82 @@
 "use client"
 
-import { useState } from "react"
+import { useState } from "react";
+import { normalizeIndianPhone, isValidIndianPhone } from "@/lib/phone";
+import { GTMEvents } from "@/lib/gtm";
 
-export default function ChatForm(){
+export default function ChatForm() {
+  const [form, setForm] = useState({
+    name: "",
+    phone: "",
+    city: "",
+    department: "",
+    message: "",
+  });
 
-  const [form,setForm] = useState({
-    name:"",
-    phone:"",
-    city:"",
-    department:"",
-    message:""
-  })
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState({ type: "", text: "" });
 
-  const [loading, setLoading] = useState(false)
-
-  const handleChange = (e)=>{
-    setForm({...form,[e.target.name]:e.target.value})
-  }
+  const handleChange = (e) => {
+    if (status.text) setStatus({ type: "", text: "" });
+    setForm({ ...form, [e.target.name]: e.target.value });
+  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setStatus({ type: "", text: "" });
+
+    const trimmedName = form.name.trim();
+    const trimmedCity = form.city.trim();
+    const sanitizedPhone = normalizeIndianPhone(form.phone);
+
+    if (!trimmedName || !trimmedCity || !form.phone.trim()) {
+      setStatus({ type: "error", text: "Please fill in your name, phone number, and city." });
+      return;
+    }
+
+    if (!isValidIndianPhone(sanitizedPhone)) {
+      setStatus({ type: "error", text: "Please enter a valid 10-digit Indian mobile number." });
+      return;
+    }
+
     setLoading(true);
-  
+
     try {
       const res = await fetch("/api/call-request", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(form),
+        body: JSON.stringify({
+          ...form,
+          name: trimmedName,
+          city: trimmedCity,
+          phone: sanitizedPhone,
+        }),
       });
-  
-      let data = await res.json();
-  
+
+      const data = await res.json();
+
       if (data.success) {
-        alert("Thank you! Our team will contact you soon.");
+        GTMEvents.formSubmit(trimmedCity, "chat_callback", form.department || "General ENT");
+        setStatus({ type: "success", text: "Thank you! Our team will contact you shortly." });
         setForm({
           name: "",
           phone: "",
           city: "",
           department: "",
-          message: ""
+          message: "",
         });
+      } else {
+        setStatus({ type: "error", text: data.message || "Failed to submit request." });
+        GTMEvents.formError(trimmedCity, data.message || "chat_callback_error");
       }
     } catch (err) {
-      alert("Network error");
+      setStatus({ type: "error", text: "Network error. Please call +91-9311449825 directly." });
+      GTMEvents.formError(trimmedCity || "chat", "network_error");
+    } finally {
+      setLoading(false);
     }
-  
-    setLoading(false);
   };
   const inputStyle = "w-full !border !border-slate-200 !rounded-lg !p-3 !my-2 !text-sm !bg-slate-50/50 focus:!bg-white focus:!ring-2 focus:!ring-teal-600/20 focus:!outline-none !transition-all";
 
@@ -114,6 +143,18 @@ export default function ChatForm(){
         onChange={handleChange}
         className={inputStyle + " !resize-none"}
       />
+
+      {status.text && (
+        <div
+          className={`!mt-2 !rounded-lg !px-3 !py-2 !text-xs !font-medium ${
+            status.type === "success"
+              ? "!bg-emerald-50 !text-emerald-800 !border !border-emerald-200"
+              : "!bg-red-50 !text-red-700 !border !border-red-200"
+          }`}
+        >
+          {status.text}
+        </div>
+      )}
 
       {/* Forced button padding and layout */}
       <button 

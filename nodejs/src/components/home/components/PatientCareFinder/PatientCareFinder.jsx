@@ -25,117 +25,117 @@ const CATEGORIES = [
   {
     id: "nose",
     name: "Nose & Sinus",
-    hindiName: "नाक व साइनस",
+    tagline: "Packless Endoscopic Care",
     icon: Wind,
     color: "teal",
-    headline: "Nose Blockage & Sinus Treatment (नाक बंद व साइनस का दर्द-रहित इलाज)",
+    headline: "Nose Blockage & Painless Sinus Treatment",
     subheadline: "Chronic breathing difficulty, sinus headache, and nasal polyps treated with packless endoscopy.",
     symptoms: [
-      { en: "Blocked Nose", hi: "नाक बंद रहना" },
-      { en: "Sinus Headache & Pressure", hi: "साइनस का सिरदर्द व भारीपन" },
-      { en: "Frequent Sneezing & Allergy", hi: "बार-बार छींकें व एलर्जी" },
-      { en: "Night Snoring", hi: "रात में तेज खर्राटे" },
-      { en: "Loss of Smell", hi: "सूंघने की शक्ति कम होना" },
-      { en: "Post-Nasal Mucus Drip", hi: "गले में बलगम गिरना" },
+      "Blocked Nose & Nasal Obstruction",
+      "Sinus Headache & Facial Pressure",
+      "Frequent Sneezing & Nasal Allergy",
+      "Night Snoring & Mouth Breathing",
+      "Reduced or Lost Sense of Smell",
+      "Post-Nasal Mucus Drip",
     ],
     cureTitle: "Dr. Kushwah's Packless Endoscopic Septoplasty & Micro-FESS",
     cureTagline: "Zero Cloth Packing • Breathe Freely Immediately • Same-Day Discharge",
     cureDesc:
       "Unlike traditional painful surgery where tight cloth strips are packed inside the nose for 48 hours, Dr. Kushwah uses 4K endoscopes and micro-sutures. You wake up with open nostrils, breathe freely immediately, and return home within 24 hours.",
     guarantees: [
-      "Zero cloth packing inside nose (बिना पट्टी)",
-      "Same-day daycare discharge (24 घंटे में छुट्टी)",
-      "No cuts or scars on face (चेहरे पर कोई निशान नहीं)",
-      "100% Cashless Mediclaim accepted (कैशलेस इलाज)",
+      "Zero cloth packing inside the nose",
+      "Same-day daycare discharge (within 24 hours)",
+      "No external cuts or facial scars",
+      "100% Cashless Mediclaim accepted",
     ],
-    waMessage: "Hello Dr. Kushwah, mujhe naak band rehne / sinus ki problem hai. Consultation chahiye.",
+    waMessage: "Hello Dr. Kushwah, I am experiencing nasal blockage or sinus issues and would like to schedule a consultation.",
     learnMoreLink: "/conditions/nose-sinus",
   },
   {
     id: "ear",
     name: "Ear & Hearing",
-    hindiName: "कान व सुनना",
+    tagline: "Stitchless Microsurgery",
     icon: Ear,
     color: "blue",
-    headline: "Ear Discharge & Hearing Care (कान बहना व सुनने की समस्या)",
-    subheadline: "Eardrum holes, chronic pus discharge, and hearing loss treated with stitchless microsurgery.",
+    headline: "Ear Discharge & Hearing Restoration Care",
+    subheadline: "Eardrum perforations, chronic ear discharge, and hearing loss treated with stitchless microsurgery.",
     symptoms: [
-      { en: "Ear Discharge & Pus", hi: "कान से पीप या पानी आना" },
-      { en: "Decreased Hearing", hi: "कम सुनाई देना" },
-      { en: "Ear Ringing / Tinnitus", hi: "कान में सीटी या घंटी बजना" },
-      { en: "Eardrum Perforation (Hole)", hi: "कान का पर्दा फटना" },
-      { en: "Ear Fullness & Heaviness", hi: "कान भारी व बंद लगना" },
-      { en: "Vertigo & Dizziness", hi: "चक्कर आना व असंतुलन" },
+      "Persistent Ear Discharge or Fluid",
+      "Gradual or Sudden Hearing Loss",
+      "Ear Ringing (Tinnitus)",
+      "Perforated Eardrum",
+      "Ear Fullness & Blockage",
+      "Vertigo & Balance Disorders",
     ],
     cureTitle: "Endoscopic Stitchless Tympanoplasty (Eardrum Repair)",
-    cureTagline: "Done Entirely Through Ear Canal • No Cuts Behind Ear • No Stitches",
+    cureTagline: "Performed Through Ear Canal • No Cuts Behind Ear • Zero Stitches",
     cureDesc:
       "Dr. Kushwah performs eardrum repairs completely through the natural ear canal using Zeiss high-resolution microscopy. There is no large cut behind the ear, no painful stitches, and hearing is preserved with rapid recovery.",
     guarantees: [
-      "Done through ear canal (बिना चीरे का इलाज)",
-      "Zero stitches & zero visible scars (बिना टांके)",
-      "Eardrum closure & hearing repair (पर्दा व सुनने का इलाज)",
-      "Daycare procedure (उसी दिन घर वापसी)",
+      "Performed via natural ear canal (minimal incision)",
+      "Zero stitches and zero visible scars",
+      "Complete eardrum closure & hearing preservation",
+      "Convenient daycare procedure",
     ],
-    waMessage: "Hello Dr. Kushwah, mujhe kaan se peep aane / sunai kam aane ki dikkat hai. Consultation chahiye.",
+    waMessage: "Hello Dr. Kushwah, I am experiencing ear discharge or reduced hearing and would like to book a consultation.",
     learnMoreLink: "/conditions/ear-hearing",
   },
   {
     id: "throat",
     name: "Throat & Tonsils",
-    hindiName: "गला व आवाज",
+    tagline: "Coblation Plasma Care",
     icon: Activity,
     color: "amber",
-    headline: "Sore Throat, Tonsils & Voice Care (गले में दर्द, टॉन्सिल व आवाज बैठना)",
-    subheadline: "Recurrent tonsillitis, swallowing pain, and voice disorders treated with low-temp plasma.",
+    headline: "Sore Throat, Tonsillitis & Voice Care",
+    subheadline: "Recurrent tonsillitis, swallowing pain, and voice disorders treated with low-temperature plasma technology.",
     symptoms: [
-      { en: "Recurrent Tonsillitis", hi: "बार-बार टॉन्सिल पकना" },
-      { en: "Throat Pain When Swallowing", hi: "थूक व खाना निगलने में दर्द" },
-      { en: "Hoarse / Changed Voice", hi: "आवाज बैठना या बदलना" },
-      { en: "Foreign Sensation in Throat", hi: "गले में कुछ अटका महसूस होना" },
-      { en: "Chronic Cough & Throat Itch", hi: "पुरानी खांसी व खराश" },
-      { en: "Sleep Choking Spells", hi: "सोते समय सांस में रुकावट" },
+      "Recurrent Tonsillitis & Swelling",
+      "Pain or Difficulty Swallowing",
+      "Hoarse or Changed Voice",
+      "Foreign Body Sensation in Throat",
+      "Chronic Cough & Throat Irritation",
+      "Sleep Apnea & Choking Spells",
     ],
     cureTitle: "Coblation Plasma Tonsillectomy (Cool Technology)",
     cureTagline: "Low-Temperature Wand • Minimal Bleeding • 48-Hour Rapid Diet Recovery",
     cureDesc:
       "Traditional hot blades burn sensitive throat tissue, causing intense post-op pain. Dr. Kushwah utilizes advanced Coblation plasma wands operating at gentle temperatures (40-70°C). It gently dissolves diseased tonsils with minimal pain and fast normal diet return.",
     guarantees: [
-      "Low-temp plasma wand (न्यूनतम दर्द)",
-      "Minimal bleeding risk (रक्तस्राव का नगण्य खतरा)",
-      "Normal diet in 48 hours (जल्दी सामान्य भोजन)",
-      "Permanent relief from infections (संक्रमण से स्थाई मुक्ति)",
+      "Low-temperature plasma wand for minimal pain",
+      "Negligible bleeding risk",
+      "Return to normal diet within 48 hours",
+      "Long-term relief from recurring infections",
     ],
-    waMessage: "Hello Dr. Kushwah, mujhe gale me dard / tonsil ki takleef hai. Consultation chahiye.",
+    waMessage: "Hello Dr. Kushwah, I have throat pain or tonsil symptoms and would like to schedule a consultation.",
     learnMoreLink: "/conditions/voice-throat-disorders-treatment-delhi",
   },
   {
     id: "kids",
     name: "Pediatric ENT",
-    hindiName: "बच्चों का ईएनटी",
+    tagline: "Child-Safe Protocols",
     icon: Baby,
     color: "emerald",
-    headline: "Child Mouth Breathing & Adenoids (बच्चों में नाक व गले का इलाज)",
-    subheadline: "Gentle, non-traumatic pediatric care for adenoid enlargement, snoring, and fluid in ears.",
+    headline: "Pediatric Mouth Breathing, Tonsils & Adenoids",
+    subheadline: "Gentle, non-traumatic pediatric care for adenoid enlargement, snoring, and fluid in the ears.",
     symptoms: [
-      { en: "Mouth Breathing at Night", hi: "रात में मुंह खोलकर सोना" },
-      { en: "Enlarged Adenoids", hi: "नाक के पीछे मांस (एडेनोइड्स) बढ़ना" },
-      { en: "Child Snoring & Restless Sleep", hi: "बच्चों में तेज खर्राटे" },
-      { en: "Frequent Cold & Ear Pain", hi: "बार-बार सर्दी, बुखार व कान दर्द" },
-      { en: "Fluid in Ear (Glue Ear)", hi: "कान में पानी भरना" },
-      { en: "Speech Delay & Poor Focus", hi: "बोलने में देरी व चिड़चिड़ापन" },
+      "Mouth Breathing During Sleep",
+      "Enlarged Adenoids & Nasal Blockage",
+      "Child Snoring & Restless Sleep",
+      "Frequent Cold, Fever & Ear Pain",
+      "Fluid in Ear (Glue Ear)",
+      "Speech Delay & Poor Concentration",
     ],
     cureTitle: "Gentle Daycare Pediatric Coblation Adenoidectomy",
-    cureTagline: "Child-Safe Protocol • No Blood Loss • Same-Day Back Home",
+    cureTagline: "Child-Safe Protocol • Minimal Blood Loss • Same-Day Discharge",
     cureDesc:
       "Designed specifically to eliminate surgical trauma in children. Using cool plasma, enlarged adenoids are removed in under 20 minutes under expert pediatric anesthesia. Children recover smoothly without stitches and return home happily the same afternoon.",
     guarantees: [
-      "Child-safe gentle anesthesia (विशेष बाल एनेस्थीसिया)",
-      "Zero stitches, zero blood loss (बिना टांके, बिना खून बहे)",
-      "Same-day discharge (उसी दिन दोपहर घर वापसी)",
-      "Immediate clear breathing (तुरंत खुली सांस)",
+      "Dedicated child-safe anesthesia protocol",
+      "Zero stitches and minimal blood loss",
+      "Same-day discharge for comfort at home",
+      "Immediate clear nasal breathing",
     ],
-    waMessage: "Hello Dr. Kushwah, mere bachhe ko naak/kaan/gale me dikkat hai. Consultation chahiye.",
+    waMessage: "Hello Dr. Kushwah, I would like to consult regarding my child's ear, nose, or throat condition.",
     learnMoreLink: "/conditions/paediatric-ent",
   },
 ];
@@ -157,13 +157,13 @@ export default function PatientCareFinder() {
           <div className="text-center max-w-3xl mx-auto mb-10">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-extrabold bg-teal-50 text-teal-800 border border-teal-200 shadow-2xs mb-3">
               <Sparkles size={14} className="text-teal-600" />
-              <span>PATIENT CARE &amp; SYMPTOM TRIAGE (मरीज की सुविधा व सही इलाज)</span>
+              <span>PATIENT CARE &amp; SYMPTOM TRIAGE</span>
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-tight leading-tight">
-              Select Your Symptom • Get Painless Care
+              Select Your Symptom &bull; Get Painless Care
             </h2>
             <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-              अपने लक्षण पहचानें — डॉ. (प्रो.) धीरेंद्र सिंह कुशवाह (25+ Yrs Exp) से पाएं बिना दर्द, बिना पट्टी व बिना चीरे का आधुनिक डेकेयर इलाज।
+              Identify your symptoms and receive modern, painless, packless, and stitchless daycare ENT treatment from Dr. (Prof.) Dhirendra Singh Kushwah (25+ Years Experience).
             </p>
           </div>
 
@@ -189,7 +189,7 @@ export default function PatientCareFinder() {
                     {cat.name}
                   </span>
                   <span className={`pcf-tab-sub text-[11px] font-medium leading-tight ${isActive ? "text-teal-100" : "text-slate-500"}`}>
-                    ({cat.hindiName})
+                    {cat.tagline}
                   </span>
                 </button>
               );
@@ -219,19 +219,16 @@ export default function PatientCareFinder() {
                 <div className="lg:col-span-5 space-y-4">
                   <h4 className="text-xs font-extrabold text-slate-900 uppercase tracking-wider flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-teal-600"></span>
-                    <span>Do You Have Any of These Symptoms? (क्या ये लक्षण हैं?)</span>
+                    <span>Do You Have Any of These Symptoms?</span>
                   </h4>
                   <div className="grid grid-cols-1 gap-2">
-                    {currentCategory.symptoms.map((s, idx) => (
+                    {currentCategory.symptoms.map((symptom, idx) => (
                       <div
                         key={idx}
                         className="pcf-chip flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200/80 text-xs sm:text-sm font-semibold text-slate-800"
                       >
                         <CheckCircle2 size={16} className="text-teal-600 shrink-0" />
-                        <div>
-                          <span className="text-slate-900">{s.en}</span>
-                          <span className="text-slate-500 block text-xs font-normal">({s.hi})</span>
-                        </div>
+                        <span className="text-slate-900">{symptom}</span>
                       </div>
                     ))}
                   </div>
@@ -270,7 +267,7 @@ export default function PatientCareFinder() {
                       className="pcf-btn-book px-5 py-3 rounded-xl text-white font-bold text-xs sm:text-sm shadow-md transition cursor-pointer flex items-center gap-2"
                       style={{ backgroundColor: "#0d9488", color: "#ffffff" }}
                     >
-                      <span style={{ color: "#ffffff" }}>Book Consultation (अपॉइंटमेंट लें)</span>
+                      <span style={{ color: "#ffffff" }}>Book Consultation</span>
                       <ArrowRight size={15} style={{ color: "#ffffff" }} />
                     </button>
 
@@ -282,7 +279,7 @@ export default function PatientCareFinder() {
                       style={{ backgroundColor: "#16a34a", color: "#ffffff" }}
                     >
                       <MessageCircle size={15} style={{ color: "#ffffff" }} />
-                      <span style={{ color: "#ffffff" }}>Ask on WhatsApp (व्हाट्सएप पूछें)</span>
+                      <span style={{ color: "#ffffff" }}>Ask on WhatsApp</span>
                     </a>
 
                     <Link
@@ -306,7 +303,7 @@ export default function PatientCareFinder() {
               </div>
               <div>
                 <h5 className="font-extrabold text-sm text-slate-900">Zero Nasal Packing</h5>
-                <p className="text-xs text-teal-700 font-semibold">(बिना पट्टी का इलाज)</p>
+                <p className="text-xs text-teal-700 font-semibold">Packless Endoscopic Care</p>
                 <p className="text-[11px] text-slate-500 mt-1 leading-normal">
                   No painful cloth strips packed inside nose. Breathe right after surgery.
                 </p>
@@ -319,7 +316,7 @@ export default function PatientCareFinder() {
               </div>
               <div>
                 <h5 className="font-extrabold text-sm text-slate-900">Stitchless Ear Surgery</h5>
-                <p className="text-xs text-teal-700 font-semibold">(बिना चीरे का इलाज)</p>
+                <p className="text-xs text-teal-700 font-semibold">Transcanal Microsurgery</p>
                 <p className="text-[11px] text-slate-500 mt-1 leading-normal">
                   Done through ear canal via endoscopy. No cuts behind the ear &amp; no stitches.
                 </p>
@@ -332,7 +329,7 @@ export default function PatientCareFinder() {
               </div>
               <div>
                 <h5 className="font-extrabold text-sm text-slate-900">24-Hour Daycare Discharge</h5>
-                <p className="text-xs text-teal-700 font-semibold">(उसी दिन घर वापसी)</p>
+                <p className="text-xs text-teal-700 font-semibold">Same-Day Home Recovery</p>
                 <p className="text-[11px] text-slate-500 mt-1 leading-normal">
                   Morning admission, evening home recovery. No prolonged hospital stay.
                 </p>
@@ -345,7 +342,7 @@ export default function PatientCareFinder() {
               </div>
               <div>
                 <h5 className="font-extrabold text-sm text-slate-900">100% Cashless Mediclaim</h5>
-                <p className="text-xs text-teal-700 font-semibold">(कैशलेस मेडिक्लेम)</p>
+                <p className="text-xs text-teal-700 font-semibold">All Major TPAs Supported</p>
                 <p className="text-[11px] text-slate-500 mt-1 leading-normal">
                   Hassle-free pre-authorization with all major insurance companies &amp; TPAs.
                 </p>
@@ -368,7 +365,7 @@ export default function PatientCareFinder() {
                   style={{ backgroundColor: "#f59e0b", color: "#0f172a" }}
                 >
                   <FileText size={13} />
-                  <span>SECOND OPINION DESK (दूसरी राय की सुविधा)</span>
+                  <span>SECOND OPINION DESK</span>
                 </span>
                 <h3
                   className="text-xl sm:text-2xl lg:text-3xl font-black leading-tight"
@@ -380,13 +377,13 @@ export default function PatientCareFinder() {
                   className="text-xs sm:text-sm leading-relaxed font-normal"
                   style={{ color: "#e2e8f0" }}
                 >
-                  क्या किसी अन्य अस्पताल या डॉक्टर ने आपको सर्जरी बताई है? अपनी <strong style={{ color: "#ffffff", fontWeight: 700 }}>CT Scan / MRI रिपोर्ट या डॉक्टर की पर्ची</strong> व्हाट्सएप पर भेजें और डॉ. (प्रो.) धीरेंद्र सिंह कुशवाह से निष्पक्ष एवं सही सलाह लें।
+                  Has another hospital or doctor recommended surgery? Share your <strong style={{ color: "#ffffff", fontWeight: 700 }}>CT Scan / MRI report or prescription</strong> on WhatsApp to receive an unbiased, expert clinical evaluation from Dr. (Prof.) Dhirendra Singh Kushwah.
                 </p>
               </div>
 
               <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0 w-full sm:w-auto">
                 <a
-                  href="https://wa.me/919311449825?text=Hello%20Dr.%20Dhirendra%20Singh%20Kushwah,%20maine%20doosre%20doctor%20ko%20dikhaya%20tha%20unhone%20surgery%20boli%20hai.%20Main%20apni%20report/parchi%20bhej%20kar%20second%20opinion%20lena%20chahta%20hoon."
+                  href="https://wa.me/919311449825?text=Hello%20Dr.%20Dhirendra%20Singh%20Kushwah,%20I%20was%20advised%20ENT%20surgery%20elsewhere%20and%20would%20like%20to%20share%20my%20reports%20for%20a%20second%20opinion."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="pcf-btn-whatsapp-parchi pcf-whatsapp-pulse w-full sm:w-auto px-6 py-3.5 rounded-2xl text-white font-extrabold text-sm shadow-xl transition flex items-center justify-center gap-2.5 cursor-pointer"
@@ -396,7 +393,7 @@ export default function PatientCareFinder() {
                   }}
                 >
                   <MessageCircle size={18} />
-                  <span>WhatsApp Par Parchi Bhejein</span>
+                  <span>Send Report on WhatsApp</span>
                 </a>
 
                 <a
@@ -433,7 +430,7 @@ export default function PatientCareFinder() {
               </div>
 
               <a
-                href="https://maps.google.com"
+                href="https://www.google.com/maps/search/?api=1&query=ORL+International+Group+of+Hospitals+Jasola+Vihar+New+Delhi+110025"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs font-bold text-teal-700 hover:text-teal-900 flex items-center gap-1"

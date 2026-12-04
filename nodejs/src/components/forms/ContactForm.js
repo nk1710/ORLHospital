@@ -8,13 +8,27 @@ import FormInput from "../ui/FormInput";
 import FormSelect from "../ui/FormSelect";
 import { formFields } from "@/lib/formConfig";
 import FormLoader from "../ui/FormLoader";
+import SuccessModal from "../ui/SuccessModal";
 
 export default function ContactForm() {
-  const { formData, handleChange, handleSubmit, loading } = useFormHandler("appointment");
+  const {
+    formData,
+    handleChange,
+    handleSubmit,
+    loading,
+    error,
+    showSuccess,
+    setShowSuccess,
+  } = useFormHandler("appointment");
 
   return (
     <div className="w-full max-w-md mx-auto">
       <FormLoader open={loading} />
+      <SuccessModal
+        open={showSuccess}
+        onClose={() => setShowSuccess(false)}
+        message="Your appointment request has been submitted successfully!"
+      />
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
@@ -41,7 +55,7 @@ export default function ContactForm() {
                       placeholder={field.placeholder}
                       required={field.required}
                       maxLength={field.maxLength}
-                      pattern={field.pattern}
+                      autoComplete={field.autoComplete}
                     />
                   );
                 }
@@ -62,6 +76,12 @@ export default function ContactForm() {
 
                 return null;
               })}
+
+              {error && (
+                <div className="rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs font-medium text-red-700">
+                  {error}
+                </div>
+              )}
 
               <Button
                 type="submit"

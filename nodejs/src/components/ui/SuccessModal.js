@@ -12,7 +12,7 @@ export default function SuccessModal({ open, onClose, message = "Data saved succ
     if (!open) return null;
 
     return (
-        <div className="fixed inset-0 m-3 z-50 flex items-center justify-center bg-black/60 pointer-events-none">
+        <div className="fixed inset-0 m-3 z-[100000] flex items-center justify-center bg-black/60 pointer-events-none">
             <div className="bg-white mt-3 rounded-xl shadow-2xl p-8 text-center max-w-sm pointer-events-auto animate-in fade-in zoom-in duration-300">
                 <div className="w-16 h-16 m-3 bg-green-100 rounded-full flex items-center justify-center mx-auto">
                     <Check className="w-8 h-8 text-green-600" strokeWidth={3} />

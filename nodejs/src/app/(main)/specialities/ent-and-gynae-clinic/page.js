@@ -33,7 +33,7 @@ export async function generateMetadata() {
       title:
         "ENT & Gynaecology Clinic in Delhi | Dr. Pooja Choudhary",
       description:
-        "Comprehensive women's health and ENT care in Safdarjung Enclave, Delhi. विशेषज्ञ care for pregnancy, IVF, infertility & ENT treatments.",
+        "Comprehensive women's health and ENT care in Safdarjung Enclave, Delhi. Specialist care for pregnancy, IVF, infertility & ENT treatments.",
       url: url,
       siteName: "ENT & Gynae Clinic Delhi",
       type: "website",

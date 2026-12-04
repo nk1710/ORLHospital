@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { sendEmail } from "@/lib/sendEmail";
 import { buildEmailTemplate } from "@/lib/template/baseTemplate";
 import { recordLead } from "@/lib/leads";
+import { normalizeIndianPhone, isValidIndianPhone } from "@/lib/phone";
 
 export const runtime = "nodejs";
 
@@ -24,14 +25,8 @@ export async function POST(req) {
       );
     }
 
-    const normalizedNumber = phone.toString().replace(/\D/g, "");
-    const sanitizedNumber =
-      normalizedNumber.length === 12 && normalizedNumber.startsWith("91")
-        ? normalizedNumber.slice(2)
-        : normalizedNumber;
-
-    const phoneRegex = /^[6-9][0-9]{9}$/;
-    if (!phoneRegex.test(sanitizedNumber)) {
+    const sanitizedNumber = normalizeIndianPhone(phone);
+    if (!isValidIndianPhone(sanitizedNumber)) {
       return NextResponse.json(
         { success: false, message: "Please enter a valid 10-digit Indian mobile number." },
         { status: 400 }

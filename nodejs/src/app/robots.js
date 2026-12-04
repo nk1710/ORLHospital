@@ -11,7 +11,6 @@ export default function robots() {
           "/auth/",
           "/api/",
           "/tmp/",
-          "/_next/",
         ],
       },
       {

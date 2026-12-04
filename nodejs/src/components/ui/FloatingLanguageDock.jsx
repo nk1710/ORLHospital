@@ -30,6 +30,29 @@ export default function FloatingLanguageDock() {
         document.documentElement.dir = "rtl";
       }
 
+      // Lazy-load Google Translate only when a non-English language is active
+      if (typeof window !== "undefined") {
+        window.googleTranslateElementInit = function () {
+          try {
+            new window.google.translate.TranslateElement(
+              {
+                pageLanguage: "en",
+                includedLanguages: "hi,bn,pa,ur,gu,mr,en,ar,ru,sw,fr,fa,ne",
+                autoDisplay: false,
+              },
+              "google_translate_element"
+            );
+          } catch (e) {}
+        };
+        if (!document.getElementById("google-translate-script")) {
+          const script = document.createElement("script");
+          script.id = "google-translate-script";
+          script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+          script.async = true;
+          document.body.appendChild(script);
+        }
+      }
+
       // Automatically sync with Google Translate select combo once DOM element mounts
       let attempts = 0;
       const interval = setInterval(() => {
@@ -146,7 +169,7 @@ export default function FloatingLanguageDock() {
           <div className="px-2 py-1.5 border-b border-slate-100 mb-2.5 flex items-center justify-between">
             <span className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
               <Globe size={14} className="text-teal-600" />
-              <span>Select Language / भाषा चुनें</span>
+              <span>Select Language</span>
             </span>
             <button
               type="button"
@@ -161,7 +184,7 @@ export default function FloatingLanguageDock() {
           {/* Group 1: Domestic India */}
           <div className="mb-3">
             <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider px-2 block mb-1">
-              🇮🇳 Domestic India (भारत के मरीज)
+              🇮🇳 Indian Regional Languages
             </span>
             <div className="grid grid-cols-2 gap-1 text-xs">
               {indiaLanguages.map((l) => (
@@ -187,7 +210,7 @@ export default function FloatingLanguageDock() {
           {/* Group 2: International */}
           <div>
             <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider px-2 block mb-1">
-              🌍 International Medical Tourism (विदेशी मरीज)
+              🌍 International Patients
             </span>
             <div className="grid grid-cols-2 gap-1 text-xs">
               {globalLanguages.map((l) => (
@@ -241,7 +264,7 @@ export default function FloatingLanguageDock() {
         {/* Hover Tooltip (Shown on PC when closed) */}
         {!isOpen && (
           <span className="absolute right-full mr-3 top-1/2 -translate-y-1/2 bg-slate-900 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none shadow-md">
-            Change Language / भाषा बदलें
+            Change Language
           </span>
         )}
       </button>

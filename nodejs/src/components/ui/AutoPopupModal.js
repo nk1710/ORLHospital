@@ -3,6 +3,8 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Phone, User, CheckCircle2, MessageCircle } from "lucide-react";
+import { normalizeIndianPhone, isValidIndianPhone } from "@/lib/phone";
+import { GTMEvents } from "@/lib/gtm";
 
 export default function AutoPopupModal() {
   const [open, setOpen] = useState(false);
@@ -69,17 +71,13 @@ export default function AutoPopupModal() {
     setErrorMsg("");
 
     if (!name.trim()) {
-      setErrorMsg("Kripya apna naam dalein.");
+      setErrorMsg("Please enter your name.");
       return;
     }
 
-    const cleanPhone = phone.replace(/\D/g, "");
-    const sanitized = cleanPhone.length === 12 && cleanPhone.startsWith("91") 
-      ? cleanPhone.slice(2) 
-      : cleanPhone;
-
-    if (!/^[6-9][0-9]{9}$/.test(sanitized)) {
-      setErrorMsg("Kripya 10-digit mobile number dalein.");
+    const sanitized = normalizeIndianPhone(phone);
+    if (!isValidIndianPhone(sanitized)) {
+      setErrorMsg("Please enter a valid 10-digit mobile number.");
       return;
     }
 
@@ -99,15 +97,20 @@ export default function AutoPopupModal() {
 
       const data = await res.json();
       if (data.success) {
+        GTMEvents.formSubmit("popup", "quick_callback", "General ENT");
         setSubmitted(true);
         try {
           localStorage.setItem(SUBMIT_KEY, "true");
         } catch (err) {}
       } else {
-        setErrorMsg(data.message || "Something went wrong.");
+        const msg = data.message || "Something went wrong.";
+        setErrorMsg(msg);
+        GTMEvents.formError("popup", msg);
       }
     } catch (err) {
-      setErrorMsg("Network error. Direct call: +91-9311449825");
+      const msg = "Network error. Direct call: +91-9311449825";
+      setErrorMsg(msg);
+      GTMEvents.formError("popup", msg);
     } finally {
       setLoading(false);
     }
@@ -221,7 +224,7 @@ export default function AutoPopupModal() {
                 Free Doctor Consultation?
               </h4>
               <p style={{ fontSize: "12px", margin: 0, color: "#e6fffa", fontWeight: 500 }}>
-                10 मिनट में डॉ. कुशवाह की टीम से कॉल पाएं
+                Receive a callback from Dr. Kushwah&apos;s team within 10 minutes
               </p>
             </div>
 
@@ -233,7 +236,7 @@ export default function AutoPopupModal() {
                   {/* Name Input */}
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 700, color: "#334155", marginBottom: "4px" }}>
-                      Aapka Naam (Your Name)
+                      Patient Full Name
                     </label>
                     <div style={{ position: "relative" }}>
                       <span
@@ -253,7 +256,7 @@ export default function AutoPopupModal() {
                         type="text"
                         value={name}
                         onChange={(e) => setName(e.target.value)}
-                        placeholder="Ramesh Kumar"
+                        placeholder="Enter your full name"
                         style={{
                           width: "100%",
                           padding: "9px 12px 9px 34px",
@@ -304,7 +307,8 @@ export default function AutoPopupModal() {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="10-digit mobile number"
-                        maxLength={10}
+                        maxLength={16}
+                        autoComplete="tel"
                         style={{
                           width: "100%",
                           padding: "9px 12px",
@@ -367,7 +371,7 @@ export default function AutoPopupModal() {
                     ) : (
                       <>
                         <Phone size={14} style={{ color: "#ffffff" }} />
-                        <span>Call Me Back (कॉल पाएं) &rarr;</span>
+                        <span>Request Callback &rarr;</span>
                       </>
                     )}
                   </button>
@@ -407,14 +411,14 @@ export default function AutoPopupModal() {
                     <CheckCircle2 size={30} />
                   </div>
                   <h5 style={{ fontSize: "16px", fontWeight: 800, color: "#0f172a", margin: "0 0 4px" }}>
-                    Request Sent! (रिक्वेस्ट मिल गई)
+                    Request Sent!
                   </h5>
                   <p style={{ fontSize: "12px", color: "#64748b", margin: "0 0 14px", lineHeight: 1.4 }}>
-                    Dr. Kushwah ki team aapko <strong style={{ color: "#0d9488" }}>10-15 minute</strong> me call karegi.
+                    Dr. Kushwah&apos;s team will call you within <strong style={{ color: "#0d9488" }}>10-15 minutes</strong>.
                   </p>
 
                   <a
-                    href="https://wa.me/919311449825?text=Hello%20Dr.%20Dhirendra%20Singh%20Kushwah,%20maine%20website%20par%20callback%20request%20ki%20thi."
+                    href="https://wa.me/919311449825?text=Hello%20Dr.%20Dhirendra%20Singh%20Kushwah,%20I%20submitted%20a%20callback%20request%20on%20your%20website."
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{
@@ -435,7 +439,7 @@ export default function AutoPopupModal() {
                     }}
                   >
                     <MessageCircle size={14} />
-                    <span>WhatsApp Par Baat Karein</span>
+                    <span>Chat on WhatsApp</span>
                   </a>
 
                   <button

@@ -13,7 +13,7 @@ try {
 } catch (e) {}
 
 const CONFIG = {
-  domain: "https://www.drdhirendrasinghkushwah.in",
+  domain: "https://www.drdhirendrasinghkushwah.com",
   blogsPath: path.join(__dirname, "..", "nodejs", "data", "blogs.json"),
   apiKey: process.env.GEMINI_API_KEY || localKey,
   model: "gemini-3.1-flash-lite",
@@ -224,7 +224,7 @@ function chooseImage(category, target) {
 async function pingIndexNow(urlList) {
   try {
     const payload = {
-      host: "www.drdhirendrasinghkushwah.in",
+      host: "www.drdhirendrasinghkushwah.com",
       key: CONFIG.indexNowKey,
       keyLocation: `${CONFIG.domain}/${CONFIG.indexNowKey}.txt`,
       urlList: Array.isArray(urlList) ? urlList : [urlList]

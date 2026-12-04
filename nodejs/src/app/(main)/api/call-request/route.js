@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { sendEmail } from "@/lib/sendEmail";
 import { buildEmailTemplate } from "@/lib/template/baseTemplate";
 import { recordLead } from "@/lib/leads";
+import { normalizeIndianPhone, isValidIndianPhone } from "@/lib/phone";
 
 export const runtime = "nodejs";
 
@@ -29,31 +30,38 @@ export async function POST(req) {
     const body = await req.json();
     const { name, phone, city, department, message } = body;
 
-    if (!name || !phone || !city) {
+    if (!name?.trim() || !phone || !city?.trim()) {
       return NextResponse.json(
-        { success: false, message: "All required fields must be filled" },
+        { success: false, message: "Please fill in your name, phone number, and city." },
         { status: 400 }
       );
     }
 
-    if (!/^[6-9][0-9]{9}$/.test(phone)) {
+    const sanitizedPhone = normalizeIndianPhone(phone);
+    if (!isValidIndianPhone(sanitizedPhone)) {
       return NextResponse.json(
-        { success: false, message: "Invalid phone number" },
+        { success: false, message: "Please enter a valid 10-digit Indian mobile number." },
         { status: 400 }
       );
     }
 
     const recorded = await recordLead({
       type: "callback",
-      name,
-      phone,
-      city,
+      name: name.trim(),
+      phone: sanitizedPhone,
+      city: city.trim(),
       department: department || "General ENT",
       message: message || "Urgent Callback Requested",
     });
 
     try {
-      await sendCallRequestEmail({ name, phone, city, department, message });
+      await sendCallRequestEmail({
+        name: name.trim(),
+        phone: sanitizedPhone,
+        city: city.trim(),
+        department,
+        message,
+      });
     } catch (emailErr) {
       console.warn("Callback email notification:", emailErr.message);
     }

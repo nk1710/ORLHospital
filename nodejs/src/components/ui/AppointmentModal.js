@@ -4,6 +4,8 @@ import { useState, useEffect, useRef } from "react";
 import { X, User, Phone, Mail, MapPin, ChevronDown } from "lucide-react";
 import FormLoader from "@/components/ui/FormLoader";
 import SuccessModal from "@/components/ui/SuccessModal";
+import { normalizeIndianPhone, isValidIndianPhone, isValidEmail } from "@/lib/phone";
+import { GTMEvents } from "@/lib/gtm";
 
 const inputStyle =
     "w-full h-11 px-4 rounded-md bg-white/10 text-white border border-white/20 placeholder:text-white/50 focus:outline-none focus:ring-1 focus:ring-white/40 transition-all duration-200";
@@ -22,14 +24,17 @@ export default function AppointmentModal({ open, onClose }) {
     const [formData, setFormData] = useState(EMPTY_FORM);
     const [loading, setLoading] = useState(false);
     const [showSuccess, setShowSuccess] = useState(false);
+    const [error, setError] = useState("");
     const overlayRef = useRef(null);
 
     useEffect(() => {
         if (open) {
             document.body.style.overflow = "hidden";
+            setError("");
         } else {
             document.body.style.overflow = "";
             setFormData(EMPTY_FORM);
+            setError("");
         }
         return () => {
             document.body.style.overflow = "";
@@ -45,11 +50,41 @@ export default function AppointmentModal({ open, onClose }) {
         return () => window.removeEventListener("keydown", onKey);
     }, [onClose]);
 
-    const handleChange = (e) =>
+    const handleChange = (e) => {
+        if (error) setError("");
         setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+    };
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        setError("");
+
+        const trimmedName = formData.name.trim();
+        const trimmedCity = formData.city.trim();
+        const sanitizedPhone = normalizeIndianPhone(formData.number);
+        const trimmedEmail = formData.email.trim();
+
+        if (!trimmedName || !trimmedCity || !formData.number.trim()) {
+            const msg = "Please fill in your name, phone number, and city.";
+            setError(msg);
+            GTMEvents.formError(trimmedCity || "modal", msg);
+            return;
+        }
+
+        if (!isValidIndianPhone(sanitizedPhone)) {
+            const msg = "Please enter a valid 10-digit Indian mobile number.";
+            setError(msg);
+            GTMEvents.formError(trimmedCity, msg);
+            return;
+        }
+
+        if (trimmedEmail && !isValidEmail(trimmedEmail)) {
+            const msg = "Please enter a valid email address.";
+            setError(msg);
+            GTMEvents.formError(trimmedCity, msg);
+            return;
+        }
+
         setLoading(true);
 
         try {
@@ -60,6 +95,10 @@ export default function AppointmentModal({ open, onClose }) {
                 },
                 body: JSON.stringify({
                     ...formData,
+                    name: trimmedName,
+                    city: trimmedCity,
+                    email: trimmedEmail,
+                    number: sanitizedPhone,
                     type: "appointment",
                 }),
             });
@@ -67,14 +106,19 @@ export default function AppointmentModal({ open, onClose }) {
             const data = await response.json();
 
             if (data.success) {
+                GTMEvents.formSubmit(trimmedCity, "modal", formData.department || "General ENT");
                 setShowSuccess(true);
                 setFormData(EMPTY_FORM);
             } else {
-                alert(data.message || "Failed to submit form");
+                const msg = data.message || "Failed to submit form. Please try again.";
+                setError(msg);
+                GTMEvents.formError(trimmedCity, msg);
             }
-        } catch (error) {
-            console.error("Error:", error);
-            alert("An error occurred. Please try again.");
+        } catch (err) {
+            console.error("Error:", err);
+            const msg = "Network error. Please call +91-9311449825 directly.";
+            setError(msg);
+            GTMEvents.formError(trimmedCity || "modal", msg);
         } finally {
             setLoading(false);
         }
@@ -147,8 +191,8 @@ export default function AppointmentModal({ open, onClose }) {
                             value={formData.number}
                             onChange={handleChange}
                             placeholder="Phone Number *"
-                            pattern="[0-9]{10}"
-                            maxLength={10}
+                            maxLength={16}
+                            autoComplete="tel"
                             className={inputStyle + " pr-10"}
                             required
                         />
@@ -211,6 +255,12 @@ export default function AppointmentModal({ open, onClose }) {
                         </select>
                         <ChevronDown strokeWidth={1} className={iconStyle} />
                     </div>
+
+                    {error && (
+                        <div className="md:col-span-2 rounded-md border border-red-400/40 bg-red-950/60 px-3 py-2 text-xs font-medium text-red-200">
+                            {error}
+                        </div>
+                    )}
 
                     <button
                         type="submit"

@@ -8,12 +8,13 @@
 //   <GTMScript />        → inside <head>
 //   <GTMNoScript />      → first child of <body>
 // ─────────────────────────────────────────────────────────────
-import { GTM_ID } from "@/lib/gtm";
+import { GTM_ID, GOOGLE_ADS_ID } from "@/lib/gtm";
 
 // Injected into <head> — renders standard Google tag scripts into raw SSR HTML
 // so Google Tag Assistant and connection crawlers detect it immediately.
 export function GTMScript() {
   const tagId = GTM_ID || "G-T33BSPH0Z0";
+  const adsConfig = GOOGLE_ADS_ID ? `gtag('config', '${GOOGLE_ADS_ID}');` : "";
 
   return (
     <>
@@ -28,8 +29,10 @@ export function GTMScript() {
           __html: `
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
+            window.gtag = window.gtag || gtag;
             gtag('js', new Date());
             gtag('config', '${tagId}');
+            ${adsConfig}
           `,
         }}
       />

@@ -4,6 +4,8 @@ import React, { useState } from 'react';
 import { Mail, MapPin, Phone, User, ChevronDown, Calendar, ShieldCheck, Clock, CheckCircle } from "lucide-react";
 import FormLoader from "@/components/ui/FormLoader";
 import SuccessModal from "@/components/ui/SuccessModal";
+import { normalizeIndianPhone, isValidIndianPhone, isValidEmail } from "@/lib/phone";
+import { GTMEvents } from "@/lib/gtm";
 import './GMBBar.css';
 
 const GMBBar = () => {
@@ -17,14 +19,44 @@ const GMBBar = () => {
 
   const [loading, setLoading] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
+  const [error, setError] = useState("");
 
   const handleChange = (e) => {
     const { name, value } = e.target;
+    if (error) setError("");
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setError("");
+
+    const trimmedName = formData.name.trim();
+    const trimmedCity = formData.city.trim();
+    const sanitizedPhone = normalizeIndianPhone(formData.number);
+    const trimmedEmail = formData.email.trim();
+
+    if (!trimmedName || !trimmedCity || !formData.number.trim()) {
+      const msg = "Please enter your name, mobile number, and city.";
+      setError(msg);
+      GTMEvents.formError(trimmedCity || "homepage", msg);
+      return;
+    }
+
+    if (!isValidIndianPhone(sanitizedPhone)) {
+      const msg = "Please enter a valid 10-digit Indian mobile number.";
+      setError(msg);
+      GTMEvents.formError(trimmedCity, msg);
+      return;
+    }
+
+    if (trimmedEmail && !isValidEmail(trimmedEmail)) {
+      const msg = "Please enter a valid email address.";
+      setError(msg);
+      GTMEvents.formError(trimmedCity, msg);
+      return;
+    }
+
     setLoading(true);
 
     try {
@@ -35,6 +67,10 @@ const GMBBar = () => {
         },
         body: JSON.stringify({
           ...formData,
+          name: trimmedName,
+          city: trimmedCity,
+          email: trimmedEmail,
+          number: sanitizedPhone,
           type: 'appointment',
         }),
       });
@@ -42,6 +78,7 @@ const GMBBar = () => {
       const data = await response.json();
 
       if (data.success) {
+        GTMEvents.formSubmit(trimmedCity, "gmb_bar", formData.department || "General ENT");
         setShowSuccess(true);
         setFormData({
           name: "",
@@ -51,11 +88,15 @@ const GMBBar = () => {
           department: "",
         });
       } else {
-        alert(data.message || 'Failed to submit form');
+        const msg = data.message || 'Failed to submit form. Please try again.';
+        setError(msg);
+        GTMEvents.formError(trimmedCity, msg);
       }
-    } catch (error) {
-      console.error('Error:', error);
-      alert('An error occurred. Please try again.');
+    } catch (err) {
+      console.error('Error:', err);
+      const msg = 'Network error. Please call +91-9311449825 directly.';
+      setError(msg);
+      GTMEvents.formError(trimmedCity || "homepage", msg);
     } finally {
       setLoading(false);
     }
@@ -121,8 +162,8 @@ const GMBBar = () => {
                 value={formData.number}
                 onChange={handleChange}
                 placeholder="Phone Number *"
-                pattern="[0-9]{10}"
-                maxLength={10}
+                maxLength={16}
+                autoComplete="tel"
                 className={inputStyle + " pr-10"}
                 required
               />
@@ -179,6 +220,11 @@ const GMBBar = () => {
               {loading ? "Submitting..." : "Book Appointment"}
             </button>
           </form>
+          {error && (
+            <p className="mt-3 rounded-lg border border-red-400/40 bg-red-950/60 px-3 py-2 text-xs font-medium text-red-200">
+              {error}
+            </p>
+          )}
         </div>
       </div>
     </div>

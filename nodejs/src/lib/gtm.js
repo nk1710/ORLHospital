@@ -5,10 +5,16 @@
 // ─────────────────────────────────────────────────────────────
 
 export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "G-T33BSPH0Z0"; // Google Tag ID
+export const GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "";
+export const GOOGLE_ADS_LEAD_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_LEAD_LABEL || "";
 
 // ── Base gtag function ────────────────────────────────────────
 export function gtag() {
   if (typeof window === "undefined") return;
+  if (typeof window.gtag === "function") {
+    window.gtag.apply(window, arguments);
+    return;
+  }
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push(arguments);
 }
@@ -47,13 +53,26 @@ export const GTMEvents = {
       condition: problem,
     }),
 
-  formSubmit: (location, problem, department) =>
+  formSubmit: (location, problem, department) => {
     gtmEvent("form_submit", {
       form_id: "appointment",
       clinic_location: location,
       condition: problem,
       department,
-    }),
+    });
+    gtmEvent("generate_lead", {
+      currency: "INR",
+      value: 1,
+      form_id: "appointment",
+      clinic_location: location,
+      department,
+    });
+    if (GOOGLE_ADS_ID && GOOGLE_ADS_LEAD_LABEL) {
+      gtag("event", "conversion", {
+        send_to: `${GOOGLE_ADS_ID}/${GOOGLE_ADS_LEAD_LABEL}`,
+      });
+    }
+  },
 
   formError: (location, errorMsg) =>
     gtmEvent("form_error", {

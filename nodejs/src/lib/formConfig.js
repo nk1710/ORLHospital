@@ -12,8 +12,8 @@ export const formFields = [
       name: "number",
       typeAttr: "tel",
       placeholder: "10-digit Mobile Number",
-      maxLength: 10,
-      pattern: "[0-9]{10}",
+      maxLength: 16,
+      autoComplete: "tel",
       required: true,
     },
     {
@@ -21,8 +21,9 @@ export const formFields = [
       label: "E-mail",
       name: "email",
       typeAttr: "email",
-      placeholder: "Email Address",
-      required: true,
+      placeholder: "Email Address (optional)",
+      autoComplete: "email",
+      required: false,
     },
     {
       type: "input",

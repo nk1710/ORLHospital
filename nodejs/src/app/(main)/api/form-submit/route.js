@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
-import { getPool } from "@/lib/db";
 import { sendAppointmentEmail } from "@/lib/sendAppointmentEmail";
 import { recordLead } from "@/lib/leads";
+import { normalizeIndianPhone, isValidIndianPhone, isValidEmail } from "@/lib/phone";
 
 export const runtime = "nodejs";
 
@@ -10,49 +10,46 @@ export async function POST(req) {
     const body = await req.json();
     const { name, number, email, city, department, type = "appointment" } = body;
 
-    if (!name || !number || !city) {
+    if (!name?.trim() || !number || !city?.trim()) {
       return NextResponse.json(
-        { success: false, message: "All required fields must be filled" },
+        { success: false, message: "Please fill in your name, phone number, and city." },
         { status: 400 }
       );
     }
 
-    const normalizedNumber = number.toString().replace(/\D/g, "");
-    const sanitizedNumber =
-      normalizedNumber.length === 12 && normalizedNumber.startsWith("91")
-        ? normalizedNumber.slice(2)
-        : normalizedNumber;
-
-    const phoneRegex = /^[6-9][0-9]{9}$/;
-    if (!phoneRegex.test(sanitizedNumber)) {
+    const sanitizedNumber = normalizeIndianPhone(number);
+    if (!isValidIndianPhone(sanitizedNumber)) {
       return NextResponse.json(
-        { success: false, message: "Invalid phone number" },
+        { success: false, message: "Please enter a valid 10-digit Indian mobile number." },
         { status: 400 }
       );
     }
 
-    if (email) {
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailRegex.test(email)) {
-        return NextResponse.json(
-          { success: false, message: "Invalid email" },
-          { status: 400 }
-        );
-      }
+    if (email && email.trim() && !isValidEmail(email)) {
+      return NextResponse.json(
+        { success: false, message: "Please enter a valid email address." },
+        { status: 400 }
+      );
     }
 
     // Record lead in verified store & DB
     const recorded = await recordLead({
       type,
-      name,
+      name: name.trim(),
       phone: sanitizedNumber,
-      email,
-      city,
+      email: email?.trim() || "",
+      city: city.trim(),
       department: department || "General ENT",
     });
 
     try {
-      await sendAppointmentEmail({ name, number: sanitizedNumber, email, city, department });
+      await sendAppointmentEmail({
+        name: name.trim(),
+        number: sanitizedNumber,
+        email: email?.trim() || "",
+        city: city.trim(),
+        department,
+      });
     } catch (emailError) {
       console.warn("Appointment email notification:", emailError.message);
     }

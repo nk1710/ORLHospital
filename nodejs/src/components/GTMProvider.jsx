@@ -2,13 +2,12 @@
 // ─────────────────────────────────────────────────────────────
 // components/GTMProvider.jsx
 //
-// Fires a virtual pageview on every Next.js client-side navigation.
-// Uses usePathname() and window.location.search inside useEffect
-// to guarantee 100% clean static prerendering with ZERO CSR bailout.
+// Fires a virtual pageview on every Next.js client-side navigation
+// and tracks phone (tel:) and WhatsApp (wa.me) CTA clicks globally.
 // ─────────────────────────────────────────────────────────────
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import { gtmPageview } from "@/lib/gtm";
+import { gtmPageview, GTMEvents } from "@/lib/gtm";
 
 export default function GTMProvider() {
   const pathname = usePathname();
@@ -26,6 +25,22 @@ export default function GTMProvider() {
     }, 0);
 
     return () => clearTimeout(timer);
+  }, [pathname]);
+
+  useEffect(() => {
+    const handleCtaClick = (e) => {
+      const anchor = e.target?.closest?.("a");
+      if (!anchor) return;
+      const href = anchor.getAttribute("href") || "";
+      if (href.startsWith("tel:")) {
+        GTMEvents.phoneClick(pathname || "/", anchor.getAttribute("aria-label") || "tel_link");
+      } else if (href.includes("wa.me/") || href.includes("api.whatsapp.com")) {
+        GTMEvents.whatsappClick(pathname || "/");
+      }
+    };
+
+    document.addEventListener("click", handleCtaClick, true);
+    return () => document.removeEventListener("click", handleCtaClick, true);
   }, [pathname]);
 
   return null;
