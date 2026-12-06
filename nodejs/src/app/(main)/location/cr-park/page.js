@@ -196,13 +196,6 @@ export default async function CRParkPage() {
 
         priceRange: "₹₹₹",
 
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "5.0",
-          bestRating: "5",
-          ratingCount: "742",
-          reviewCount: "742",
-        },
 
         sameAs: [
           "https://www.facebook.com/people/Dr-Dhirendra-Singh-Kushwah/61560817359879/",
@@ -301,13 +294,6 @@ export default async function CRParkPage() {
         image:
           "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
 
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "5.0",
-          bestRating: "5",
-          ratingCount: "742",
-          reviewCount: "742",
-        },
 
         medicalSpecialty: "Otolaryngology",
 

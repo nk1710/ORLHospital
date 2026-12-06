@@ -1,22 +1,30 @@
 import bcrypt from "bcrypt";
 import crypto from "crypto";
 import { getPool } from "@/lib/db";
+import { signJWT } from "@/lib/auth/jwt";
+
+// Constant-time string comparison (avoids timing attacks on the password check).
+function safeEqual(a, b) {
+  const ha = crypto.createHash("sha256").update(a).digest();
+  const hb = crypto.createHash("sha256").update(b).digest();
+  return crypto.timingSafeEqual(ha, hb);
+}
 
 export async function loginUser(email, password) {
   const normalizedEmail = (email || "").trim().toLowerCase();
   const trimmedPassword = (password || "").trim();
 
-  // 1. Built-in Super Admin Credentials for Local & Production Fallback
+  // 1. Single built-in admin, configured ONLY through env variables
+  //    (ADMIN_EMAIL / ADMIN_PASSWORD). Disabled if either is unset.
+  const adminEmail = (process.env.ADMIN_EMAIL || "").trim().toLowerCase();
+  const adminPassword = process.env.ADMIN_PASSWORD || "";
   if (
-    (normalizedEmail === "drdhirendrasinghent@gmail.com" ||
-      normalizedEmail === "admin@orlhospital.com" ||
-      normalizedEmail === "admin") &&
-    (trimmedPassword === "admin123" ||
-      trimmedPassword === "DrDhirendra@2026$" ||
-      trimmedPassword === "admin")
+    adminEmail &&
+    adminPassword.length >= 12 &&
+    safeEqual(normalizedEmail, adminEmail) &&
+    safeEqual(trimmedPassword, adminPassword)
   ) {
-    const sessionId = crypto.randomBytes(32).toString("hex");
-    return sessionId;
+    return signJWT({ sub: "env-admin", email: adminEmail, role: "admin" });
   }
 
   // 2. Database validation if MySQL connection is active
@@ -33,19 +41,8 @@ export async function loginUser(email, password) {
     const valid = await bcrypt.compare(trimmedPassword, user.password_hash);
     if (!valid) throw new Error("Invalid credentials");
 
-    const sessionId = crypto.randomBytes(32).toString("hex");
-    const expiresAt = new Date(Date.now() + 24 * 60 * 60 * 1000);
-
-    try {
-      await pool.execute(
-        "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)",
-        [sessionId, user.id, expiresAt]
-      );
-    } catch (e) {
-      // Session table may not exist yet; session is managed via encrypted cookie
-    }
-
-    return sessionId;
+    // Signed token: the proxy verifies it on every dashboard / admin API request.
+    return signJWT({ sub: String(user.id), email: normalizedEmail, role: "admin" });
   } catch (err) {
     console.error("Database auth attempt failed:", err.message);
     throw new Error("Invalid credentials");

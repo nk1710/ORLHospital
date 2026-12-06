@@ -24,3 +24,11 @@ yarn-error.log*
 .DS_Store
 Thumbs.db
 
+
+# Patient lead data (private, never commit)
+**/data/leads.json
+
+# Server logs & stray files
+**/console.log
+**/stderr.log
+*.lnk

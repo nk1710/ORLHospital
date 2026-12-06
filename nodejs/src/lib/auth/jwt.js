@@ -1,6 +1,10 @@
-const JWT_SECRET = process.env.JWT_SECRET || "drdhirendrasingh-cms-jwt-secret-key-32-chars-long";
-
+// The secret MUST come from the environment. No fallback: a hard-coded secret
+// in a public repo would let anyone forge an admin session.
 async function getCryptoKey() {
+  const JWT_SECRET = process.env.JWT_SECRET;
+  if (!JWT_SECRET || JWT_SECRET.length < 32) {
+    throw new Error("JWT_SECRET env variable is missing or shorter than 32 characters");
+  }
   const enc = new TextEncoder();
   return crypto.subtle.importKey(
     "raw",

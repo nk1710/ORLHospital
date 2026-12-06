@@ -201,7 +201,6 @@ export default async function LocationHubPage() {
           addressLocality: loc.area,
           addressCountry: "IN",
         },
-        aggregateRating: DOCTOR_PHYSICIAN_SCHEMA.aggregateRating,
       })),
       DOCTOR_PHYSICIAN_SCHEMA,
       ORL_HOSPITAL_SCHEMA,

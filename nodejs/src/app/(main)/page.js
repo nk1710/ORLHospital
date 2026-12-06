@@ -351,12 +351,6 @@ export default async function Home() {
         "telephone": "+91-9311449825",
         "priceRange": "₹₹",
         "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "bestRating": "5",
-          "ratingCount": "725"
-        },
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Plot No. 89, Pocket-1, Near Living Style Mall, Jasola Vihar",
@@ -477,12 +471,6 @@ export default async function Home() {
           "addressRegion": "Delhi",
           "postalCode": "110025",
           "addressCountry": "IN"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "bestRating": "5",
-          "ratingCount": "725"
         },
         "department": [
           { "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-jasola" },

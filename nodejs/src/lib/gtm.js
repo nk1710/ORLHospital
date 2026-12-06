@@ -7,6 +7,15 @@
 export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "G-T33BSPH0Z0"; // Google Tag ID
 export const GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "";
 export const GOOGLE_ADS_LEAD_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_LEAD_LABEL || "";
+export const GOOGLE_ADS_CALL_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_CALL_LABEL || "";
+export const GOOGLE_ADS_WHATSAPP_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_WHATSAPP_LABEL || "";
+
+// Sends a Google Ads conversion only when both the Ads ID and the label are configured.
+function adsConversion(label) {
+  if (GOOGLE_ADS_ID && label) {
+    gtag("event", "conversion", { send_to: `${GOOGLE_ADS_ID}/${label}` });
+  }
+}
 
 // ── Base gtag function ────────────────────────────────────────
 export function gtag() {
@@ -67,11 +76,7 @@ export const GTMEvents = {
       clinic_location: location,
       department,
     });
-    if (GOOGLE_ADS_ID && GOOGLE_ADS_LEAD_LABEL) {
-      gtag("event", "conversion", {
-        send_to: `${GOOGLE_ADS_ID}/${GOOGLE_ADS_LEAD_LABEL}`,
-      });
-    }
+    adsConversion(GOOGLE_ADS_LEAD_LABEL);
   },
 
   formError: (location, errorMsg) =>
@@ -82,17 +87,21 @@ export const GTMEvents = {
     }),
 
   // CTA clicks
-  phoneClick: (location, source) =>
+  phoneClick: (location, source) => {
     gtmEvent("phone_click", {
       phone_number: "+91-9311449825",
       clinic_location: location,
       click_source: source, // "header" | "cta_block" | "footer"
-    }),
+    });
+    adsConversion(GOOGLE_ADS_CALL_LABEL);
+  },
 
-  whatsappClick: (location) =>
+  whatsappClick: (location) => {
     gtmEvent("whatsapp_click", {
       clinic_location: location,
-    }),
+    });
+    adsConversion(GOOGLE_ADS_WHATSAPP_LABEL);
+  },
 
   ctaClick: (label, destination) =>
     gtmEvent("cta_click", {

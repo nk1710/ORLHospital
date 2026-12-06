@@ -1,6 +1,13 @@
 import fs from "fs";
 import path from "path";
+import crypto from "crypto";
 import { getPool } from "./db";
+
+// Unique, readable lead ID, e.g. ENQ-20261205-7F3A9C (IST date + 6 random hex chars).
+function newLeadId() {
+  const ist = new Date(Date.now() + 5.5 * 60 * 60 * 1000).toISOString().slice(0, 10).replace(/-/g, "");
+  return `ENQ-${ist}-${crypto.randomBytes(3).toString("hex").toUpperCase()}`;
+}
 import { getAllBlogs } from "./blog";
 
 const DATA_FILE = path.resolve(process.cwd(), "data", "leads.json");
@@ -45,7 +52,7 @@ export async function recordLead({
   message = "",
 }) {
   const newLead = {
-    id: `ENQ-${Date.now().toString().slice(-4)}`,
+    id: newLeadId(),
     name: name?.trim() || "Anonymous Patient",
     phone: phone?.toString().trim() || "",
     email: email?.trim() || "",

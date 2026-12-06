@@ -19,14 +19,6 @@ export const DOCTOR_PHYSICIAN_SCHEMA = {
       educationalLevel: "MS (ENT), DNB, Senior Professor of Otolaryngology",
     },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5.0",
-    bestRating: "5",
-    worstRating: "1",
-    ratingCount: "742",
-    reviewCount: "742",
-  },
 };
 
 export const ORL_HOSPITAL_SCHEMA = {
@@ -42,14 +34,6 @@ export const ORL_HOSPITAL_SCHEMA = {
     addressLocality: "New Delhi",
     postalCode: "110019",
     addressCountry: "IN",
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5.0",
-    bestRating: "5",
-    worstRating: "1",
-    ratingCount: "742",
-    reviewCount: "742",
   },
 };
 

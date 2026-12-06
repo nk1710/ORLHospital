@@ -65,24 +65,93 @@ export async function proxy(request) {
     );
   }
 
+  // ── auth: verify the signed session token (not just that a cookie exists)
   const cookieStore = await cookies();
+  const token = cookieStore.get("session_id")?.value;
+  const user = token ? await verifyJWT(token) : null;
 
+  // Admin-only API routes: lead data, dashboard actions, and every
+  // write (POST/PUT/PATCH/DELETE) except the public patient forms.
+  if (path.startsWith("/api/")) {
+    if (isAdminApi(path, request.method) && !user) {
+      return NextResponse.json({ success: false, message: "Unauthorized" }, { status: 401 });
+    }
+    // Spam protection: limit public form submissions per visitor IP.
+    if (request.method === "POST" && PUBLIC_POST_APIS.has(path.replace(/\/+$/, "")) && isRateLimited(request)) {
+      return NextResponse.json(
+        {
+          success: false,
+          message: "Too many requests. Please call us directly at +91-9311449825 or message us on WhatsApp.",
+        },
+        { status: 429 }
+      );
+    }
+    return NextResponse.next();
+  }
 
-  // auth
-  const session = cookieStore.get("session_id");
+  const isAuthPage = path.startsWith("/auth");
 
-  const isAuthPage = request.nextUrl.pathname.startsWith("/auth");
-
-  if (!session && request.nextUrl.pathname.startsWith("/dashboard")) {
+  if (!user && path.startsWith("/dashboard")) {
     return NextResponse.redirect(new URL("/auth/login", request.url));
   }
 
-  if (session && isAuthPage) {
+  if (user && isAuthPage) {
     return NextResponse.redirect(new URL("/dashboard", request.url));
   }
 
   return NextResponse.next();
 }
+
+// Public patient lead forms: anyone may POST to these.
+const PUBLIC_POST_APIS = new Set([
+  "/api/contact",
+  "/api/form-submit",
+  "/api/call-request",
+  "/api/quick-callback",
+  "/api/feedback",
+]);
+
+// In-memory rate limit: max RATE_MAX form submissions per IP per RATE_WINDOW_MS.
+// Per server process; good enough to stop bot floods on a single Hostinger instance.
+const RATE_MAX = 5;
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const submissions = new Map(); // ip -> array of timestamps
+
+function isRateLimited(request) {
+  const ip =
+    (request.headers.get("x-forwarded-for") || "").split(",")[0].trim() ||
+    request.headers.get("x-real-ip") ||
+    "unknown";
+  const now = Date.now();
+  const recent = (submissions.get(ip) || []).filter((t) => now - t < RATE_WINDOW_MS);
+  if (recent.length >= RATE_MAX) {
+    submissions.set(ip, recent);
+    return true;
+  }
+  recent.push(now);
+  submissions.set(ip, recent);
+
+  // Occasional cleanup so the map doesn't grow forever.
+  if (submissions.size > 5000) {
+    for (const [key, times] of submissions) {
+      if (!times.some((t) => now - t < RATE_WINDOW_MS)) submissions.delete(key);
+    }
+  }
+  return false;
+}
+
+// Read endpoints that expose private data or config.
+const ADMIN_GET_PREFIXES = ["/api/queries", "/api/dashboard", "/api/db-check"];
+
+function isAdminApi(path, method) {
+  const p = path.replace(/\/+$/, "");
+  if (method === "GET" || method === "HEAD" || method === "OPTIONS") {
+    return ADMIN_GET_PREFIXES.some((prefix) => p === prefix || p.startsWith(prefix + "/"));
+  }
+  if (method === "POST" && PUBLIC_POST_APIS.has(p)) return false;
+  return true;
+}
+
 export const config = {
-  matcher: ["/((?!_next|api|favicon.ico).*)"],
+  matcher: ["/((?!_next|favicon.ico).*)"],
 };

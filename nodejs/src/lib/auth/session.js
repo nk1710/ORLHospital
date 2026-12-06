@@ -4,10 +4,10 @@ export async function setSession(sessionId) {
   const cookieStore = await cookies();
   cookieStore.set("session_id", sessionId, {
     httpOnly: true,
-    secure: false, // Must be false on localhost HTTP to prevent browser rejection
+    secure: process.env.NODE_ENV === "production", // HTTPS-only in production, allowed on localhost
     sameSite: "lax",
     path: "/",
-    maxAge: 60 * 60 * 24 * 7, // 7 days
+    maxAge: 60 * 60 * 24, // 24 hours, matches the JWT expiry
   });
 }
 

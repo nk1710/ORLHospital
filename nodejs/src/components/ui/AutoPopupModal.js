@@ -8,6 +8,9 @@ import { GTMEvents } from "@/lib/gtm";
 
 export default function AutoPopupModal() {
   const [open, setOpen] = useState(false);
+  // Mobile: a small non-blocking teaser bar first; the full form opens only when tapped.
+  // (Google penalises popups that cover content on mobile; user-opened ones are fine.)
+  const [teaser, setTeaser] = useState(false);
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [loading, setLoading] = useState(false);
@@ -19,6 +22,7 @@ export default function AutoPopupModal() {
 
   const handleClose = () => {
     setOpen(false);
+    setTeaser(false);
     try {
       // 24 hour cool-off on dismiss
       const expireTime = Date.now() + 24 * 60 * 60 * 1000;
@@ -40,9 +44,13 @@ export default function AutoPopupModal() {
       minStayTimer = true;
     }, 8000);
 
-    // 25 Seconds Timer
+    // 25 Seconds Timer: full popup on desktop, small bottom teaser on mobile
     const timer = setTimeout(() => {
-      setOpen(true);
+      if (window.innerWidth <= 767) {
+        setTeaser(true);
+      } else {
+        setOpen(true);
+      }
     }, 25000);
 
     // Desktop Exit Intent
@@ -118,8 +126,79 @@ export default function AutoPopupModal() {
 
   return (
     <AnimatePresence>
+      {teaser && !open && (
+        <motion.div
+          key="callback-teaser"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 20 }}
+          transition={{ duration: 0.2 }}
+          style={{
+            position: "fixed",
+            left: "12px",
+            right: "12px",
+            // sits just above the mobile sticky call/WhatsApp bar (~72px)
+            bottom: "calc(82px + env(safe-area-inset-bottom, 0px))",
+            zIndex: 99999,
+            display: "flex",
+            alignItems: "center",
+            gap: "10px",
+            padding: "10px 12px",
+            borderRadius: "14px",
+            background: "linear-gradient(135deg, #0d9488 0%, #065f46 100%)",
+            color: "#ffffff",
+            boxShadow: "0 10px 25px rgba(0, 0, 0, 0.25)",
+          }}
+        >
+          <button
+            type="button"
+            onClick={() => {
+              setTeaser(false);
+              setOpen(true);
+            }}
+            style={{
+              flex: 1,
+              display: "flex",
+              alignItems: "center",
+              gap: "8px",
+              background: "none",
+              border: "none",
+              color: "#ffffff",
+              textAlign: "left",
+              cursor: "pointer",
+              padding: 0,
+            }}
+          >
+            <Phone size={16} />
+            <span style={{ fontSize: "13px", fontWeight: 700, lineHeight: 1.3 }}>
+              Free doctor callback in 10 min &rarr;
+            </span>
+          </button>
+          <button
+            type="button"
+            onClick={handleClose}
+            aria-label="Close"
+            style={{
+              width: "26px",
+              height: "26px",
+              flexShrink: 0,
+              borderRadius: "50%",
+              backgroundColor: "rgba(255, 255, 255, 0.2)",
+              border: "none",
+              color: "#ffffff",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              cursor: "pointer",
+            }}
+          >
+            <X size={14} />
+          </button>
+        </motion.div>
+      )}
       {open && (
         <div
+          key="callback-modal"
           role="dialog"
           aria-modal="true"
           style={{
