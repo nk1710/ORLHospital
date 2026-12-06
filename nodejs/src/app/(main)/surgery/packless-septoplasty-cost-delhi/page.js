@@ -1,3 +1,4 @@
+import SurgeryBottomCTA from "@/components/ui/SurgeryBottomCTA";
 import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
 import { CheckCircle2, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -122,6 +123,8 @@ export default function PacklessSeptoplastyCostPage() {
             DNS with airway obstruction is covered by all health insurance policies. Our hospital desk secures pre-authorization seamlessly.
           </p>
         </div>
+        <SurgeryBottomCTA procedureName="Packless Septoplasty (DNS Surgery)" />
+
       </div>
     </>
   );

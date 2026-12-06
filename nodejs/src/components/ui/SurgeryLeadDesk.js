@@ -1,4 +1,5 @@
 import { ShieldCheck, Sparkles, MessageCircle, Phone, FileText, CheckCircle2, Clock } from "lucide-react";
+import SurgeryCostForm from "./SurgeryCostForm";
 
 export default function SurgeryLeadDesk({ 
   procedureName = "ENT Surgery",
@@ -115,14 +116,18 @@ export default function SurgeryLeadDesk({
               boxShadow: "0 10px 25px rgba(0, 0, 0, 0.4)"
             }}
           >
-            <div 
-              className="text-xs font-extrabold uppercase tracking-widest"
-              style={{ color: "#2dd4bf" }}
+            <SurgeryCostForm procedureName={procedureName} />
+
+            <div
+              className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-widest"
+              style={{ color: "#64748b" }}
             >
-              Direct Surgeon Helpline
+              <span className="flex-1 h-px" style={{ backgroundColor: "rgba(148, 163, 184, 0.3)" }} />
+              <span>or contact directly</span>
+              <span className="flex-1 h-px" style={{ backgroundColor: "rgba(148, 163, 184, 0.3)" }} />
             </div>
 
-            <p 
+            <p
               className="text-xs leading-relaxed"
               style={{ color: "#cbd5e1" }}
             >

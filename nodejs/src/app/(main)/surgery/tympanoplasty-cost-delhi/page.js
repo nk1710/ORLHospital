@@ -1,3 +1,5 @@
+import SurgeryBottomCTA from "@/components/ui/SurgeryBottomCTA";
+import SurgeryFaqSection from "@/components/ui/SurgeryFaqSection";
 import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
 import { CheckCircle2, ShieldCheck, Clock, Award, FileText, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -151,11 +153,8 @@ export default function TympanoplastyCostPage() {
           </div>
         </div>
 
-        {/* FAQs */}
-        <div className="my-12">
-          <h2 className="text-2xl font-bold text-slate-900 mb-6">Frequently Asked Questions</h2>
-          <div className="space-y-3">
-            {[
+        {/* FAQs (with FAQPage schema) */}
+        <SurgeryFaqSection faqs={[
               {
                 q: "Is Tympanoplasty surgery covered under health insurance (Mediclaim)?",
                 a: "Yes. Tympanoplasty is a medically necessary procedure for chronic otitis media and hearing loss. All major insurance providers (Star Health, HDFC Ergo, Care, ICICI Lombard, Niva Bupa) cover it under daycare or 24-hr hospitalization."
@@ -168,14 +167,9 @@ export default function TympanoplastyCostPage() {
                 q: "How soon can I get a cost estimate for my surgery?",
                 a: "Simply WhatsApp your Pure Tone Audiometry (PTA) hearing test or doctor prescription to +91 9311449825. Our surgical desk will provide an exact package breakdown within 15 minutes."
               }
-            ].map((faq, idx) => (
-              <details key={idx} className="bg-white p-5 rounded-2xl border border-slate-200">
-                <summary className="font-bold text-slate-900 cursor-pointer">{faq.q}</summary>
-                <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">{faq.a}</p>
-              </details>
-            ))}
-          </div>
-        </div>
+            ]} />
+
+        <SurgeryBottomCTA procedureName="Tympanoplasty (Eardrum Repair)" />
 
       </div>
     </>

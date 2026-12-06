@@ -1,3 +1,5 @@
+import SurgeryBottomCTA from "@/components/ui/SurgeryBottomCTA";
+import SurgeryFaqSection from "@/components/ui/SurgeryFaqSection";
 import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
 import { CheckCircle2, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -137,11 +139,8 @@ export default function SinusFESSCostPage() {
           </div>
         </div>
 
-        {/* FAQs */}
-        <div className="my-12">
-          <h2 className="text-2xl font-bold text-slate-900 mb-6">Frequently Asked Questions</h2>
-          <div className="space-y-3">
-            {[
+        {/* FAQs (with FAQPage schema) */}
+        <SurgeryFaqSection faqs={[
               {
                 q: "Is FESS sinus surgery covered by health insurance?",
                 a: "Yes. Chronic sinusitis unresponsive to medical therapy is covered by all corporate, private, and government mediclaim policies under daycare or 24-hr admission."
@@ -150,14 +149,9 @@ export default function SinusFESSCostPage() {
                 q: "Can I send my PNS CT Scan report for a second opinion?",
                 a: "Yes. Simply WhatsApp your CT PNS (Paranasal Sinuses) scan or prescription to +91 9311449825. Dr. Kushwah will review it and confirm if surgery is truly needed."
               }
-            ].map((faq, idx) => (
-              <details key={idx} className="bg-white p-5 rounded-2xl border border-slate-200">
-                <summary className="font-bold text-slate-900 cursor-pointer">{faq.q}</summary>
-                <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">{faq.a}</p>
-              </details>
-            ))}
-          </div>
-        </div>
+            ]} />
+
+        <SurgeryBottomCTA procedureName="FESS Endoscopic Sinus Surgery" />
 
       </div>
     </>

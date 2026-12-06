@@ -1,3 +1,4 @@
+import SurgeryBottomCTA from "@/components/ui/SurgeryBottomCTA";
 import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
 import { CheckCircle2, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -109,6 +110,8 @@ export default function CoblationTonsillectomyCostPage() {
             </div>
           </div>
         </div>
+        <SurgeryBottomCTA procedureName="Coblation Tonsil & Adenoid Surgery" />
+
       </div>
     </>
   );

@@ -1,3 +1,4 @@
+import SurgeryBottomCTA from "@/components/ui/SurgeryBottomCTA";
 import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
 import { CheckCircle2, ShieldCheck, Sparkles, Globe, Award, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -106,6 +107,8 @@ export default function CochlearImplantCostPage() {
             </div>
           </div>
         </div>
+        <SurgeryBottomCTA procedureName="Cochlear Implant Surgery" />
+
       </div>
     </>
   );
