@@ -43,7 +43,7 @@ export default async function Footer() {
                 href="https://www.facebook.com/people/Dr-Dhirendra-Singh-Kushwah/61560817359879/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
+                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
               >
                 <Facebook size={16} />
               </a>
@@ -53,7 +53,7 @@ export default async function Footer() {
                 href="https://www.instagram.com/dr.dhirendrasinghkushwah"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-pink-400 hover:bg-slate-800 transition-colors"
+                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-pink-400 hover:bg-slate-800 transition-colors"
               >
                 <Instagram size={16} />
               </a>
@@ -63,7 +63,7 @@ export default async function Footer() {
                 href="https://www.youtube.com/@dr.dhirendrasingh"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-red-500 hover:bg-slate-800 transition-colors"
+                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-red-500 hover:bg-slate-800 transition-colors"
               >
                 <Youtube size={16} />
               </a>
@@ -73,7 +73,7 @@ export default async function Footer() {
                 href="https://www.linkedin.com/in/dr-prof-dhirendra-singh-kushwah-87735a321/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-blue-400 hover:bg-slate-800 transition-colors"
+                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-blue-400 hover:bg-slate-800 transition-colors"
               >
                 <Linkedin size={16} />
               </a>
@@ -83,7 +83,7 @@ export default async function Footer() {
                 href="https://x.com/DrDhirendraENT"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
+                className="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
               >
                 <X size={16} />
               </a>
@@ -178,7 +178,7 @@ export default async function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 border-t border-slate-900 grid grid-cols-2 md:grid-cols-4 gap-4 text-xs text-slate-400">
         <div>
           <strong className="block text-slate-200 mb-2 uppercase tracking-wider font-semibold">Specialities:</strong>
-          <ul className="space-y-1">
+          <ul className="space-y-3">
             <li><Link href="/specialities/cochlear-hearing-implants" className="hover:text-teal-300">Cochlear Implants</Link></li>
             <li><Link href="/specialities/tympanoplasty-surgery" className="hover:text-teal-300">Tympanoplasty Eardrum Surgery</Link></li>
             <li><Link href="/specialities/septoplasty" className="hover:text-teal-300">Packless Septoplasty (DNS)</Link></li>
@@ -188,7 +188,7 @@ export default async function Footer() {
 
         <div>
           <strong className="block text-slate-200 mb-2 uppercase tracking-wider font-semibold">Conditions:</strong>
-          <ul className="space-y-1">
+          <ul className="space-y-3">
             <li><Link href="/conditions/ear-hearing" className="hover:text-teal-300">Hearing Loss Treatment</Link></li>
             <li><Link href="/conditions/vertigo" className="hover:text-teal-300">Vertigo &amp; Balance Disorders</Link></li>
             <li><Link href="/conditions/sinusitis" className="hover:text-teal-300">Chronic Sinusitis</Link></li>
@@ -198,7 +198,7 @@ export default async function Footer() {
 
         <div>
           <strong className="block text-slate-200 mb-2 uppercase tracking-wider font-semibold">Our Branches:</strong>
-          <ul className="space-y-1">
+          <ul className="space-y-3">
             <li><Link href="/location/jasola" className="hover:text-teal-300">Best ENT Doctor in Jasola (ORL Hospital)</Link></li>
             <li><Link href="/location/cr-park" className="hover:text-teal-300">Best ENT Doctor in CR Park</Link></li>
             <li><Link href="/location/arjun-nagar" className="hover:text-teal-300">Best ENT Doctor in Arjun Nagar (Safdarjung)</Link></li>
@@ -209,7 +209,7 @@ export default async function Footer() {
 
         <div>
           <strong className="block text-slate-200 mb-2 uppercase tracking-wider font-semibold">Patient Information:</strong>
-          <ul className="space-y-1">
+          <ul className="space-y-3">
             <li><Link href="/about/drdhirendrasinghkushwah" className="hover:text-teal-300">About Dr. Kushwah</Link></li>
             <li><Link href="/facilities" className="hover:text-teal-300">Hospital Facilities &amp; OT</Link></li>
             <li><Link href="/gallery" className="hover:text-teal-300">Clinical Gallery &amp; Moments</Link></li>
@@ -220,7 +220,7 @@ export default async function Footer() {
       </div>
 
       {/* Copyright & Legal Disclaimers */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-6 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-6 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
         <div>
           &copy; {new Date().getFullYear()} Dr. (Prof.) Dhirendra Singh Kushwah &mdash; All Rights Reserved.
         </div>

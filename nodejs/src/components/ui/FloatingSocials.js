@@ -75,7 +75,7 @@ export default function FloatingSocials() {
             color: "#ffffff",
             boxShadow: "0 3px 12px rgba(13, 148, 136, 0.4)",
           }}
-          aria-label="Call Dr. Dhirendra Singh Kushwah"
+          aria-label="Call Doctor: Dr. Dhirendra Singh Kushwah"
         >
           <svg
             style={{ width: "18px", height: "18px", fill: "#ffffff", flexShrink: 0 }}

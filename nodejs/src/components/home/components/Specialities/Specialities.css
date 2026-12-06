@@ -306,7 +306,7 @@
 }
 
 .spec-number {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: var(--font-cormorant), 'Cormorant Garamond', serif;
   font-size: 22px;
   font-weight: 600;
   color: var(--gold);
@@ -380,7 +380,7 @@
 
   color: var(--muted);
 
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
   font-size: 14px;
   line-height: 1.7;
 }

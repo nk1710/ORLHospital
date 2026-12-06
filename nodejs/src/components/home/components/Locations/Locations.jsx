@@ -156,7 +156,7 @@ const Locations = () => (
             <div className="loc-card-actions pt-4 border-t border-slate-100 flex items-center gap-2">
               <Link
                 href={loc.pageUrl}
-                className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold transition-colors"
+                className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold transition-colors"
               >
                 <span>View Clinic</span>
               </Link>
@@ -173,7 +173,7 @@ const Locations = () => (
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition-colors"
-                aria-label={`Directions to ${loc.title}`}
+                aria-label={`Map: directions to ${loc.title}`}
               >
                 <Navigation size={14} />
                 <span>Map</span>

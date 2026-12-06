@@ -496,7 +496,7 @@ const Navbar = () => {
             <button
               type="button"
               onClick={openAppointment}
-              className="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-lg bg-teal-600 hover:bg-teal-700 active:bg-teal-800 text-white text-xs sm:text-sm font-bold transition whitespace-nowrap shadow-xs"
+              className="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-lg bg-teal-700 hover:bg-teal-800 active:bg-teal-900 text-white text-xs sm:text-sm font-bold transition whitespace-nowrap shadow-xs"
             >
               <Calendar size={13} className="hidden xs:inline text-teal-100" />
               <span>Book OPD</span>

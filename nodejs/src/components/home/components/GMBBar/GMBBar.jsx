@@ -198,6 +198,7 @@ const GMBBar = () => {
             <div className="relative">
               <select
                 name="department"
+                aria-label="Select Speciality / Clinic"
                 value={formData.department}
                 onChange={handleChange}
                 className={inputStyle + " pr-10 cursor-pointer appearance-none"}

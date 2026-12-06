@@ -11,7 +11,7 @@ const TopBar = () => (
         <a
           href="tel:+919311449825"
           className="flex items-center gap-1.5 text-teal-400 font-bold hover:text-teal-300 transition-colors shrink-0"
-          aria-label="Direct OPD Helpline"
+          aria-label="+91-9311449825 Direct OPD Helpline"
         >
           <Phone size={12} className="text-teal-400 shrink-0" />
           <span className="tracking-tight text-xs sm:text-xs">+91-9311449825</span>
@@ -41,7 +41,7 @@ const TopBar = () => (
           href="https://www.facebook.com/people/Dr-Dhirendra-Singh-Kushwah/61560817359879/"
           target="_blank"
           rel="noopener noreferrer"
-          className="hover:text-blue-400 transition-colors p-1.5"
+          className="hover:text-blue-400 transition-colors p-1"
         >
           <Facebook size={14} />
         </a>
@@ -51,7 +51,7 @@ const TopBar = () => (
           href="https://www.instagram.com/dr.dhirendrasinghkushwah"
           target="_blank"
           rel="noopener noreferrer"
-          className="hover:text-pink-400 transition-colors p-1.5"
+          className="hover:text-pink-400 transition-colors p-1"
         >
           <Instagram size={14} />
         </a>
@@ -61,7 +61,7 @@ const TopBar = () => (
           href="https://www.youtube.com/@dr.dhirendrasingh"
           target="_blank"
           rel="noopener noreferrer"
-          className="hover:text-red-500 transition-colors p-1.5"
+          className="hover:text-red-500 transition-colors p-1"
         >
           <Youtube size={14} />
         </a>
@@ -71,7 +71,7 @@ const TopBar = () => (
           href="https://www.linkedin.com/in/dr-prof-dhirendra-singh-kushwah-87735a321/"
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden sm:inline-flex hover:text-blue-400 transition-colors p-1.5"
+          className="hidden sm:inline-flex hover:text-blue-400 transition-colors p-1"
         >
           <Linkedin size={14} />
         </a>
@@ -81,7 +81,7 @@ const TopBar = () => (
           href="https://x.com/DrDhirendraENT"
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden sm:inline-flex hover:text-white transition-colors p-1.5"
+          className="hidden sm:inline-flex hover:text-white transition-colors p-1"
         >
           <X size={14} />
         </a>

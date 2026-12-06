@@ -98,31 +98,35 @@
   transform: translateX(-50%);
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0;
   z-index: 12;
   background: rgba(7, 18, 32, 0.6);
   backdrop-filter: blur(6px);
-  padding: 6px 14px;
+  padding: 0 6px;
   border-radius: 20px;
   border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
+/* Each dot is a 24px tap target (mobile accessibility); the padding is
+   transparent so the visible dot stays small. */
 .slider-dot {
+  box-sizing: content-box;
   width: 8px;
   height: 8px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.4);
+  padding: 8px;
+  background-clip: content-box;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.4);
   border: none;
   cursor: pointer;
-  padding: 0;
   transition: all 0.25s ease;
 }
 
 .slider-dot.active {
   width: 24px;
   border-radius: 12px;
-  background: #00b4c8;
-  box-shadow: 0 0 10px rgba(0, 180, 200, 0.6);
+  background-color: #00b4c8;
+  filter: drop-shadow(0 0 5px rgba(0, 180, 200, 0.6));
 }
 
 .progress-bar {
@@ -149,12 +153,13 @@
   }
   .slider-dots-container {
     bottom: 8px;
-    padding: 4px 10px;
-    gap: 6px;
+    padding: 0 4px;
+    gap: 0;
   }
   .slider-dot {
     width: 6px;
     height: 6px;
+    padding: 9px; /* 6 + 9*2 = 24px tap target */
   }
   .slider-dot.active {
     width: 16px;

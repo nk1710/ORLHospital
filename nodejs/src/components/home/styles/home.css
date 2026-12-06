@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+/* Inter + Cormorant Garamond are loaded via next/font in app/(main)/layout.js
+   (--font-inter / --font-cormorant), not a render-blocking @import. */
 
 :root {
   --navy: #0a1628;
@@ -14,7 +15,7 @@
   --offwhite: #fdfcfb;
 
   --slate: #3d4d5c;
-  --muted: #6b7d8c;
+  --muted: #526170;
   --border: #dde4e8;
 
   --white: #ffffff;
@@ -43,7 +44,7 @@ body {
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
   color: var(--navy);
   background: var(--white);
   -webkit-font-smoothing: antialiased;
@@ -57,7 +58,7 @@ h3,
 h4,
 h5 {
   margin-top: 0;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
   line-height: 1.2;
   font-weight: 700;
 }
@@ -103,7 +104,7 @@ ul {
 /* Section Label */
 .label {
   display: inline-block;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2.5px;
@@ -118,7 +119,7 @@ ul {
 
 /* Section Title */
 .section-title {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
   font-size: clamp(30px, 3.5vw, 46px);
   color: var(--navy);
   margin-bottom: 14px;
@@ -131,7 +132,7 @@ ul {
 
 /* Section Subtitle */
 .section-sub {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
   font-size: 16.5px;
   color: var(--muted);
   max-width: 620px;

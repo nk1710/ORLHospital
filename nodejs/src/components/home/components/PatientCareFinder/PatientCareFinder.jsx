@@ -458,7 +458,7 @@ export default function PatientCareFinder() {
                             Local Guide
                           </span>
                         </span>
-                        <span className="text-[11px] text-slate-400 block">7 reviews &bull; 4 photos</span>
+                        <span className="text-[11px] text-slate-500 block">7 reviews &bull; 4 photos</span>
                       </div>
                     </div>
                     <div className="flex items-center text-amber-400 text-xs">★★★★★</div>
@@ -483,7 +483,7 @@ export default function PatientCareFinder() {
                       </div>
                       <div>
                         <span className="font-bold text-xs text-slate-900">Ghous Zaidi</span>
-                        <span className="text-[11px] text-slate-400 block">Verified Patient Review</span>
+                        <span className="text-[11px] text-slate-500 block">Verified Patient Review</span>
                       </div>
                     </div>
                     <div className="flex items-center text-amber-400 text-xs">★★★★★</div>

@@ -1,4 +1,4 @@
-import { Barlow, Gilda_Display } from "next/font/google";
+import { Barlow, Gilda_Display, Inter, Cormorant_Garamond } from "next/font/google";
 import "@/app/globals.css";
 
 import FloatingSocials from "@/components/ui/FloatingSocials";
@@ -23,6 +23,21 @@ const gilda = Gilda_Display({
   display: "swap",
   weight: ["400"],
   variable: "--font-gilda",
+});
+
+// Inter + Cormorant Garamond were loaded with a render-blocking @import in
+// home.css; next/font self-hosts and preloads them instead.
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-inter",
+});
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-cormorant",
 });
 
 export const metadata = {
@@ -93,7 +108,7 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body className={`${barlow.variable} ${gilda.variable} w-full max-w-full overflow-x-clip text-gray-700`}>
+      <body className={`${barlow.variable} ${gilda.variable} ${inter.variable} ${cormorant.variable} w-full max-w-full overflow-x-clip text-gray-700`}>
         {/* Hidden Container for Translation Engine (Positioned offscreen, initialized cleanly) */}
         <div
           id="google_translate_element"

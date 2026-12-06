@@ -68,14 +68,14 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: #64748b;
+  color: #475569;
   background: #f1f5f9;
   padding: 4px 10px;
   border-radius: 20px;
 }
 
 .emergency-card .action-tag {
-  color: #dc2626;
+  color: #b91c1c;
   background: #fef2f2;
 }
 

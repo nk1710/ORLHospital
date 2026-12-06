@@ -154,7 +154,7 @@ const FAQ = () => {
           </div>
           <a
             href="tel:+919311449825"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-sm shrink-0 transition-colors"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-sm shrink-0 transition-colors"
           >
             <HelpCircle size={16} />
             <span>Call +91-9311449825</span>
