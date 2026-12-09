@@ -1,4 +1,4 @@
-import { getAllBlogs } from "@/lib/blog";
+import { getAllBlogs, isThinPost } from "@/lib/blog";
 
 export default async function sitemap() {
   const baseUrl = "https://www.drdhirendrasinghkushwah.com";
@@ -92,7 +92,8 @@ export default async function sitemap() {
   try {
     const blogs = await getAllBlogs();
     if (blogs && blogs.length > 0) {
-      blogRoutes = blogs.map((b) => ({
+      // Thin posts are noindex (see blog/[slug]/page.js), so skip them here.
+      blogRoutes = blogs.filter((b) => !isThinPost(b)).map((b) => ({
         url: `${baseUrl}/blog/${b.slug}`,
         priority: 0.85,
         changeFrequency: "weekly",

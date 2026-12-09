@@ -56,13 +56,20 @@ export async function proxy(request) {
     "/coch.html": "/specialities/cochlear-hearing-implants",
     "/skull.html": "/specialities/skull-base-surgery",
     "/b1.html": "/blog/which-ent-issues-are-most-common-in-the-summer",
-    // Duplicate auto-generated articles, merged into the original post
-    "/blog/fess-sinus-surgery-cost-in-delhi-9276": "/blog/fess-sinus-surgery-cost-in-delhi",
-    "/blog/fess-sinus-surgery-cost-in-delhi-5017": "/blog/fess-sinus-surgery-cost-in-delhi",
-    "/blog/fess-sinus-surgery-cost-in-delhi-8515": "/blog/fess-sinus-surgery-cost-in-delhi",
+    // Duplicate auto-generated articles, merged into the page that should rank
+    "/blog/fess-sinus-surgery-cost-in-delhi-9276": "/surgery/sinus-fess-cost-delhi",
+    "/blog/fess-sinus-surgery-cost-in-delhi-5017": "/surgery/sinus-fess-cost-delhi",
+    "/blog/fess-sinus-surgery-cost-in-delhi-8515": "/surgery/sinus-fess-cost-delhi",
+    "/blog/fess-sinus-surgery-cost-in-delhi": "/surgery/sinus-fess-cost-delhi",
+    "/blog/tympanoplasty-surgery-cost-delhi": "/surgery/tympanoplasty-cost-delhi",
+    "/blog/best-ent-doctor-near-me-south-delhi": "/",
+    "/blog/best-ent-doctor-cr-park-south-delhi": "/location/cr-park",
+    "/blog/ear-nose-sinus-clinic-cr-park-dr-kushwah": "/location/cr-park",
+    "/blog/best-ent-doctor-in-jasola-ear-surgery": "/location/jasola",
+    "/blog/best-ear-surgeon-delhi-western-up-meerut": "/specialities/otology",
     "/blog/cashless-mediclaim-ent-surgery-delhi-7193": "/blog/cashless-mediclaim-ent-surgery-delhi",
     "/blog/cashless-mediclaim-ent-surgery-delhi-3837": "/blog/cashless-mediclaim-ent-surgery-delhi",
-    "/blog/best-ent-doctor-cr-park-south-delhi-2885": "/blog/best-ent-doctor-cr-park-south-delhi",
+    "/blog/best-ent-doctor-cr-park-south-delhi-2885": "/location/cr-park",
     "/blog/microscopic-stapedotomy-for-otosclerosis-delhi-0107": "/blog/microscopic-stapedotomy-for-otosclerosis-delhi"
   };
 

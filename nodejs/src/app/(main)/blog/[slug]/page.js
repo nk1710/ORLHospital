@@ -1,7 +1,7 @@
 import { cache } from "react";
 import { generateSchema } from "@/lib/schemaGenerator";
 import { notFound } from "next/navigation";
-import { getBlogFromDB, getAllBlogs, formatBlogContent } from "@/lib/blog";
+import { getBlogFromDB, getAllBlogs, formatBlogContent, isThinPost } from "@/lib/blog";
 import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
 
 export const revalidate = 60; // ISR — revalidate every 60s
@@ -27,6 +27,7 @@ export async function generateMetadata({ params }) {
     alternates: {
       canonical: canonicalUrl,
     },
+    robots: isThinPost(post) ? "noindex, follow" : "index, follow",
     openGraph: {
       title: post.meta_title || post.title,
       description: post.meta_description || post.excerpt,

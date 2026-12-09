@@ -18,6 +18,19 @@ export async function getAllBlogs() {
   return fallbackBlogs || [];
 }
 
+// Posts shorter than this are too thin to rank for a medical topic. They stay
+// readable but are kept out of Google's index until they are expanded.
+export const MIN_INDEXABLE_WORDS = 300;
+
+export function countWords(html = "") {
+  const text = String(html).replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ");
+  return text.split(/\s+/).filter(Boolean).length;
+}
+
+export function isThinPost(post) {
+  return countWords(post?.content) < MIN_INDEXABLE_WORDS;
+}
+
 export async function getBlogFromDB(slug) {
   try {
     const pool = getPool();
