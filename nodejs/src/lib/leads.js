@@ -1,4 +1,5 @@
 import fs from "fs";
+import os from "os";
 import path from "path";
 import crypto from "crypto";
 import { getPool } from "./db";
@@ -10,7 +11,25 @@ function newLeadId() {
 }
 import { getAllBlogs } from "./blog";
 
-const DATA_FILE = path.resolve(process.cwd(), "data", "leads.json");
+// Leads must survive deploys. Each Hostinger deploy builds the app into a
+// fresh folder, so a file under process.cwd() starts empty after every
+// deploy. Keep the file in the account's home folder instead (outside the
+// web root), or wherever LEADS_FILE points.
+const LEGACY_FILE = path.resolve(process.cwd(), "data", "leads.json");
+
+function resolveDataFile() {
+  if (process.env.LEADS_FILE) return path.resolve(process.env.LEADS_FILE);
+  try {
+    const dir = path.join(os.homedir(), "orl-data");
+    fs.mkdirSync(dir, { recursive: true });
+    fs.accessSync(dir, fs.constants.W_OK);
+    return path.join(dir, "leads.json");
+  } catch {
+    return LEGACY_FILE;
+  }
+}
+
+const DATA_FILE = resolveDataFile();
 
 function ensureDataFile() {
   const dir = path.dirname(DATA_FILE);
@@ -18,7 +37,17 @@ function ensureDataFile() {
     fs.mkdirSync(dir, { recursive: true });
   }
   if (!fs.existsSync(DATA_FILE)) {
-    fs.writeFileSync(DATA_FILE, "[]", "utf-8");
+    // First run at the new location: carry over leads from the old file.
+    let initial = "[]";
+    if (DATA_FILE !== LEGACY_FILE && fs.existsSync(LEGACY_FILE)) {
+      try {
+        const legacy = JSON.parse(fs.readFileSync(LEGACY_FILE, "utf-8"));
+        if (Array.isArray(legacy)) initial = JSON.stringify(legacy, null, 2);
+      } catch (err) {
+        console.error("Could not read legacy leads file:", err.message);
+      }
+    }
+    fs.writeFileSync(DATA_FILE, initial, "utf-8");
   }
 }
 

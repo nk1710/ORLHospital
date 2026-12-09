@@ -21,11 +21,13 @@ async function checkAndRunMigrations(dbPool) {
       ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
     `);
 
-    // Ensure super admin user exists
-    const adminEmail = "drdhirendrasinghent@gmail.com";
+    // Create the super admin only from a password set on the server. Never
+    // fall back to a built-in password: the admin email is public on the site.
+    const adminEmail = process.env.ADMIN_EMAIL || "drdhirendrasinghent@gmail.com";
+    const initialPassword = process.env.ADMIN_INITIAL_PASSWORD || "";
     const [existingUsers] = await dbPool.query("SELECT id FROM users WHERE email = ? LIMIT 1", [adminEmail]);
-    if (!existingUsers || existingUsers.length === 0) {
-      const defaultHash = await bcrypt.hash("admin123", 10);
+    if ((!existingUsers || existingUsers.length === 0) && initialPassword.length >= 12) {
+      const defaultHash = await bcrypt.hash(initialPassword, 10);
       await dbPool.query(
         "INSERT INTO users (name, email, password_hash, role, is_active) VALUES (?, ?, ?, 'SUPER_ADMIN', 1)",
         ["Dr. (Prof.) Dhirendra Singh Kushwah", adminEmail, defaultHash]
