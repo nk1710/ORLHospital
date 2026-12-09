@@ -232,7 +232,7 @@ export default function AboutPage() {
     },
     {
       q: "What are the office hours?",
-      a: "Dr.(Prof.) Dhirendra Singh Kushwah’s services are generally available between 9:00 AM and 9:00 PM, 7 days a week, though timings vary by location. (e.g., Jasola: 9:30 AM – 3:30 PM; CR Park: 6:30 PM – 9:00 PM)."
+      a: "Dr.(Prof.) Dhirendra Singh Kushwah’s OPD timings vary by location: Jasola hospital: Mon–Sun 9:30 AM – 3:30 PM; Safdarjung Enclave (Arjun Nagar): Mon–Sun 4:00 PM – 6:00 PM; CR Park clinic: Mon–Sat 6:30 PM – 9:00 PM. Palwal and Dhampur centres operate on designated days by prior appointment."
     },
 
 

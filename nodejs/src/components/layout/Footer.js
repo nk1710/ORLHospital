@@ -138,7 +138,7 @@ export default async function Footer() {
           </p>
           <div className="text-xs text-teal-300 flex items-center gap-1">
             <Clock size={13} />
-            <span>Mon &ndash; Sat: 9:30 AM &ndash; 3:30 PM</span>
+            <span>Mon &ndash; Sun: 9:30 AM &ndash; 3:30 PM</span>
           </div>
         </div>
 
@@ -168,7 +168,7 @@ export default async function Footer() {
           </p>
           <div className="text-xs text-teal-300 flex items-center gap-1">
             <Clock size={13} />
-            <span>Mon &ndash; Sat: 4:00 PM &ndash; 5:00 PM</span>
+            <span>Mon &ndash; Sun: 4:00 PM &ndash; 6:00 PM</span>
           </div>
         </div>
 

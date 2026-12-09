@@ -14,9 +14,9 @@ export default function SettingsPage() {
     experience: "25+ Years Experience",
     helpline: "+91-9311449825",
     email: "drdhirendrasinghent@gmail.com",
-    jasolaTimings: "Mon - Sat: 9:30 AM - 3:30 PM",
-    crParkTimings: "Mon, Wed, Fri: 4:30 PM - 7:30 PM",
-    safdarjungTimings: "Tue, Thu, Sat: 4:00 PM - 7:00 PM",
+    jasolaTimings: "Mon - Sun: 9:30 AM - 3:30 PM",
+    crParkTimings: "Mon - Sat: 6:30 PM - 9:00 PM",
+    safdarjungTimings: "Mon - Sun: 4:00 PM - 6:00 PM",
     palwalTimings: "Sunday OPD: 10:00 AM - 2:00 PM",
     dhampurTimings: "Monthly Camp: 1st & 3rd Sunday",
   });

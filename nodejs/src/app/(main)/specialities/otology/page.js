@@ -127,7 +127,6 @@ export default async function OtologyPage() {
         "Congenital ear deformities"
       ]
     },
-    "openingHours": "Mo-Su 09:00-20:00",
         "sameAs": [
           "https://www.facebook.com/people/Dr-Dhirendra-Singh-Kushwah/61560817359879/",
           "https://www.instagram.com/dr.dhirendrasinghkushwah"

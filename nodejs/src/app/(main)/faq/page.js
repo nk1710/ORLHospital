@@ -80,7 +80,7 @@ const FAQS_LIST = [
   {
     question: "What are the clinic timings across centres?",
     answer:
-      "Jasola Hospital: Mon-Sun 9:30 AM to 3:00 PM; CR Park Clinic: Mon-Sat 6:30 PM to 9:00 PM; Safdarjung Enclave: Mon-Sun 4:00 PM to 5:00 PM. Palwal and Dhampur centres operate on designated days by prior appointment.",
+      "Jasola Hospital: Mon-Sun 9:30 AM to 3:30 PM; CR Park Clinic: Mon-Sat 6:30 PM to 9:00 PM; Safdarjung Enclave: Mon-Sun 4:00 PM to 6:00 PM. Palwal and Dhampur centres operate on designated days by prior appointment.",
   },
   {
     question: "What should I bring for my first clinical consultation?",

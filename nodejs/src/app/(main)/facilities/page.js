@@ -122,7 +122,7 @@ export default async function Facilities() {
         description: "PTA, Impedance Tympanometry, BERA, ASSR, and newborn OAE hearing screening.",
       },
     ],
-    openingHours: "Mo-Su 09:00-20:00",
+    openingHours: "Mo-Su 09:30-15:30",
   };
 
   const faqItems = [

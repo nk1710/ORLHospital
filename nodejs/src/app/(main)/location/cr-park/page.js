@@ -49,7 +49,7 @@ const AddressOne = () => (
 
         <p>
           <strong className="text-slate-900">Availability:</strong>{" "}
-          Monday-Saturday, 6:00 PM to 8:00 PM
+          Monday-Saturday, 6:30 PM to 9:00 PM
         </p>
       </div>
 
@@ -367,9 +367,9 @@ export default async function CRParkPage() {
             "Saturday",
           ],
 
-          opens: "18:00",
+          opens: "18:30",
 
-          closes: "20:00",
+          closes: "21:00",
         },
       },
 
@@ -768,7 +768,7 @@ export default async function CRParkPage() {
                     Clinic Hours:
                   </strong>
                   <br />
-                  Monday-Saturday, 6:00 PM to 8:00 PM
+                  Monday-Saturday, 6:30 PM to 9:00 PM
                 </p>
 
                 <p>

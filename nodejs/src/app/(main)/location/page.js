@@ -75,7 +75,7 @@ const LOCATIONS_DATA = [
     landmark: "Near Living Style Mall, 400m from Jasola Apollo Metro Station",
     phone: "+91-9311449825",
     altPhone: "011-35667722 / 35005471 / 35103410",
-    timings: "Monday – Sunday: 9:30 AM to 3:00 PM",
+    timings: "Monday – Sunday: 9:30 AM to 3:30 PM",
     slug: "/location/jasola",
     mapQuery: "ORL+International+Group+of+Hospitals+Jasola+Vihar+New+Delhi+110025",
     mapEmbed:
@@ -122,7 +122,7 @@ const LOCATIONS_DATA = [
     landmark: "Near Sukhmani Hospital & Green Park Metro Station",
     phone: "+91-9311449825",
     altPhone: "011-40199203",
-    timings: "Monday – Sunday: 4:00 PM to 5:00 PM",
+    timings: "Monday – Sunday: 4:00 PM to 6:00 PM",
     slug: "/location/arjun-nagar",
     mapQuery:
       "19+C+Basement+Arjun+Nagar+Safdarjung+Enclave+New+Delhi+110029",

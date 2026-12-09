@@ -55,7 +55,15 @@ export async function proxy(request) {
     "/cochlear-implant.html": "/specialities/cochlear-hearing-implants",
     "/coch.html": "/specialities/cochlear-hearing-implants",
     "/skull.html": "/specialities/skull-base-surgery",
-    "/b1.html": "/blog/which-ent-issues-are-most-common-in-the-summer"
+    "/b1.html": "/blog/which-ent-issues-are-most-common-in-the-summer",
+    // Duplicate auto-generated articles, merged into the original post
+    "/blog/fess-sinus-surgery-cost-in-delhi-9276": "/blog/fess-sinus-surgery-cost-in-delhi",
+    "/blog/fess-sinus-surgery-cost-in-delhi-5017": "/blog/fess-sinus-surgery-cost-in-delhi",
+    "/blog/fess-sinus-surgery-cost-in-delhi-8515": "/blog/fess-sinus-surgery-cost-in-delhi",
+    "/blog/cashless-mediclaim-ent-surgery-delhi-7193": "/blog/cashless-mediclaim-ent-surgery-delhi",
+    "/blog/cashless-mediclaim-ent-surgery-delhi-3837": "/blog/cashless-mediclaim-ent-surgery-delhi",
+    "/blog/best-ent-doctor-cr-park-south-delhi-2885": "/blog/best-ent-doctor-cr-park-south-delhi",
+    "/blog/microscopic-stapedotomy-for-otosclerosis-delhi-0107": "/blog/microscopic-stapedotomy-for-otosclerosis-delhi"
   };
 
   if (REDIRECT_MAP[path]) {

@@ -1,5 +1,4 @@
 import { getAllBlogs } from "@/lib/blog";
-import { getAllValidPaths } from "@/lib/seo-utils";
 
 export default async function sitemap() {
   const baseUrl = "https://www.drdhirendrasinghkushwah.com";
@@ -104,13 +103,8 @@ export default async function sitemap() {
     console.error("Error generating blog sitemaps:", err);
   }
 
-  const programmaticRoutes = getAllValidPaths()
-    .filter((p) => !p.intent)
-    .map(({ location, problem }) => ({
-      url: `${baseUrl}/${location}/${problem}`,
-      priority: 0.8,
-      changeFrequency: "weekly",
-    }));
+  // Templated /[location]/[problem] pages are noindex (see buildMetadata
+  // in lib/seo-utils), so they are left out of the sitemap.
 
   const allUrls = [
     ...coreRoutes,
@@ -118,7 +112,6 @@ export default async function sitemap() {
     ...conditionRoutes,
     ...specialityRoutes,
     ...surgeryRoutes,
-    ...programmaticRoutes,
     ...blogRoutes,
   ];
 

@@ -57,8 +57,8 @@ export function buildMetadata({ location, problem, intent }) {
   if (!loc || !prob) return { title: "Page not found", robots: "noindex" };
 
   const canonicalPath = intent
-    ? `/${loc.slug}/${prob.slug}/${int.slug}/`
-    : `/${loc.slug}/${prob.slug}/`;
+    ? `/${loc.slug}/${prob.slug}/${int.slug}`
+    : `/${loc.slug}/${prob.slug}`;
 
   const titlePattern = int
     ? int.metaTitlePattern
@@ -82,11 +82,11 @@ export function buildMetadata({ location, problem, intent }) {
       locale: "en_IN",
       type: "website",
     },
-    // noindex low-value combos (symptoms pages without a clinic in that location)
-    robots:
-      int?.bucket === "informational" && loc.slug === "delhi"
-        ? "index, follow"
-        : "index, follow",
+    // These pages are built from one template for every location x problem
+    // combination, so Google can treat them as doorway pages. Keep them for
+    // visitors and internal links, but keep them out of the index; the real
+    // /location/* and /conditions/* pages are the ones that should rank.
+    robots: "noindex, follow",
   };
 }
 

@@ -24,7 +24,7 @@ const TopBar = () => (
 
         <div className="hidden sm:flex items-center gap-1.5 text-slate-300 text-xs shrink-0">
           <Clock size={12} className="text-slate-400 shrink-0" />
-          <span>Mon &ndash; Sat: 9:00 AM &ndash; 9:00 PM</span>
+          <span>OPD Daily: 9:30 AM &ndash; 9:00 PM (varies by clinic)</span>
         </div>
 
         <div className="flex items-center gap-1.5 text-emerald-400 font-medium text-xs shrink-0">

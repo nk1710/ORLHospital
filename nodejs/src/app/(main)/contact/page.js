@@ -19,7 +19,7 @@ const Adddres_one = () => (
         <p><strong>Plot no. 89, Pocket 1, Jasola Vihar, New Delhi - 110025</strong></p>
         <p><strong>Email:</strong> <a href="mailto:drdhirendrasinghent@gmail.com">drdhirendrasinghent@gmail.com</a></p>
         <p><strong>Phone:</strong> +919311449825, 011-35667722, 35005471, 35103410</p>
-        <p><strong>Availability:</strong> Mon-Sun 9:30 AM to 3:00 PM</p>
+        <p><strong>Availability:</strong> Mon-Sun 9:30 AM to 3:30 PM</p>
       </div>
     </div>
   </div>
@@ -41,7 +41,7 @@ const Adddres_two = () => (
         <p><strong>19 C Basement, Arjun Nagar, Near Sukhmani Hospital, Safdarjung Enclave, New Delhi 29</strong></p>
         <p><strong>Email:</strong> <a href="mailto:drdhirendrasinghent@gmail.com">drdhirendrasinghent@gmail.com</a></p>
         <p><strong>Phone:</strong> +91-9311449825, 011-40199203</p>
-        <p><strong>Availability:</strong> Mon-Sun 4:00 PM to 5:00 PM</p>
+        <p><strong>Availability:</strong> Mon-Sun 4:00 PM to 6:00 PM</p>
 
       </div>
     </div>
@@ -66,7 +66,7 @@ const Adddres_three = () => (
         <p><strong>Email:</strong> <a href="mailto:drdhirendrasinghent@gmail.com">drdhirendrasinghent@gmail.com</a>
         </p>
         <p><strong>Phone:</strong> 91-9311449825, 011-40224820</p>
-        <p><strong>Availability:</strong> Mon-Sun 6:30 PM to 9:00 PM</p>
+        <p><strong>Availability:</strong> Mon-Sat 6:30 PM to 9:00 PM</p>
       </div>
     </div>
   </div>
@@ -210,8 +210,8 @@ export default async function ContactPage() {
           "dayOfWeek": [
             "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"
           ],
-          "opens": "18:00",
-          "closes": "20:00"
+          "opens": "18:30",
+          "closes": "21:00"
         }
       },
 

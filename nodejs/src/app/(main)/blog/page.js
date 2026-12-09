@@ -87,8 +87,8 @@ export default async function BlogPage({ params }) {
               "Friday",
               "Saturday"
             ],
-            "opens": "18:00",
-            "closes": "20:00"
+            "opens": "18:30",
+            "closes": "21:00"
           }
         ],
         "areaServed": {
