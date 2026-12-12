@@ -7,10 +7,10 @@ import { Wind, ShieldAlert, Award, Calendar, Activity } from "lucide-react";
 
 export const metadata = {
     title:
-        "Nose & Sinus Specialist in Delhi | Packless Septoplasty & FESS | Dr. (Prof.) Dhirendra Singh Kushwah",
+        "Nose & Sinus Specialist in Delhi | Dr. D.S. Kushwah",
 
     description:
-        "Expert nose and sinus surgical care in Delhi by Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp). Packless septoplasty, FESS, sinus polyps & allergy treatment. 100% cashless mediclaim.",
+        "Blocked nose, sinusitis, nasal polyps or a deviated septum? Learn about symptoms, FESS and septoplasty with Dr. D.S. Kushwah, ENT surgeon in Delhi.",
 
     alternates: {
         canonical:

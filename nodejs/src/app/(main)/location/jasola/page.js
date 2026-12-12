@@ -83,10 +83,10 @@ const Adddres_one = () => (
 export async function generateMetadata() {
   return {
     title:
-      "Best ENT Doctor in Jasola, South Delhi | Dr. Dhirendra Singh Kushwah",
+      "ENT Doctor in Jasola, South Delhi | Dr. D.S. Kushwah",
 
     description:
-      "Consult Dr. (Prof.) Dhirendra Singh Kushwah, top-rated ENT doctor & surgeon in Jasola Vihar, South Delhi. 25+ yrs exp in sinus, ear surgery & hearing. Call now.",
+      "ENT doctor at ORL International Hospital, Jasola Vihar for sinus, ear, hearing and throat problems. Dr. D.S. Kushwah, MS (ENT). Call +91-9311449825.",
 
     keywords: [
       "best ENT doctor in Jasola",
@@ -128,10 +128,10 @@ export async function generateMetadata() {
 
     openGraph: {
       title:
-        "Best ENT Doctor in Jasola, South Delhi | Dr. Dhirendra Singh Kushwah",
+        "ENT Doctor in Jasola, South Delhi | Dr. D.S. Kushwah",
 
       description:
-        "Top-rated ENT doctor & specialist surgeon providing advanced ear, nose, throat, and sinus care in Jasola Vihar, South Delhi. 25+ years experience.",
+        "ENT doctor at ORL International Hospital, Jasola Vihar for sinus, ear, hearing and throat problems. Dr. D.S. Kushwah, MS (ENT).",
 
       url: "https://www.drdhirendrasinghkushwah.com/location/jasola",
 

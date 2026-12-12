@@ -71,10 +71,10 @@ const AddressOne = () => (
 export async function generateMetadata() {
   return {
     title:
-      "Best ENT Doctor in CR Park, South Delhi | Dr. Dhirendra Singh Kushwah",
+      "ENT Doctor in CR Park, South Delhi | Dr. D.S. Kushwah",
 
     description:
-      "Consult Dr. (Prof.) Dhirendra Singh Kushwah, top-rated ENT specialist & surgeon near you in CR Park, Chittaranjan Park, Greater Kailash & Kalkaji, South Delhi. 25+ yrs experience.",
+      "ENT clinic in CR Park, South Delhi for ear, nose, throat, sinus and hearing problems. Dr. D.S. Kushwah, MS (ENT). Call +91-9311449825 for OPD timings.",
 
     keywords: [
       "best ENT doctor near me",
@@ -134,7 +134,7 @@ export async function generateMetadata() {
 
     openGraph: {
       title:
-        "Best ENT Surgeon in CR Park, South Delhi | Dr. Dhirendra Singh Kushwah",
+        "ENT Doctor in CR Park, South Delhi | Dr. D.S. Kushwah",
 
       description:
         "Experienced ENT specialist and surgeon providing comprehensive ear, nose and throat care in CR Park, Chittaranjan Park, South Delhi.",
