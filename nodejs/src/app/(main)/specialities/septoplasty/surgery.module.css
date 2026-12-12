@@ -1,0 +1,18 @@
+/* Shared layout for surgery pages. It lives here because globals.css is a
+   prebuilt Tailwind file: classes missing from it (lg:grid-cols-12,
+   space-y-2.5 and others) have no effect. */
+.page { display: flex; flex-direction: column; gap: 64px; max-width: 1152px; margin: 0 auto; padding: 32px 16px 64px; }
+.hero { display: grid; gap: 32px; align-items: center; background: #f0fdfa; border-radius: 24px; padding: 24px; }
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.two { display: grid; gap: 40px; }
+.cards { display: grid; gap: 16px; list-style: none; padding: 0; }
+.list { display: flex; flex-direction: column; gap: 8px; list-style: disc; padding-left: 20px; }
+.buttons { display: flex; flex-direction: column; gap: 12px; }
+.formBox { background: #0b3b3f; border-radius: 16px; padding: 24px; scroll-margin-top: 110px; }
+.formBox form { display: flex; flex-direction: column; gap: 12px; }
+.media { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 16px; background: #e2e8f0; }
+.single { width: 100%; max-width: 800px; }
+.caption { padding-top: 8px; font-size: 14px; color: #475569; }
+@media (min-width: 640px) { .buttons { flex-direction: row; } .cards { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 768px) { .two { grid-template-columns: 1fr 1fr; } .hero { padding: 40px; } }
+@media (min-width: 1024px) { .hero { grid-template-columns: 7fr 5fr; } .cards { grid-template-columns: repeat(3, 1fr); } }
