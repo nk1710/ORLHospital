@@ -1,5 +1,5 @@
 import Link from "next/link";
-import styles from "./surgery.module.css";
+import styles from "@/components/ui/SurgeryPage.module.css";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import SurgeryCostForm from "@/components/ui/SurgeryCostForm";
 import SurgeryFaqSection from "@/components/ui/SurgeryFaqSection";

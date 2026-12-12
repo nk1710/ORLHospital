@@ -16,3 +16,6 @@
 @media (min-width: 640px) { .buttons { flex-direction: row; } .cards { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 768px) { .two { grid-template-columns: 1fr 1fr; } .hero { padding: 40px; } }
 @media (min-width: 1024px) { .hero { grid-template-columns: 7fr 5fr; } .cards { grid-template-columns: repeat(3, 1fr); } }
+.measure { max-width: 720px; }
+.numbered { list-style: decimal; }
+.closing { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }

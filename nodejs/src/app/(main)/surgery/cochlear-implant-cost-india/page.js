@@ -1,115 +1,60 @@
-import SurgeryBottomCTA from "@/components/ui/SurgeryBottomCTA";
-import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
-import { CheckCircle2, ShieldCheck, Sparkles, Globe, Award, ArrowRight } from "lucide-react";
-import Link from "next/link";
+import SurgeryCostPage from "@/components/ui/SurgeryCostPage";
 
 export const metadata = {
-  title: "Cochlear Implant Surgery Cost in India | Affordable Bionic Hearing Packages | Dr. Kushwah",
-  description:
-    "Find transparent Cochlear Implant surgery costs in India for domestic and international patients. World-class round-window implantation, speech therapy & medical visa support with Dr. (Prof.) Dhirendra Singh Kushwah.",
-  keywords: [
-    "cochlear implant cost in india",
-    "cochlear implant surgery cost india",
-    "bionic ear surgery cost india",
-    "cochlear implant medical tourism india",
-    "best cochlear implant surgeon in delhi",
-    "pediatric cochlear implant cost"
+  title: "Cochlear Implant Cost in India | Dr. D.S. Kushwah",
+  description: "What decides the cost of a cochlear implant in India: device, surgery, speech therapy and insurance. Ask for an estimate in Delhi: +91-9311449825.",
+  alternates: { canonical: "https://www.drdhirendrasinghkushwah.com/surgery/cochlear-implant-cost-india" },
+  openGraph: { title: "Cochlear Implant Cost in India | Dr. D.S. Kushwah", description: "What decides the cost of a cochlear implant in India: device, surgery, speech therapy and insurance. Ask for an estimate in Delhi: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/cochlear-implant-cost-india", type: "website" },
+};
+
+const content = {
+  path: "/surgery/cochlear-implant-cost-india",
+  name: "Cochlear Implant Surgery",
+  heading: "Cochlear Implant Cost in India",
+  intro: "A cochlear implant helps people with severe hearing loss when hearing aids are not enough. The device is the biggest part of the cost, followed by surgery and speech therapy.",
+  cards: [
+    { type: "problem", label: "Problem treated", value: "Severe to profound hearing loss in children and adults" },
+    { type: "method", label: "Method", value: "A thin electrode is placed inside the cochlea" },
+    { type: "detail", label: "Tests needed", value: "Hearing tests, hearing aid trial, CT and MRI scans" },
+    { type: "stay", label: "Hospital stay", value: "About 24 to 48 hours" },
+    { type: "recovery", label: "Device switched on", value: "About 4 weeks after surgery" },
+    { type: "insurance", label: "Insurance", value: "Cashless claim support, as per your policy" },
   ],
-  alternates: {
-    canonical: "https://www.drdhirendrasinghkushwah.com/surgery/cochlear-implant-cost-india",
-  },
+  costIntro: "The total depends on more than the surgery. These three things matter most.",
+  costFactors: [
+    { title: "The implant you choose", text: "Brands and models differ in price, warranty and features. An implant in both ears costs more than in one." },
+    { title: "Speech therapy and device care", text: "Regular therapy and device programming continue after surgery, and batteries and parts need replacing over the years." },
+    { title: "Hospital stay and insurance", text: "The room you choose, the length of stay and what your policy pays for all change the amount you pay yourself." },
+  ],
+  video: { file: "cochlear-implant-animation", description: "a thin electrode slides into the spiral cochlea and sends signals to the hearing nerve" },
+  steps: [
+    "A small cut is made behind the ear.",
+    "The internal receiver is placed under the skin.",
+    "A thin electrode is slid into the cochlea, as the animation shows.",
+    "About 4 weeks later the outer processor is fitted and switched on.",
+  ],
+  recovery: [
+    "Most people rest for one to two weeks. Sound is new to the brain after switch-on, so listening improves slowly with practice and speech therapy over months.",
+    "Contact the hospital quickly if you have fever, swelling behind the ear, strong headache, a stiff neck or weakness on one side of the face.",
+  ],
+  risks: [
+    "Infection, including a small risk of meningitis",
+    "Dizziness or ringing in the ear",
+    "Loss of any natural hearing left in that ear",
+    "Change in taste for some time",
+    "Device failure that needs another surgery",
+    "Rarely, weakness of the facial nerve",
+  ],
+  faqs: [
+    { q: "At what age should a child get a cochlear implant?", a: "Earlier is usually better for learning speech, often around one year of age when a child is born deaf. The team decides after hearing tests, scans and a hearing aid trial." },
+    { q: "Is any government help available?", a: "Some central and state schemes support cochlear implants for eligible children. Ask the hospital desk which scheme may apply to you." },
+    { q: "Do you help patients from other countries?", a: "Yes. The team can help with the visa invitation letter, travel and local stay." },
+    { q: "Does health insurance cover a cochlear implant?", a: "Many policies cover it when the doctor advises it as a medical need. The hospital desk helps with cashless claims and reimbursement. Approval depends on your policy, its waiting period and your insurer." },
+    { q: "How can I get a cost estimate?", a: "Send the hearing tests and scan reports on WhatsApp to +91-9311449825, or ask for a callback using the form on this page. The final cost is confirmed after the doctor has examined you." },
+  ],
+  details: { href: "/specialities/cochlear-hearing-implants", label: "Read more about cochlear implants" },
 };
 
 export default function CochlearImplantCostPage() {
-  const schemaData = {
-    "@context": "https://schema.org",
-    "@type": "MedicalProcedure",
-    "name": "Cochlear Implant Surgery",
-    "procedureType": "SurgicalProcedure",
-    "bodyLocation": "Inner Ear / Cochlea & Auditory Nerve",
-    "howPerformed": "Minimally invasive posterior tympanotomy and round-window insertion of multichannel electrode array into the cochlea.",
-    "provider": {
-      "@type": "Physician",
-      "name": "Dr. (Prof.) Dhirendra Singh Kushwah",
-      "telephone": "+91-9311449825"
-    }
-  };
-
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
-      />
-
-      <section 
-        className="py-14 sm:py-20 text-white relative"
-        style={{
-          backgroundColor: "#020617",
-          background: "linear-gradient(135deg, #020617 0%, #041f22 50%, #020617 100%)",
-          color: "#ffffff"
-        }}
-      >
-        <div className="max-w-5xl mx-auto px-4 text-center">
-          <span 
-            className="text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full border inline-block"
-            style={{
-              backgroundColor: "rgba(20, 184, 166, 0.2)",
-              borderColor: "rgba(45, 212, 191, 0.35)",
-              color: "#5eead4"
-            }}
-          >
-            Bionic Hearing &bull; Medical Tourism
-          </span>
-          <h1 
-            className="text-3xl sm:text-5xl font-extrabold mt-4 tracking-tight leading-tight"
-            style={{ color: "#ffffff", textShadow: "0 2px 4px rgba(0,0,0,0.4)" }}
-          >
-            Cochlear Implant Surgery Cost in India
-            <span 
-              className="block text-xl sm:text-2xl font-bold mt-2"
-              style={{ color: "#2dd4bf" }}
-            >
-              World-Class Bionic Hearing at 70% Lower Cost than US/Europe
-            </span>
-          </h1>
-          <p 
-            className="mt-4 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed"
-            style={{ color: "#cbd5e1" }}
-          >
-            Giving children and adults with profound sensorineural hearing loss the gift of sound. Complete packages including pre-op imaging, surgery, processor activation, and speech rehabilitation.
-          </p>
-        </div>
-      </section>
-
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-        <SurgeryLeadDesk 
-          procedureName="Cochlear Implant Surgery" 
-          customMessage="Hello Dr. Kushwah, I want to inquire about Cochlear Implant package cost, implant brands (Cochlear, MED-EL, Advanced Bionics), and hospital stay in Delhi."
-        />
-
-        <div className="my-12">
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">
-            Why International &amp; Indian Families Choose Dr. Kushwah
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
-            <div className="bg-white p-6 rounded-2xl border border-slate-200">
-              <span className="text-teal-600 font-bold text-lg">70% Cost Advantage</span>
-              <p className="text-xs text-slate-600 mt-2">In the US or Europe, cochlear implants cost $40,000 to $60,000. In India, full FDA-approved implants with hospital care range from $8,000 to $12,000.</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl border border-slate-200">
-              <span className="text-teal-600 font-bold text-lg">Medical Visa Support</span>
-              <p className="text-xs text-slate-600 mt-2">Dedicated international patient coordinator handles visa invitation letters, airport pick-up, local accommodation, and language interpretation.</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl border border-slate-200">
-              <span className="text-teal-600 font-bold text-lg">Comprehensive Speech Therapy</span>
-              <p className="text-xs text-slate-600 mt-2">Post-activation Auditory Verbal Therapy (AVT) ensures the child or adult reaches fluent verbal communication milestones.</p>
-            </div>
-          </div>
-        </div>
-        <SurgeryBottomCTA procedureName="Cochlear Implant Surgery" />
-
-      </div>
-    </>
-  );
+  return <SurgeryCostPage {...content} />;
 }

@@ -1,159 +1,59 @@
-import SurgeryBottomCTA from "@/components/ui/SurgeryBottomCTA";
-import SurgeryFaqSection from "@/components/ui/SurgeryFaqSection";
-import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
-import { CheckCircle2, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
-import Link from "next/link";
+import SurgeryCostPage from "@/components/ui/SurgeryCostPage";
 
 export const metadata = {
-  title: "FESS Sinus Surgery Cost in Delhi | Endoscopic Sinus Packages | Dr. Dhirendra Singh Kushwah",
-  description:
-    "Get clear estimates for FESS Endoscopic Sinus Surgery in Delhi. Minimally invasive removal of nasal polyps, chronic sinusitis relief, 100% Cashless Mediclaim & daycare stay with Dr. (Prof.) Dhirendra Singh Kushwah.",
-  keywords: [
-    "fess sinus surgery cost delhi",
-    "sinus surgery cost in delhi",
-    "endoscopic sinus surgery cost delhi",
-    "nasal polyps surgery cost delhi",
-    "sinus surgery cashless insurance delhi",
-    "sinus specialist in delhi"
+  title: "FESS Sinus Surgery Cost in Delhi | Dr. D.S. Kushwah",
+  description: "What decides the cost of FESS (endoscopic sinus surgery) in Delhi, how it is done, recovery, risks and insurance. Ask for an estimate: +91-9311449825.",
+  alternates: { canonical: "https://www.drdhirendrasinghkushwah.com/surgery/sinus-fess-cost-delhi" },
+  openGraph: { title: "FESS Sinus Surgery Cost in Delhi | Dr. D.S. Kushwah", description: "What decides the cost of FESS (endoscopic sinus surgery) in Delhi, how it is done, recovery, risks and insurance. Ask for an estimate: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/sinus-fess-cost-delhi", type: "website" },
+};
+
+const content = {
+  path: "/surgery/sinus-fess-cost-delhi",
+  name: "FESS (Endoscopic Sinus Surgery)",
+  heading: "FESS Sinus Surgery Cost in Delhi",
+  intro: "FESS opens blocked sinuses through the nostrils, without a cut on the face. The cost depends on how many sinuses are treated and whether there are polyps.",
+  cards: [
+    { type: "problem", label: "Problem treated", value: "Long-lasting sinusitis or nasal polyps" },
+    { type: "method", label: "Method", value: "Endoscope through the nostrils, no cut on the face" },
+    { type: "detail", label: "Test needed", value: "Nasal endoscopy and a CT scan of the sinuses" },
+    { type: "stay", label: "Hospital stay", value: "Same day or up to 24 hours" },
+    { type: "recovery", label: "Recovery", value: "About 1 to 2 weeks" },
+    { type: "insurance", label: "Insurance", value: "Cashless claim support, as per your policy" },
   ],
-  alternates: {
-    canonical: "https://www.drdhirendrasinghkushwah.com/surgery/sinus-fess-cost-delhi",
-  },
+  costIntro: "There is no single price, because the surgery is planned from your CT scan. These three things matter most.",
+  costFactors: [
+    { title: "How many sinuses are blocked", text: "Treating one or two sinuses on one side is a smaller surgery than treating both sides." },
+    { title: "Polyps or a bent septum", text: "Removing polyps, or correcting a deviated septum in the same sitting, adds to the surgery." },
+    { title: "Hospital stay and insurance", text: "The room you choose, the length of stay and what your policy pays for all change the amount you pay yourself." },
+  ],
+  video: { file: "fess-animation", description: "a thin instrument removes polyps from a blocked sinus opening and air can enter the sinus" },
+  steps: [
+    "A thin endoscope is passed through the nostril.",
+    "Polyps and swollen tissue that block the sinus are removed.",
+    "The natural sinus opening is made wider.",
+    "Mucus can drain and air can enter the sinus again.",
+  ],
+  recovery: [
+    "Many people return to office work in a few days, and healing takes about 1 to 2 weeks. A blocked nose and light bleeding are common at first. Use the saline rinse as the doctor advises.",
+    "Contact the hospital quickly if you have heavy bleeding, a change in vision, swelling around the eye, severe headache or clear watery fluid from the nose.",
+  ],
+  risks: [
+    "Bleeding or infection",
+    "Scar tissue that blocks the opening again",
+    "Polyps or sinusitis coming back",
+    "Change in the sense of smell",
+    "Rarely, injury to the eye area",
+    "Rarely, a leak of the fluid around the brain",
+  ],
+  faqs: [
+    { q: "Does everyone with sinusitis need FESS?", a: "No. Most sinusitis is treated with medicines and nasal rinses. Surgery is considered when the problem continues in spite of proper treatment, or when polyps block the sinuses." },
+    { q: "Can sinusitis come back after surgery?", a: "Yes, it can, especially with allergy or polyps. Nasal rinses, medicines and follow-up visits lower the chance." },
+    { q: "Does health insurance cover FESS?", a: "Many policies cover it when the doctor advises it as a medical need. The hospital desk helps with cashless claims and reimbursement. Approval depends on your policy, its waiting period and your insurer." },
+    { q: "How can I get a cost estimate?", a: "Send your sinus CT scan on WhatsApp to +91-9311449825, or ask for a callback using the form on this page. The final cost is confirmed after the doctor has examined you." },
+  ],
+  details: { href: "/specialities/nose-sinus-rhinology", label: "Read more about nose and sinus surgery" },
 };
 
 export default function SinusFESSCostPage() {
-  const schemaData = {
-    "@context": "https://schema.org",
-    "@type": "MedicalProcedure",
-    "name": "Functional Endoscopic Sinus Surgery (FESS)",
-    "procedureType": "SurgicalProcedure",
-    "bodyLocation": "Paranasal Sinuses",
-    "howPerformed": "High-Definition Karl Storz Endoscopes and powered micro-debriders via natural nostrils without external facial cuts.",
-    "provider": {
-      "@type": "Physician",
-      "name": "Dr. (Prof.) Dhirendra Singh Kushwah",
-      "telephone": "+91-9311449825"
-    }
-  };
-
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
-      />
-
-      {/* Header Banner */}
-      <section 
-        className="py-14 sm:py-20 text-white relative"
-        style={{
-          backgroundColor: "#020617",
-          background: "linear-gradient(135deg, #020617 0%, #041f22 50%, #020617 100%)",
-          color: "#ffffff"
-        }}
-      >
-        <div className="max-w-5xl mx-auto px-4 text-center">
-          <span 
-            className="text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full border inline-block"
-            style={{
-              backgroundColor: "rgba(20, 184, 166, 0.2)",
-              borderColor: "rgba(45, 212, 191, 0.35)",
-              color: "#5eead4"
-            }}
-          >
-            Rhinology &bull; Minimally Invasive
-          </span>
-          <h1 
-            className="text-3xl sm:text-5xl font-extrabold mt-4 tracking-tight leading-tight"
-            style={{ color: "#ffffff", textShadow: "0 2px 4px rgba(0,0,0,0.4)" }}
-          >
-            FESS Sinus Surgery Cost in Delhi
-            <span 
-              className="block text-xl sm:text-2xl font-bold mt-2"
-              style={{ color: "#2dd4bf" }}
-            >
-              HD Micro-Debrider Precision &bull; 100% Cashless Mediclaim
-            </span>
-          </h1>
-          <p 
-            className="mt-4 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed"
-            style={{ color: "#cbd5e1" }}
-          >
-            Relieve chronic facial pain, frontal headaches, and nasal blockages unresponsive to medications. Daycare procedure with dissolvable nasal spacers.
-          </p>
-        </div>
-      </section>
-
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-        {/* VIP Lead Desk */}
-        <SurgeryLeadDesk procedureName="FESS Endoscopic Sinus Surgery" />
-
-        {/* Cost Overview */}
-        <div className="my-12">
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">
-            Understanding FESS Sinus Surgery Pricing
-          </h2>
-          <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-            The package for sinus surgery is determined by the number of sinuses involved (Maxillary, Ethmoid, Sphenoid, Frontal) and whether nasal polyps or deviated septum (Septoplasty) are corrected concurrently.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
-            <div className="bg-white p-6 rounded-2xl border border-slate-200">
-              <span className="text-teal-600 font-bold">Category 1</span>
-              <h3 className="font-bold text-slate-900 mt-1">Unilateral / Limited FESS</h3>
-              <p className="text-xs text-slate-600 mt-2">Focuses on one or two blocked sinuses or single antrochoanal polyp removal under short daycare stay.</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl border border-slate-200">
-              <span className="text-teal-600 font-bold">Category 2</span>
-              <h3 className="font-bold text-slate-900 mt-1">Full Bilateral FESS</h3>
-              <p className="text-xs text-slate-600 mt-2">Complete clearance of all 8 sinus cavities with precision micro-debrider technology.</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl border border-slate-200">
-              <span className="text-teal-600 font-bold">Category 3</span>
-              <h3 className="font-bold text-slate-900 mt-1">FESS + Septoplasty</h3>
-              <p className="text-xs text-slate-600 mt-2">Combined correction of deviated nasal septum and chronic sinusitis in a single operative sitting.</p>
-            </div>
-          </div>
-        </div>
-
-        {/* Advantages */}
-        <div className="bg-slate-50 p-8 rounded-3xl border border-slate-200 my-12">
-          <h2 className="text-2xl font-bold text-slate-900 mb-6">Why Patients Choose ORL Hospital for Sinus Surgery</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-700">
-            <div className="flex items-start gap-2.5">
-              <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
-              <span><strong>No Facial Cuts or Scars:</strong> 100% endoscopic approach through nostrils.</span>
-            </div>
-            <div className="flex items-start gap-2.5">
-              <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
-              <span><strong>Packless Recovery:</strong> Dissolvable biodegradable spacers — no painful packing removal.</span>
-            </div>
-            <div className="flex items-start gap-2.5">
-              <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
-              <span><strong>Rapid Healing:</strong> Return to office work within 48 to 72 hours.</span>
-            </div>
-            <div className="flex items-start gap-2.5">
-              <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
-              <span><strong>100% Cashless Insurance:</strong> Instant TPA verification before admission.</span>
-            </div>
-          </div>
-        </div>
-
-        {/* FAQs (with FAQPage schema) */}
-        <SurgeryFaqSection faqs={[
-              {
-                q: "Is FESS sinus surgery covered by health insurance?",
-                a: "Yes. Chronic sinusitis unresponsive to medical therapy is covered by all corporate, private, and government mediclaim policies under daycare or 24-hr admission."
-              },
-              {
-                q: "Can I send my PNS CT Scan report for a second opinion?",
-                a: "Yes. Simply WhatsApp your CT PNS (Paranasal Sinuses) scan or prescription to +91 9311449825. Dr. Kushwah will review it and confirm if surgery is truly needed."
-              }
-            ]} />
-
-        <SurgeryBottomCTA procedureName="FESS Endoscopic Sinus Surgery" />
-
-      </div>
-    </>
-  );
+  return <SurgeryCostPage {...content} />;
 }
