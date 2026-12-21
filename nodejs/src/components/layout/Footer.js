@@ -118,7 +118,7 @@ export default async function Footer() {
           </Link>
 
           <p className="text-sm text-slate-400 leading-relaxed">
-            Leading Senior Consultant ENT &amp; Head-Neck Surgeon in Delhi NCR. Offering advanced stitchless ear microsurgeries, pain-free packless septoplasty, cochlear implants, and endoscopic sinus surgeries across 5 hospital and clinic locations.
+            Senior Consultant ENT &amp; Head-Neck Surgeon in Delhi NCR. Offering stitchless ear microsurgery, packless septoplasty, cochlear implants, and endoscopic sinus surgeries across 5 hospital and clinic locations.
           </p>
 
           <div className="pt-2 text-xs text-slate-400 flex items-center gap-2">
@@ -199,11 +199,11 @@ export default async function Footer() {
         <div>
           <strong className="block text-slate-200 mb-2 uppercase tracking-wider font-semibold">Our Branches:</strong>
           <ul className="space-y-3">
-            <li><Link href="/location/jasola" className="hover:text-teal-300">Best ENT Doctor in Jasola (ORL Hospital)</Link></li>
-            <li><Link href="/location/cr-park" className="hover:text-teal-300">Best ENT Doctor in CR Park</Link></li>
-            <li><Link href="/location/arjun-nagar" className="hover:text-teal-300">Best ENT Doctor in Arjun Nagar (Safdarjung)</Link></li>
-            <li><Link href="/location/palwal" className="hover:text-teal-300">Best ENT Doctor in Palwal (Haryana)</Link></li>
-            <li><Link href="/location/dhampur" className="hover:text-teal-300">Best ENT Doctor in Dhampur (UP)</Link></li>
+            <li><Link href="/location/jasola" className="hover:text-teal-300">ENT Doctor in Jasola (ORL Hospital)</Link></li>
+            <li><Link href="/location/cr-park" className="hover:text-teal-300">ENT Doctor in CR Park</Link></li>
+            <li><Link href="/location/arjun-nagar" className="hover:text-teal-300">ENT Doctor in Arjun Nagar (Safdarjung)</Link></li>
+            <li><Link href="/location/palwal" className="hover:text-teal-300">ENT Doctor in Palwal (Haryana)</Link></li>
+            <li><Link href="/location/dhampur" className="hover:text-teal-300">ENT Doctor in Dhampur (UP)</Link></li>
           </ul>
         </div>
 

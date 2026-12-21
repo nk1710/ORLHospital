@@ -409,35 +409,35 @@ const Navbar = () => {
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    Jasola &mdash; Best ENT Doctor &amp; Hospital
+                    Jasola &mdash; ENT Doctor &amp; Hospital
                   </Link>
                   <Link
                     href="/location/cr-park"
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    CR Park &mdash; Best ENT Doctor &amp; Clinic
+                    CR Park &mdash; ENT Doctor &amp; Clinic
                   </Link>
                   <Link
                     href="/location/arjun-nagar"
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    Arjun Nagar &mdash; Best ENT Doctor (Safdarjung)
+                    Arjun Nagar &mdash; ENT Doctor (Safdarjung)
                   </Link>
                   <Link
                     href="/location/palwal"
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    Palwal &mdash; Best ENT Doctor &amp; Hospital
+                    Palwal &mdash; ENT Doctor &amp; Hospital
                   </Link>
                   <Link
                     href="/location/dhampur"
                     onClick={() => setActiveDesktopDropdown(null)}
                     className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                   >
-                    Dhampur &mdash; Best ENT Doctor &amp; Hospital
+                    Dhampur &mdash; ENT Doctor &amp; Hospital
                   </Link>
                   <Link
                     href="/our-branches"
@@ -645,19 +645,19 @@ const Navbar = () => {
               {mobileDropdowns.locations && (
                 <div className="pl-4 space-y-1.5 mt-1 border-l-2 border-teal-100 ml-3">
                   <Link href="/location/jasola" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Jasola &mdash; Best ENT Doctor &amp; Hospital
+                    Jasola &mdash; ENT Doctor &amp; Hospital
                   </Link>
                   <Link href="/location/cr-park" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    CR Park &mdash; Best ENT Doctor &amp; Clinic
+                    CR Park &mdash; ENT Doctor &amp; Clinic
                   </Link>
                   <Link href="/location/arjun-nagar" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Arjun Nagar &mdash; Best ENT Doctor (Safdarjung)
+                    Arjun Nagar &mdash; ENT Doctor (Safdarjung)
                   </Link>
                   <Link href="/location/palwal" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Palwal &mdash; Best ENT Doctor &amp; Hospital
+                    Palwal &mdash; ENT Doctor &amp; Hospital
                   </Link>
                   <Link href="/location/dhampur" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Dhampur &mdash; Best ENT Doctor &amp; Hospital
+                    Dhampur &mdash; ENT Doctor &amp; Hospital
                   </Link>
                 </div>
               )}
