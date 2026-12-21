@@ -1,22 +1,14 @@
 import Link from "next/link";
-import {
-  Heart,
-  MessageSquare,
-  ShieldCheck,
-  Sparkles,
-  Star,
-  ThumbsUp,
-  UserCheck,
-} from "lucide-react";
+import { ThumbsUp } from "lucide-react";
 
 export async function generateMetadata() {
   const url = "https://www.drdhirendrasinghkushwah.com/feedback";
 
   return {
     title:
-      "Patient Reviews & Feedback | Dr.(Prof.) Dhirendra Singh Kushwah ENT",
+      "Patient Feedback | Dr.(Prof.) Dhirendra Singh Kushwah ENT",
     description:
-      "Read real patient reviews and share your clinical treatment experience with Dr.(Prof.) Dhirendra Singh Kushwah. Committed to world-class patient satisfaction and compassionate ENT healthcare.",
+      "Share your consultation or treatment experience with Dr.(Prof.) Dhirendra Singh Kushwah, or contact the patient care desk with suggestions.",
     keywords: [
       "Dr Dhirendra Singh Kushwah reviews",
       "ENT doctor feedback Delhi",
@@ -27,9 +19,9 @@ export async function generateMetadata() {
       canonical: url,
     },
     openGraph: {
-      title: "Patient Feedback & Reviews | Dr. Dhirendra Singh Kushwah",
+      title: "Patient Feedback | Dr. Dhirendra Singh Kushwah",
       description:
-        "4.9 / 5 Rating across 2,000+ patient reviews. Your voice drives our continuous surgical and clinical excellence.",
+        "Share your consultation or treatment experience with our ENT team.",
       url: url,
       siteName: "Dr.(Prof.) Dhirendra Singh Kushwah - Senior ENT Surgeon",
       type: "website",
@@ -41,45 +33,6 @@ export async function generateMetadata() {
     },
   };
 }
-
-const TESTIMONIALS = [
-  {
-    name: "Rajesh Sharma",
-    location: "South Extension, New Delhi",
-    procedure: "Endoscopic Sinus Surgery (FESS)",
-    rating: 5,
-    date: "January 2026",
-    comment:
-      "I suffered from chronic sinusitis for over 8 years with unbearable facial pressure. Dr. Kushwah's endoscopic surgery was completely life changing. He is exceptionally calm, clear, and reassuring. Recovery was fast and painless.",
-  },
-  {
-    name: "Sunita Verma",
-    location: "CR Park, New Delhi",
-    procedure: "Tympanoplasty (Eardrum Repair)",
-    rating: 5,
-    date: "December 2025",
-    comment:
-      "Had a perforated eardrum since childhood with constant water discharge. Dr. Dhirendra Singh Kushwah performed a microscopic tympanoplasty. The ear is 100% dry and my hearing test shows normal hearing now! Blessed to have found him.",
-  },
-  {
-    name: "Amitabh Banerjee",
-    location: "Kalkaji, New Delhi",
-    procedure: "Packless Septoplasty",
-    rating: 5,
-    date: "November 2025",
-    comment:
-      "I was terrified of septoplasty because of old horror stories about nasal packing removal. Dr. Kushwah performed his painless packless technique. I had zero packing, could breathe immediately after waking up, and felt zero pain!",
-  },
-  {
-    name: "Pooja Malhotra",
-    location: "Jasola Vihar, New Delhi",
-    procedure: "Pediatric Adenotonsillectomy",
-    rating: 5,
-    date: "October 2025",
-    comment:
-      "My 6-year-old son had severe mouth breathing and sleep apnea due to enlarged adenoids and tonsils. Dr. Kushwah used coblation technology. He recovered smoothly within 4 days and now sleeps peacefully throughout the night.",
-  },
-];
 
 export default async function FeedbackPage() {
   return (
@@ -99,92 +52,25 @@ export default async function FeedbackPage() {
           </nav>
 
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-700/50 border border-teal-500/40 text-teal-200 text-xs font-semibold mb-3 backdrop-blur-sm">
-              <Star className="w-3.5 h-3.5 text-amber-300 fill-amber-300" />
-              <span>4.9 / 5 Rating across 2,000+ Reviews</span>
-            </div>
-
             <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
-              Patient Experiences &amp; Feedback
+              Patient Feedback
             </h1>
 
             <p className="mt-3 text-sm sm:text-base text-teal-100 leading-relaxed">
-              Your recovery and trust are our greatest rewards. Read verified patient stories or share your personal consultation and surgical journey with <strong className="text-white font-semibold">Dr.(Prof.) Dhirendra Singh Kushwah</strong>.
+              Share your consultation or surgical experience with <strong className="text-white font-semibold">Dr.(Prof.) Dhirendra Singh Kushwah</strong>.
             </p>
           </div>
         </div>
       </section>
 
-      {/* ────────────────── TESTIMONIALS & FORM ────────────────── */}
+      {/* ────────────────── FEEDBACK ────────────────── */}
       <section className="py-12 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          {/* STATS STRIP */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
-            <div className="bg-white rounded-2xl border border-slate-200 p-5 text-center shadow-sm">
-              <p className="text-3xl font-extrabold text-teal-700">50k+</p>
-              <p className="text-xs text-slate-500 font-medium uppercase tracking-wider mt-1">Patients Treated</p>
-            </div>
-            <div className="bg-white rounded-2xl border border-slate-200 p-5 text-center shadow-sm">
-              <p className="text-3xl font-extrabold text-teal-700">15k+</p>
-              <p className="text-xs text-slate-500 font-medium uppercase tracking-wider mt-1">Surgeries Completed</p>
-            </div>
-            <div className="bg-white rounded-2xl border border-slate-200 p-5 text-center shadow-sm">
-              <div className="flex items-center justify-center gap-1">
-                <span className="text-3xl font-extrabold text-teal-700">4.9</span>
-                <Star className="w-6 h-6 text-amber-400 fill-amber-400" />
-              </div>
-              <p className="text-xs text-slate-500 font-medium uppercase tracking-wider mt-1">Average Star Rating</p>
-            </div>
-            <div className="bg-white rounded-2xl border border-slate-200 p-5 text-center shadow-sm">
-              <p className="text-3xl font-extrabold text-teal-700">99.4%</p>
-              <p className="text-xs text-slate-500 font-medium uppercase tracking-wider mt-1">Satisfaction Rate</p>
-            </div>
-          </div>
-
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             
-            {/* LEFT: VERIFIED TESTIMONIALS */}
-            <div className="lg:col-span-7 space-y-4">
-              <div className="mb-2">
-                <h2 className="text-xl font-bold text-slate-900">Verified Patient Reviews</h2>
-                <p className="text-xs text-slate-500 mt-0.5">Real experiences shared by patients treated across our South Delhi centres.</p>
-              </div>
-
-              {TESTIMONIALS.map((rev, idx) => (
-                <div
-                  key={idx}
-                  className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-3"
-                >
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <h3 className="font-bold text-slate-900 text-sm sm:text-base">{rev.name}</h3>
-                      <p className="text-xs text-slate-400">{rev.location} · <span className="text-teal-700 font-medium">{rev.procedure}</span></p>
-                    </div>
-                    <div className="flex items-center gap-0.5">
-                      {[...Array(rev.rating)].map((_, i) => (
-                        <Star key={i} className="w-4 h-4 text-amber-400 fill-amber-400" />
-                      ))}
-                    </div>
-                  </div>
-
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
-                    &ldquo;{rev.comment}&rdquo;
-                  </p>
-
-                  <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-400">
-                    <span className="flex items-center gap-1 text-teal-700 font-medium">
-                      <UserCheck className="w-3.5 h-3.5" />
-                      <span>Verified Patient</span>
-                    </span>
-                    <span>{rev.date}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            {/* RIGHT: LEAVE FEEDBACK BOX */}
-            <div className="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            {/* LEAVE FEEDBACK BOX */}
+            <div className="lg:col-span-8 lg:col-start-3 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
               <h3 className="text-lg font-bold text-slate-900">Share Your Experience</h3>
               <p className="text-xs text-slate-500 mt-1">
                 Your feedback helps us continuously elevate our surgical precision and patient care.

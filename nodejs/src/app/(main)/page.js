@@ -11,7 +11,6 @@ import ProcedureTable from "@/components/home/components/ProcedureTable/Procedur
 import Locations from "@/components/home/components/Locations/Locations";
 import Conditions from "@/components/home/components/Conditions/Conditions";
 import WhyChoose from "@/components/home/components/WhyChoose/WhyChoose";
-import Testimonials from "@/components/home/components/Testimonials/Testimonials";
 import FAQ from "@/components/home/components/FAQ/FAQ";
 import CTASection from "@/components/home/components/CTASection/CTASection";
 import ExperienceCarousel from "@/components/homee/ExperienceCarousel";
@@ -607,8 +606,6 @@ export default async function Home() {
       {/* 11. Clinical Safety & Why Choose Dr. Kushwah */}
       <WhyChoose />
 
-      {/* 12. Verified Patient Testimonials & Google Ratings */}
-      <Testimonials />
 
       {/* 13. Patient FAQ Accordion */}
       <FAQ />

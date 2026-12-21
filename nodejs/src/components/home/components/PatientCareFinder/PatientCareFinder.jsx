@@ -15,7 +15,6 @@ import {
   PhoneCall,
   ArrowRight,
   Sparkles,
-  Star,
   FileText
 } from "lucide-react";
 import AppointmentModal from "@/components/ui/AppointmentModal";
@@ -412,94 +411,6 @@ export default function PatientCareFinder() {
             </div>
           </div>
 
-          {/* ─── 6. REAL GOOGLE 5.0 REVIEWS (PROVING DOCTOR'S HONESTY) ─── */}
-          <div className="bg-slate-50/80 rounded-3xl p-6 sm:p-8 border border-slate-200/90">
-            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-6 pb-4 border-b border-slate-200">
-              <div>
-                <div className="flex items-center gap-2">
-                  <h4 className="text-base sm:text-lg font-black text-slate-900">
-                    Verified Google Patient Reviews
-                  </h4>
-                  <span className="inline-flex items-center gap-1 bg-amber-100 text-amber-900 text-xs font-black px-2.5 py-0.5 rounded-full border border-amber-300">
-                    <Star size={12} className="fill-amber-500 text-amber-500" /> 5.0 Rating
-                  </span>
-                </div>
-                <p className="text-xs text-slate-500 mt-0.5">
-                  Real feedback from Google Business Profile &bull; Jasola Vihar Clinic &amp; ORL Hospital
-                </p>
-              </div>
-
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=ORL+International+Group+of+Hospitals+Jasola+Vihar+New+Delhi+110025"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs font-bold text-teal-700 hover:text-teal-900 flex items-center gap-1"
-              >
-                <span>Read on Google Maps</span>
-                <ArrowRight size={13} />
-              </a>
-            </div>
-
-            {/* Reviews Cards */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              
-              {/* Review 1: Nikhil Singh (Killing the fear of unnecessary medicines/surgery) */}
-              <div className="pcf-review-card bg-white p-5 rounded-2xl border border-slate-200 shadow-xs flex flex-col justify-between">
-                <div>
-                  <div className="flex items-center justify-between mb-3">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-amber-500 to-orange-400 text-white font-black text-xs flex items-center justify-center">
-                        NS
-                      </div>
-                      <div>
-                        <span className="font-bold text-xs text-slate-900 flex items-center gap-1.5">
-                          NIKHIL SINGH
-                          <span className="bg-blue-50 text-blue-700 text-[10px] font-bold px-1.5 py-0.2 rounded border border-blue-200">
-                            Local Guide
-                          </span>
-                        </span>
-                        <span className="text-[11px] text-slate-500 block">7 reviews &bull; 4 photos</span>
-                      </div>
-                    </div>
-                    <div className="flex items-center text-amber-400 text-xs">★★★★★</div>
-                  </div>
-                  <p className="text-xs text-slate-700 leading-relaxed italic">
-                    &ldquo;Without doubt the best ENT doctor in Jasola, Delhi. Dr. (Prof.) Dhirendra Singh Kushwah listened to my problem very patiently and gave the right diagnosis without prescribing unnecessary medicines. The clinic at ORL Hospital Jasola Vihar is clean and well-maintained. Highly recommended for any ear, nose, or throat issue!&rdquo;
-                  </p>
-                </div>
-                <div className="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500">
-                  <span className="font-bold text-teal-700">Response from Dr. Dhirendra Singh Kushwah:</span>
-                  <p className="italic mt-0.5">&ldquo;Thank you for your valuable feedback. My priority is always to listen carefully to every patient and provide the best possible ENT care...&rdquo;</p>
-                </div>
-              </div>
-
-              {/* Review 2: Ghous Zaidi */}
-              <div className="pcf-review-card bg-white p-5 rounded-2xl border border-slate-200 shadow-xs flex flex-col justify-between">
-                <div>
-                  <div className="flex items-center justify-between mb-3">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-teal-600 to-emerald-500 text-white font-black text-xs flex items-center justify-center">
-                        GZ
-                      </div>
-                      <div>
-                        <span className="font-bold text-xs text-slate-900">Ghous Zaidi</span>
-                        <span className="text-[11px] text-slate-500 block">Verified Patient Review</span>
-                      </div>
-                    </div>
-                    <div className="flex items-center text-amber-400 text-xs">★★★★★</div>
-                  </div>
-                  <p className="text-sm font-semibold text-slate-800 leading-relaxed italic">
-                    &ldquo;best ent doctor in Jasola , Delhi&rdquo;
-                  </p>
-                </div>
-                <div className="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500">
-                  <span className="font-bold text-teal-700">Response from Dr. Dhirendra Singh Kushwah:</span>
-                  <p className="italic mt-0.5">&ldquo;Thank you for your kind words! We truly appreciate your trust and support. We are glad to know that you had a positive experience. 😊&rdquo;</p>
-                </div>
-              </div>
-
-            </div>
-          </div>
 
         </div>
       </section>
