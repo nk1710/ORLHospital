@@ -63,7 +63,6 @@ export async function generateMetadata() {
       "Breathing problem nose treatment",
       "ENT surgeon in Delhi",
       "Nose surgery specialist",
-      "Best ENT doctor Delhi",
       "Dr Dhirendra Singh Kushwah",
     ],
 

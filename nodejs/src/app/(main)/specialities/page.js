@@ -183,7 +183,7 @@ const SPECIALITIES_DATA = [
   },
   {
     id: "septoplasty",
-    title: "Pain-Free Packless Septoplasty",
+    title: "Packless Septoplasty",
     category: "Rhinology & Sinus",
     slug: "/specialities/septoplasty",
     badge: "Patient-First Technique",

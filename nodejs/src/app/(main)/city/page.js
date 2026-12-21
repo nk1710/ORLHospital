@@ -1,13 +1,13 @@
 
 export const metadata = {
-  title: "Best ENT Specialist in Delhi | ENT Doctor Near Me",
+  title: "ENT Specialist in Delhi | ENT Doctor Near Me",
   description:
-    "Looking for the best ENT specialist in Delhi? Get expert treatment for sinus, hearing loss, ear pain, and throat problems.",
+    "Looking for an ENT specialist in Delhi? Get expert treatment for sinus, hearing loss, ear pain, and throat problems.",
   alternates: {
     canonical: "https://www.drdhirendrasinghkushwah.com/city",
   },
   openGraph: {
-    title: "Best ENT Specialist in Delhi",
+    title: "ENT Specialist in Delhi",
     description: "Expert ENT care in Delhi for all ear, nose, throat problems.",
     url: "https://www.drdhirendrasinghkushwah.com/city",
   },
@@ -16,7 +16,7 @@ export const metadata = {
 export default function Page() {
   return (
     <>
-      <h1>Best ENT Specialist in Delhi</h1>
+      <h1>ENT Specialist in Delhi</h1>
 
       <p>
         If you are looking for an experienced ENT specialist in Delhi, you can

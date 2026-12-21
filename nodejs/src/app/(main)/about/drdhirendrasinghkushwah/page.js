@@ -6,13 +6,12 @@ export async function generateMetadata() {
   const url = "https://www.drdhirendrasinghkushwah.com/about/drdhirendrasinghkushwah"
 
   return {
-    title: "Dr. (Prof.) Dhirendra Singh Kushwah | Best ENT Surgeon in Delhi NCR (25+ Yrs Exp)",
+    title: "Dr. (Prof.) Dhirendra Singh Kushwah | ENT Surgeon in Delhi NCR (25+ Yrs Exp)",
     description:
       "Dr.(Prof.) Dhirendra Singh Kushwah is a distinguished Senior Consultant ENT Specialist and Skull Base Surgeon in Delhi with 25+ years of experience. Head of ENT Department at ORL International Group of Hospitals. Expert in Cochlear Implants, FESS, and Skull Base Surgery.",
     keywords: [
       "Dr.(Prof.) Dhirendra Singh Kushwah",
       "Dr Dhirendra Singh Kushwah ENT",
-      "Best ENT doctor in India",
       "Top ENT specialist India",
       "ENT doctor in Delhi",
       "Cochlear implant surgeon India",
@@ -27,7 +26,7 @@ export async function generateMetadata() {
     authors: [{ name: "Dr. Dhirendra Singh Kushwah" }],
     alternates: { canonical: url },
     openGraph: {
-      title: "Dr. (Prof.) Dhirendra Singh Kushwah | Best ENT Surgeon in Delhi NCR",
+      title: "Dr. (Prof.) Dhirendra Singh Kushwah | ENT Surgeon in Delhi NCR",
       description:
         "25+ years of expertise in ENT care, cochlear implants, and advanced surgeries. Head of ENT at ORL International Group of Hospitals, Delhi.",
       url: url,
@@ -55,7 +54,7 @@ export default function AboutPage() {
         "@type": "Physician",
         "@id": "https://www.drdhirendrasinghkushwah.com/about/#physician",
         name: "Dr. Dhirendra Singh Kushwah",
-        alternateName: "Best ENT Surgeon in Delhi",
+        alternateName: "ENT Surgeon in Delhi",
         medicalSpecialty: "Otolaryngology",
         jobTitle: "ENT Surgeon & Skull Base Specialist",
         description: "Senior Consultant ENT Specialist, Cochlear Implant & Endoscopic Sinus Surgeon, Head and Neck Surgeon, Specialist in OSA (Sleep) Surgery with over 25 years of clinical excellence.",

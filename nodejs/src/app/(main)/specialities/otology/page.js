@@ -9,7 +9,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Otology Surgeon in India | Ear Specialist in Delhi - Dr. Dhirendra Singh Kushwah",
+      "Otology Surgeon in India | Ear Specialist in Delhi - Dr. Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, a leading otology surgeon in Delhi with 25+ years of experience in treating hearing loss, ear infections, cochlear implants, and complex ear disorders. Book your appointment today.",
@@ -22,7 +22,6 @@ export async function generateMetadata() {
       "Ear infection treatment",
       "Middle ear surgery India",
       "ENT doctor for ear problems",
-      "Best ENT doctor in Delhi",
       "Dr Dhirendra Singh Kushwah",
     ],
 
@@ -46,7 +45,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Best Otology Surgeon in India",
+        "Otology Surgeon in India",
       description:
         "Expert ear care for hearing loss, infections & advanced otology treatments.",
     },
@@ -161,7 +160,7 @@ export default async function OtologyPage() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-              Best Otology Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
+              Otology Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
             </h1>
 
             {/* Trust Badges */}

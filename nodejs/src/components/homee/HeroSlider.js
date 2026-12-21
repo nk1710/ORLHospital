@@ -8,14 +8,14 @@ const slidesData = [
   {
     id: 1,
     tag: "ENT Excellence · 25+ Yrs Experience",
-    title: "Best ENT Specialist & Surgeon in Delhi",
+    title: "ENT Specialist & Surgeon in Delhi",
     desc: "Advanced diagnosis and compassionate surgical care for ear, nose, throat, head & neck disorders. Trusted by 50,000+ patients.",
     img: "/images/dr-kushwah-banner.webp",
-    alt: "Dr. (Prof.) Dhirendra Singh Kushwah - Best ENT Specialist and Surgeon in Delhi"
+    alt: "Dr. (Prof.) Dhirendra Singh Kushwah - ENT Specialist and Surgeon in Delhi"
   },
   {
     id: 2,
-    tag: "Painless Rhinoplasty & Septoplasty",
+    tag: "Rhinoplasty & Septoplasty",
     title: "Pioneer in Packless Sinus & Nose Surgery",
     desc: "Advanced minimally invasive and endoscopic procedures with fastest recovery. No painful nasal packing required.",
     img: "/images/breathe-banner.webp",

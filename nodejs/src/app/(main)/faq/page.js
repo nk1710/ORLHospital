@@ -60,7 +60,7 @@ const FAQS_LIST = [
   {
     question: "What core ENT services and surgeries are offered?",
     answer:
-      "Comprehensive services include Microscopic Ear Surgery (Tympanoplasty, Mastoidectomy, Stapedotomy, Ossiculoplasty), Cochlear & Hearing Implants, Functional Endoscopic Sinus Surgery (FESS), Pain-Free Packless Septoplasty, Coblation Tonsillectomy & Adenoidectomy, Skull Base Surgery, and Dizziness/Vertigo Clinic.",
+      "Comprehensive services include Microscopic Ear Surgery (Tympanoplasty, Mastoidectomy, Stapedotomy, Ossiculoplasty), Cochlear & Hearing Implants, Functional Endoscopic Sinus Surgery (FESS), Packless Septoplasty, Coblation Tonsillectomy & Adenoidectomy, Skull Base Surgery, and Dizziness/Vertigo Clinic.",
   },
   {
     question: "What is 'Packless' Septoplasty and how does it benefit patients?",

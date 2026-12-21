@@ -21,7 +21,6 @@ export async function generateMetadata() {
       "ENT surgeon for voice problems",
       "Swallowing disorder treatment",
       "Hoarseness treatment Delhi",
-      "Best ENT doctor Delhi",
       "Dr Dhirendra Singh Kushwah",
     ],
 
@@ -68,7 +67,7 @@ export default async function DepartmentPage() {
         "@type": "MedicalWebPage",
         "@id": "https://www.drdhirendrasinghkushwah.com/specialities/laryngology",
         "url": "https://www.drdhirendrasinghkushwah.com/specialities/laryngology",
-        "name": "Best Laryngology Surgeon in India – Dr. Dhirendra Singh Kushwah",
+        "name": "Laryngology Surgeon in India – Dr. Dhirendra Singh Kushwah",
         "description": "Expert laryngology care for voice, throat, and vocal cord disorders including hoarseness, swallowing difficulty, and airway issues.",
         "medicalAudience": {
           "@type": "MedicalAudience",
@@ -197,7 +196,7 @@ export default async function DepartmentPage() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-              Best Laryngology & Voice Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
+              Laryngology & Voice Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
             </h1>
 
             {/* Trust Badges */}

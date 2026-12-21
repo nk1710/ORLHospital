@@ -9,14 +9,13 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery - Dr. Dhirendra Singh Kushwah",
+      "Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery - Dr. Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, experienced ENT surgeon in Delhi for ossiculoplasty and middle-ear hearing reconstruction. Treatment for conductive hearing loss, damaged ear bones, chronic ear disease and hearing problems.",
 
     keywords: [
       "Ossiculoplasty Surgeon in Delhi",
-      "Best Ossiculoplasty Surgeon in Delhi",
       "Ossiculoplasty Doctor in Delhi",
       "Ossiculoplasty Surgery Delhi",
       "Ossicular Chain Reconstruction Delhi",
@@ -48,7 +47,7 @@ export async function generateMetadata() {
 
     openGraph: {
       title:
-        "Best Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery",
+        "Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery",
       description:
         "Ossiculoplasty and middle-ear reconstruction for suitable patients with conductive hearing loss, damaged ossicles and chronic ear disease.",
       url,
@@ -60,7 +59,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Best Ossiculoplasty Surgeon in Delhi | Dr. Dhirendra Singh Kushwah",
+        "Ossiculoplasty Surgeon in Delhi | Dr. Dhirendra Singh Kushwah",
       description:
         "Expert evaluation and surgical treatment for ossicular damage and conductive hearing loss in Delhi.",
     },
@@ -86,7 +85,7 @@ export default async function DepartmentPage() {
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
         name:
-          "Best Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery - Dr. Dhirendra Singh Kushwah",
+          "Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery - Dr. Dhirendra Singh Kushwah",
         description:
           "Patient information about ossiculoplasty, ossicular chain reconstruction, conductive hearing loss, diagnosis, treatment, recovery and ENT consultation.",
         about: {
@@ -274,7 +273,7 @@ export default async function DepartmentPage() {
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-                Best Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery – Dr. Dhirendra Singh Kushwah
+                Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery – Dr. Dhirendra Singh Kushwah
               </h1>
 
               {/* Trust Badges */}
@@ -844,7 +843,6 @@ export default async function DepartmentPage() {
           <div className="grid md:grid-cols-2 gap-3">
             {[
               "Ossiculoplasty Surgeon in Delhi",
-              "Best Ossiculoplasty Doctor in Delhi",
               "Ossiculoplasty Surgery Delhi",
               "Ossicular Chain Reconstruction Delhi",
               "Hearing Reconstruction Surgery Delhi",

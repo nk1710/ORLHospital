@@ -149,11 +149,11 @@ export const INTENTS = {
   "best-doctor": {
     slug: "best-doctor",
     bucket: "transactional",
-    label: "Best Doctor",
-    metaTitlePattern: "Best ENT Doctor for {problem} in {location} | {doctor}",
+    label: "Choosing a Doctor",
+    metaTitlePattern: "ENT Doctor for {problem} in {location} | {doctor}",
     metaDescPattern:
-      "Looking for the best ENT specialist for {problem} in {location}? {doctor}, MS ENT with 25+ years experience.",
-    h1Pattern: "Best ENT Specialist for {problem} in {location}",
+      "Looking for an ENT specialist for {problem} in {location}? {doctor}, MS ENT with 25+ years experience.",
+    h1Pattern: "ENT Specialist for {problem} in {location}",
     related: ["treatment", "cost"],
   },
   symptoms: {
@@ -235,7 +235,7 @@ export const FAQS = {
     ],
     "best-doctor": [
       {
-        q: "How do I choose the best ENT doctor for sinusitis?",
+        q: "How do I choose the right ENT doctor for sinusitis?",
         a: "Look for an ENT with post-graduate MS qualification, experience in endoscopic sinus surgery, and good patient reviews. Dr. Kushwah holds an MS in ENT and has over 25 years of clinical experience.",
       },
     ],

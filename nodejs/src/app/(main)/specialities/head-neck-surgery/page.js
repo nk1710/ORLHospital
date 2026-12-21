@@ -9,13 +9,12 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp), leading Head and Neck Surgeon in Delhi NCR. Specialized care for thyroid, salivary gland tumors, airway & reconstructive ENT surgery. Call +91-9311449825.",
 
     keywords: [
-      "best head and neck surgeon in delhi",
       "head and neck surgeon in delhi ncr",
       "head and neck surgical oncologist delhi",
       "thyroid surgeon south delhi",
@@ -34,7 +33,7 @@ export async function generateMetadata() {
 
     openGraph: {
       title:
-        "Best Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
+        "Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
       description:
         "Expert surgical care for thyroid, head & neck tumors, salivary gland disease & reconstruction by Dr. (Prof.) Dhirendra Singh Kushwah.",
       url: url,
@@ -46,7 +45,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Best Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
+        "Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
       description:
         "Advanced ENT surgery for thyroid, salivary & head-neck conditions by Dr. (Prof.) Dhirendra Singh Kushwah.",
     },
@@ -196,7 +195,7 @@ export default async function HeadSpecialityPage() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-              Best Head and Neck Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
+              Head and Neck Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
             </h1>
 
             {/* Trust Badges */}

@@ -19,14 +19,10 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best ENT Clinics Near Me in South Delhi & New Delhi | Locations & OPD | Dr. Kushwah",
+      "ENT Clinics Near Me in South Delhi & New Delhi | Locations & OPD | Dr. Kushwah",
     description:
-      "Find the best ENT doctor and hospital clinic near you across South Delhi (Jasola Vihar, CR Park, Safdarjung Enclave), Palwal & Dhampur. Book OPD consultation with Dr. Dhirendra Singh Kushwah.",
+      "Find an ENT doctor and hospital clinic near you across South Delhi (Jasola Vihar, CR Park, Safdarjung Enclave), Palwal & Dhampur. Book OPD consultation with Dr. Dhirendra Singh Kushwah.",
     keywords: [
-      "best ENT doctor near me",
-      "best ENT clinic near me",
-      "best ENT specialist in South Delhi",
-      "best ENT doctor in New Delhi",
       "ENT Clinic Jasola Vihar",
       "ENT Doctor CR Park Delhi",
       "ENT Clinic Safdarjung Enclave",

@@ -86,7 +86,7 @@ export default function SurgeryLeadDesk({
                 style={{ backgroundColor: "rgba(255, 255, 255, 0.06)", border: "1px solid rgba(255, 255, 255, 0.08)" }}
               >
                 <Clock className="h-4 w-4 shrink-0" style={{ color: "#34d399" }} />
-                <span style={{ color: "#f1f5f9" }}><strong style={{ color: "#ffffff" }}>Painless Daycare</strong> (Same-Day Discharge)</span>
+                <span style={{ color: "#f1f5f9" }}><strong style={{ color: "#ffffff" }}>Daycare</strong> (Same-Day Discharge)</span>
               </div>
 
               <div 

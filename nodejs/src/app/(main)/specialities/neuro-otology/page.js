@@ -21,7 +21,6 @@ export async function generateMetadata() {
       "Ménière's disease treatment",
       "Vestibular disorder specialist",
       "ENT vertigo specialist Delhi",
-      "Best ENT doctor Delhi",
       "Dr Dhirendra Singh Kushwah",
     ],
 
@@ -162,7 +161,7 @@ export default async function DepartmentPage() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-              Best Neuro-Otology & Vertigo Specialist in Delhi – Dr. Dhirendra Singh Kushwah
+              Neuro-Otology & Vertigo Specialist in Delhi – Dr. Dhirendra Singh Kushwah
             </h1>
 
             {/* Trust Badges */}

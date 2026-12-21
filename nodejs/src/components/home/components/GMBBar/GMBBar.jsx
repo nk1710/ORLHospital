@@ -207,7 +207,7 @@ const GMBBar = () => {
                 <option value="Ear (Otology)">Ear (Otology) &amp; Hearing</option>
                 <option value="Cochlear and Hearing implants">Cochlear &amp; Hearing Implants</option>
                 <option value="Nose and Sinus (Rhinology)">Nose &amp; Sinus (Rhinology / FESS)</option>
-                <option value="Septoplasty">Pain-Free Septoplasty (DNS)</option>
+                <option value="Septoplasty">Septoplasty (DNS)</option>
                 <option value="Voice and Throat (Laryngology)">Voice &amp; Throat (Laryngology)</option>
                 <option value="Dizziness and Vertigo (Neuro-otology)">Dizziness / Vertigo Clinic</option>
                 <option value="Paediatric ENT Diagnostics">Paediatric ENT Care</option>

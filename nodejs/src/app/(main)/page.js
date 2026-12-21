@@ -18,11 +18,11 @@ import ExperienceCarousel from "@/components/homee/ExperienceCarousel";
 
 
 /* 
-<title>Dr. Dhirendra Singh Kushwah: Best ENT Specialist in Delhi | Ear Nose Throat Surgeon</title>
+<title>Dr. Dhirendra Singh Kushwah: ENT Specialist in Delhi | Ear Nose Throat Surgeon</title>
     <meta name="robots" content="index, follow">
 <meta name="language" content="English">
 <meta name="revisit-after" content="1 days">
-    <meta property="og:title" content="Dr. Dhirendra Singh Kushwah – Best ENT Specialist in Delhi | Ear Nose Throat Surgeon">
+    <meta property="og:title" content="Dr. Dhirendra Singh Kushwah – ENT Specialist in Delhi | Ear Nose Throat Surgeon">
 <meta property="og:description" content="Dr. Dhirendra Singh Kushwah is a leading ENT specialist in Delhi with 25+ years experience in sinus surgery, cochlear implant, hearing loss, vertigo & snoring treatment. Book appointment today.">
 <meta property="og:image" content="https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp">
 <meta property="og:url" content="https://www.drdhirendrasinghkushwah.com/">
@@ -37,22 +37,12 @@ import ExperienceCarousel from "@/components/homee/ExperienceCarousel";
 */
 export async function generateMetadata() {
   return {
-    title: "Dr. Dhirendra Singh Kushwah | Best ENT Doctor in South Delhi",
+    title: "Dr. Dhirendra Singh Kushwah | ENT Doctor in South Delhi",
     description:
       "Consult Dr. Dhirendra Singh Kushwah, top ENT specialist in South Delhi & Jasola. 25+ yrs expertise in sinus, ear & hearing care.",
     keywords: [
-      "best ent doctor near me",
-      "best ent doctor in south delhi",
-      "best ent doctor in new delhi",
-      "best ent specialist near me",
       "ent doctor near me",
       "top ent doctor in new delhi",
-      "best ent doctor in jasola",
-      "best ent doctor in cr park",
-      "best ent doctor in safdarjung enclave",
-      "best ent doctor near jasola",
-      "best ent doctor in jasola vihar",
-      "best ent surgeon in south delhi",
       "ENT specialist in Delhi",
       "ENT doctor in Delhi",
       "ENT surgeon in Delhi",
@@ -61,7 +51,6 @@ export async function generateMetadata() {
       "cochlear implant Delhi",
       "hearing loss treatment Delhi",
       "vertigo treatment Delhi",
-      "painfree septoplasty Delhi",
       "stitchless ear surgery Delhi",
       "tympanoplasty surgeon Delhi",
       "FESS sinus surgery Delhi",
@@ -82,7 +71,7 @@ export async function generateMetadata() {
       },
     },
     openGraph: {
-      title: "Best ENT Specialist in Delhi | Dr. Dhirendra Singh Kushwah",
+      title: "ENT Specialist in Delhi | Dr. Dhirendra Singh Kushwah",
       description:
         "Consult Dr. Dhirendra Singh Kushwah, top ENT specialist & surgeon in Delhi (Jasola & CR Park). Expert care for sinus, ear, hearing & vertigo.",
       url: "https://www.drdhirendrasinghkushwah.com/",
@@ -98,7 +87,7 @@ export async function generateMetadata() {
     },
     twitter: {
       card: "summary_large_image",
-      title: "Dr. (Prof.) Dhirendra Singh Kushwah — Best ENT Specialist & Surgeon in Delhi",
+      title: "Dr. (Prof.) Dhirendra Singh Kushwah — ENT Specialist & Surgeon in Delhi",
       description: "25+ Years Experience in Stitchless Ear Surgery, Packless Septoplasty, Cochlear Implants & FESS. South Delhi.",
       images: ["https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp"]
     }
@@ -151,9 +140,8 @@ export default async function Home() {
 
         },
         "knowsAbout": [
-          "Best ENT Specialist in Delhi",
-          "PainFree Stitchless Ear Surgery in Delhi",
-          "PainFree Packless Nose Surgery in Delhi",
+          "Stitchless Ear Surgery in Delhi",
+          "Packless Nose Surgery in Delhi",
           "Chronic Otitis Media in Delhi",
           "Acute Otitis Media in Delhi",
           "Ear Discharge in Delhi",
@@ -299,8 +287,8 @@ export default async function Home() {
           { "@type": "MedicalProcedure", "name": "Nasal CSF Leak Repair" },
           { "@type": "MedicalProcedure", "name": "Head and Neck Surgery" },
           { "@type": "MedicalProcedure", "name": "Sleep Apnea and Snoring" },
-          { "@type": "MedicalProcedure", "name": "Painfree Stitchless Ear Surgery" },
-          { "@type": "MedicalProcedure", "name": "Painfree Packless Nose Surgery" },
+          { "@type": "MedicalProcedure", "name": "Stitchless Ear Surgery" },
+          { "@type": "MedicalProcedure", "name": "Packless Nose Surgery" },
           { "@type": "MedicalProcedure", "name": "Sinus Surgery" },
           { "@type": "MedicalProcedure", "name": "Tonsillectomy" },
           { "@type": "MedicalProcedure", "name": "Endoscopic Sinus Surgery" }
@@ -447,7 +435,7 @@ export default async function Home() {
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.drdhirendrasinghkushwah.com/" },
           { "@type": "ListItem", "position": 2, "name": "Book Appointment", "item": "https://www.drdhirendrasinghkushwah.com/contact" },
-          { "@type": "ListItem", "position": 3, "name": "Best Septoplasty (Pain-Free Packless) Surgery in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/septoplasty" },
+          { "@type": "ListItem", "position": 3, "name": "Septoplasty (Packless) Surgery in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/septoplasty" },
           { "@type": "ListItem", "position": 4, "name": "Cochlear and Hearing Implants in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/cochlear-hearing-implants" },
           { "@type": "ListItem", "position": 5, "name": "Pediatric ENT Doctors in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/pediatric-ent" },
           { "@type": "ListItem", "position": 6, "name": "Stapedotomy Surgery in Delhi", "item": "https://www.drdhirendrasinghkushwah.com/specialities/stapedotomy-surgery" },
@@ -487,10 +475,10 @@ export default async function Home() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Who is the best ENT Specialist in Delhi?",
+            "name": "Which ENT specialist can I consult in Delhi?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Dr. (Prof.) Dhirendra Singh Kushwah is widely regarded as one of the best ENT Specialists and ENT Surgeons in Delhi, with over 25 years of experience in Otorhinolaryngology. He holds an MBBS (Jiwaji University, 1999) and MS in Otorhinolaryngology (Rani Durgawati University, 2005). He consults across South Delhi (Jasola Vihar, CR Park, and Safdarjung Enclave / Arjun Nagar)."
+              "text": "Dr. (Prof.) Dhirendra Singh Kushwah is a senior ENT Specialist and ENT Surgeon in Delhi, with over 25 years of experience in Otorhinolaryngology. He holds an MBBS (Jiwaji University, 1999) and MS in Otorhinolaryngology (Rani Durgawati University, 2005). He consults across South Delhi (Jasola Vihar, CR Park, and Safdarjung Enclave / Arjun Nagar)."
             }
           },
           {
@@ -498,7 +486,7 @@ export default async function Home() {
             "name": "What are the qualifications of Dr. (Prof.) Dhirendra Singh Kushwah?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Dr. (Prof.) Dhirendra Singh Kushwah is a Senior ENT Specialist and Head-Neck Surgeon based in South Delhi with 25+ years of clinical and operative experience. He specializes in stitchless ear surgeries, pain-free packless septoplasty, cochlear implants, anterior skull base surgery, FESS sinus surgery, paediatric ENT, and vertigo management. Contact: +91-9311449825."
+              "text": "Dr. (Prof.) Dhirendra Singh Kushwah is a Senior ENT Specialist and Head-Neck Surgeon based in South Delhi with 25+ years of clinical and operative experience. He specializes in stitchless ear surgeries, packless septoplasty, cochlear implants, anterior skull base surgery, FESS sinus surgery, paediatric ENT, and vertigo management. Contact: +91-9311449825."
             }
           },
           {
@@ -511,7 +499,7 @@ export default async function Home() {
           },
           {
             "@type": "Question",
-            "name": "What is the pain-free packless Septoplasty technique?",
+            "name": "What is the packless Septoplasty technique?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Dr. (Prof.) Dhirendra Singh Kushwah utilizes a specialized packless technique for correcting a deviated nasal septum (DNS). Unlike traditional procedures, this technique completely eliminates painful nasal packing after surgery — resulting in minimal discomfort, immediate normal nasal breathing, and rapid recovery within 3 to 5 days."
@@ -580,7 +568,7 @@ export default async function Home() {
 
       {/* Semantic H1 for Search Engines & Accessibility */}
       <h1 className="sr-only">
-        Dr. Dhirendra Singh Kushwah — Best ENT Doctor in South Delhi
+        Dr. Dhirendra Singh Kushwah — ENT Doctor in South Delhi
       </h1>
 
       {/* 1. Hero Showcase */}

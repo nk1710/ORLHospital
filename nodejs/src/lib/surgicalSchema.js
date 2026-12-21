@@ -73,7 +73,7 @@ export function buildSurgicalProcedureGraph({
       description: procedureDesc,
       bodyLocation: bodyLocation,
       procedureType: "Surgical",
-      status: "Daycare (Painless, Same-Day Discharge)",
+      status: "Daycare (Same-Day Discharge)",
       provider: {
         "@id": "https://www.drdhirendrasinghkushwah.com/#physician",
       },

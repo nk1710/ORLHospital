@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Sinus Treatment in Delhi | Best ENT Specialist",
+  title: "Sinus Treatment in Delhi | ENT Specialist",
   description:
     "Get advanced sinus treatment in Delhi for chronic sinusitis, nasal blockage, and infections.",
   alternates: {
@@ -11,7 +11,7 @@ export default function Page() {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
-    name: "Sinus Treatment in Delhi | Best ENT Specialist",
+    name: "Sinus Treatment in Delhi | ENT Specialist",
     url: "https://www.drdhirendrasinghkushwah.com/treatment",
     description:
       "Get advanced sinus treatment in Delhi for chronic sinusitis, nasal blockage, and infections.",

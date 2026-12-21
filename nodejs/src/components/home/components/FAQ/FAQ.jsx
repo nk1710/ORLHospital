@@ -8,14 +8,14 @@ const faqs = [
   {
     category: 'Expert Consultation',
     icon: Stethoscope,
-    q: 'Who is the best ENT Specialist in Delhi?',
-    a: 'Dr. (Prof.) Dhirendra Singh Kushwah is widely regarded as one of the best ENT Specialists and ENT Surgeons in Delhi, with over 25 years of experience in Otorhinolaryngology. He holds an MBBS (Jiwaji University, 1999) and MS in Otorhinolaryngology (Rani Durgawati University, 2005). He consults across South Delhi (Jasola Vihar, CR Park, and Safdarjung Enclave / Arjun Nagar).',
+    q: 'Which ENT specialist can I consult in Delhi?',
+    a: 'Dr. (Prof.) Dhirendra Singh Kushwah is a senior ENT Specialist and ENT Surgeon in Delhi, with over 25 years of experience in Otorhinolaryngology. He holds an MBBS (Jiwaji University, 1999) and MS in Otorhinolaryngology (Rani Durgawati University, 2005). He consults across South Delhi (Jasola Vihar, CR Park, and Safdarjung Enclave / Arjun Nagar).',
   },
   {
     category: 'Doctor Credentials',
     icon: Award,
     q: 'What are the qualifications of Dr. (Prof.) Dhirendra Singh Kushwah?',
-    a: 'Dr. (Prof.) Dhirendra Singh Kushwah is a Senior ENT Specialist and Head-Neck Surgeon based in South Delhi with 25+ years of clinical and operative experience. He specializes in stitchless ear surgeries, pain-free packless septoplasty, cochlear implants, anterior skull base surgery, FESS sinus surgery, paediatric ENT, and vertigo management. Contact: +91-9311449825.',
+    a: 'Dr. (Prof.) Dhirendra Singh Kushwah is a Senior ENT Specialist and Head-Neck Surgeon based in South Delhi with 25+ years of clinical and operative experience. He specializes in stitchless ear surgeries, packless septoplasty, cochlear implants, anterior skull base surgery, FESS sinus surgery, paediatric ENT, and vertigo management. Contact: +91-9311449825.',
   },
   {
     category: 'Ear & Hearing Care',
@@ -24,9 +24,9 @@ const faqs = [
     a: 'Tympanoplasty is a precision microsurgical procedure to repair a perforated eardrum caused by chronic ear infections (CSOM) or trauma. When the delicate middle ear bones are also eroded, ossiculoplasty is performed simultaneously. Dr. (Prof.) Dhirendra Singh Kushwah performs stitchless tympanoplasty with minimal downtime and high graft success rates.',
   },
   {
-    category: 'Painless Nasal Surgery',
+    category: 'Nasal Surgery',
     icon: Sparkles,
-    q: 'What is the pain-free packless Septoplasty technique?',
+    q: 'What is the packless Septoplasty technique?',
     a: 'Dr. (Prof.) Dhirendra Singh Kushwah utilizes a specialized packless technique for correcting a deviated nasal septum (DNS). Unlike traditional procedures, this technique completely eliminates painful nasal packing after surgery \u2014 resulting in minimal discomfort, immediate normal nasal breathing, and rapid recovery within 3 to 5 days.',
   },
   {

@@ -9,12 +9,11 @@ export const revalidate = 60;
 
 export async function generateMetadata() {
   return {
-    title: "Best ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
+    title: "ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
     description:
       "Read expert ENT health tips, insights, and advice from Dr. Dhirendra Singh kushwah, one of India’s top ENT specialists. Learn about ear, nose, throat care, treatments, surgeries, and patient experiences.",
     keywords: [
       "ENT Blog India",
-      "Best ENT Doctor India",
       "ENT Health Tips",
       "Ear, Nose, Throat Care",
       "Skull Base Surgery",
@@ -27,7 +26,7 @@ export async function generateMetadata() {
       canonical: "https://www.drdhirendrasinghkushwah.com/blog",
     },
     openGraph: {
-      title: "Best ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
+      title: "ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
       description:
         "Explore ENT health insights and advice from Dr. Dhirendra Singh kushwah, one of India’s top ENT specialists. Stay informed about treatments, surgeries, and patient care.",
       url: "https://www.drdhirendrasinghkushwah.com/blog",
@@ -37,7 +36,7 @@ export async function generateMetadata() {
     },
     twitter: {
       card: "summary_large_image",
-      title: "Best ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
+      title: "ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
       description:
         "Expert ENT health tips, insights, and advice by Dr. Dhirendra Singh kushwah. Learn about ear, nose, throat care, treatments, surgeries, and patient experiences.",
     },
@@ -52,7 +51,7 @@ export default async function BlogPage({ params }) {
       {
         "@type": "Physician",
         "name": "Dr. Dhirendra Singh Kushwah",
-        "alternateName": "Best ENT Surgeon in Delhi",
+        "alternateName": "ENT Surgeon in Delhi",
         "image": "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
         "medicalSpecialty": "Otolaryngology",
         "jobTitle": "ENT Surgeon",
@@ -116,7 +115,7 @@ export default async function BlogPage({ params }) {
           {
             "@type": "MedicalProcedure",
             "name": "Septoplasty Surgery",
-            "description": "Pain-free pack-less septoplasty for correction of deviated nasal septum."
+            "description": "Pack-less septoplasty for correction of deviated nasal septum."
           }
         ]
       },

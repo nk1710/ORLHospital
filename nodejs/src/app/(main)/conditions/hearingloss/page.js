@@ -4,11 +4,10 @@ import "./HearingLoss.css";
 
 export const metadata = {
   title:
-    "Best Hearing Loss Treatment in Delhi | Dr. (Prof.) Dhirendra Singh Kushwah",
+    "Hearing Loss Treatment in Delhi | Dr. (Prof.) Dhirendra Singh Kushwah",
   description:
     "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) for hearing loss treatment in Delhi. Expert care for eardrum perforation, stitchless tympanoplasty, tinnitus & cochlear implants. Call +91-9311449825.",
   keywords: [
-    "best hearing loss treatment in delhi",
     "hearing loss doctor delhi",
     "hearing loss surgeon delhi",
     "ENT specialist for hearing loss",
@@ -25,7 +24,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "Best Hearing Loss Treatment in Delhi | Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Hearing Loss Treatment in Delhi | Dr. (Prof.) Dhirendra Singh Kushwah",
     description:
       "Advanced medical & stitchless surgical care for hearing loss, eardrum holes, and tinnitus by Senior ENT Surgeon Dr. (Prof.) Dhirendra Singh Kushwah.",
     url: "https://www.drdhirendrasinghkushwah.com/conditions/hearingloss",

@@ -48,7 +48,7 @@ const procedures = [
   },
   {
     name: 'Septoplasty',
-    badge: 'Pain-Free Packless',
+    badge: 'Packless',
     condition: 'Deviated nasal septum, breathing obstruction',
     approach: 'Endoscopic Pack-Free Technique',
     recovery: '1 \u2013 2 weeks',

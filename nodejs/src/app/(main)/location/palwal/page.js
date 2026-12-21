@@ -4,17 +4,13 @@ import PatientCareFinder from "@/components/home/components/PatientCareFinder/Pa
 
 export async function generateMetadata() {
   return {
-    title: "Best ENT Doctor in Palwal, Haryana | Dr. Dhirendra Singh Kushwah",
+    title: "ENT Doctor in Palwal, Haryana | Dr. Dhirendra Singh Kushwah",
     description:
       "Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon in Palwal, Haryana. Expert care for sinus, ear, hearing, nose, throat and voice conditions at Asha Tower, New Sohna Road.",
     keywords: [
-      "best ENT surgeon in Palwal",
-      "best ENT specialist in Palwal",
-      "best ENT doctor in Palwal",
       "ENT specialist in Palwal",
       "ENT doctor in Palwal",
       "ENT surgeon in Palwal",
-      "best ENT clinic in Palwal",
       "ENT hospital in Palwal",
       "ENT specialist near me in Palwal",
       "ENT doctor near me in Palwal",
@@ -45,7 +41,7 @@ export async function generateMetadata() {
       canonical: "https://www.drdhirendrasinghkushwah.com/location/palwal",
     },
     openGraph: {
-      title: "Best ENT Surgeon in Palwal, Haryana | Dr. Dhirendra Singh Kushwah",
+      title: "ENT Surgeon in Palwal, Haryana | Dr. Dhirendra Singh Kushwah",
       description:
         "Expert ENT consultation and surgical care in Palwal for ear, nose, sinus, hearing, throat, voice, vertigo and sleep-related conditions.",
       url: "https://www.drdhirendrasinghkushwah.com/location/palwal",
@@ -58,7 +54,7 @@ export async function generateMetadata() {
 
 const faqs = [
   {
-    question: "Who is the best ENT surgeon in Palwal?",
+    question: "Which ENT surgeon can I consult in Palwal?",
     answer:
       "Dr. Dhirendra Singh Kushwah is a senior ENT specialist and surgeon with more than 25 years of clinical experience. He provides advanced ENT consultation and surgical care, with appointments available at the Palwal hospital on Tuesdays by prior appointment.",
   },
@@ -307,7 +303,7 @@ export default function PalwalLocationPage() {
             </span>
 
             <h1 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-              Best ENT Doctor in Palwal, Haryana
+              ENT Doctor in Palwal, Haryana
             </h1>
 
             <p className="mt-6 text-lg md:text-xl leading-8 text-slate-300 max-w-3xl">

@@ -10,7 +10,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Mastoidectomy Surgeon in Delhi | Cholesteatoma & Ear Surgery Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Mastoidectomy Surgeon in Delhi | Cholesteatoma & Ear Surgery Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) in Delhi for mastoidectomy surgery for chronic ear pus & cholesteatoma. 100% cashless mediclaim.",
@@ -23,7 +23,6 @@ export async function generateMetadata() {
       "ENT surgeon in Delhi",
       "Hearing preservation surgery",
       "Middle ear infection treatment",
-      "Best ENT doctor Delhi",
       "Dr Dhirendra Singh Kushwah",
     ],
 
@@ -47,7 +46,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Best Mastoidectomy Surgeon in Delhi",
+        "Mastoidectomy Surgeon in Delhi",
       description:
         "Advanced surgical treatment for chronic ear infections and cholesteatoma.",
     },
@@ -70,7 +69,7 @@ export default async function DepartmentPage() {
         "@type": "MedicalWebPage",
         "@id": "https://www.drdhirendrasinghkushwah.com/specialities/mastoidectomy",
         "url": "https://www.drdhirendrasinghkushwah.com/specialities/mastoidectomy",
-        "name": "Best Mastoidectomy Surgeon in India – Dr Dhirendra Singh Kushwah",
+        "name": "Mastoidectomy Surgeon in India – Dr Dhirendra Singh Kushwah",
         "description": "Advanced mastoidectomy surgery in India for chronic ear infections, cholesteatoma, and hearing restoration performed by expert ENT surgeon Dr. Dhirendra Singh Kushwah.",
         "mainEntity": {
           "@id": "https://www.drdhirendrasinghkushwah.com/#mastoidectomy"
@@ -190,7 +189,7 @@ export default async function DepartmentPage() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-              Best Mastoidectomy Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
+              Mastoidectomy Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
             </h1>
 
             {/* Trust Badges */}

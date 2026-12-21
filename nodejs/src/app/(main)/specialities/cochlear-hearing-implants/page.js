@@ -27,7 +27,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Cochlear Implant Surgeon in Delhi | Pediatric & Adult Hearing Specialist - Dr. Dhirendra Singh Kushwah",
+      "Cochlear Implant Surgeon in Delhi | Pediatric & Adult Hearing Specialist - Dr. Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah, senior ENT surgeon in Delhi specializing in minimally invasive cochlear implant surgery for infants, children, and adults. Real pediatric patient recovery case studies, switch-on photos & hospital follow-up videos.",
@@ -42,7 +42,6 @@ export async function generateMetadata() {
       "Bionic ear surgery Delhi",
       "Severe hearing loss treatment",
       "Dr Dhirendra Singh Kushwah",
-      "Best cochlear implant surgeon India",
     ],
 
     authors: [{ name: "Dr. (Prof.) Dhirendra Singh Kushwah" }],
@@ -71,7 +70,7 @@ export async function generateMetadata() {
 
     twitter: {
       card: "summary_large_image",
-      title: "Best Cochlear Implant Surgeon in Delhi | Dr. Dhirendra Singh Kushwah",
+      title: "Cochlear Implant Surgeon in Delhi | Dr. Dhirendra Singh Kushwah",
       description:
         "Expert hearing implant solutions for profound deafness in children and adults. Real pediatric recovery videos & case studies.",
       images: [

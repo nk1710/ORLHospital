@@ -28,7 +28,7 @@ const CATEGORIES = [
     tagline: "Packless Endoscopic Care",
     icon: Wind,
     color: "teal",
-    headline: "Nose Blockage & Painless Sinus Treatment",
+    headline: "Nose Blockage & Sinus Treatment",
     subheadline: "Chronic breathing difficulty, sinus headache, and nasal polyps treated with packless endoscopy.",
     symptoms: [
       "Blocked Nose & Nasal Obstruction",
@@ -160,10 +160,10 @@ export default function PatientCareFinder() {
               <span>PATIENT CARE &amp; SYMPTOM TRIAGE</span>
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-tight leading-tight">
-              Select Your Symptom &bull; Get Painless Care
+              Select Your Symptom &bull; Get ENT Care
             </h2>
             <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-              Identify your symptoms and receive modern, painless, packless, and stitchless daycare ENT treatment from Dr. (Prof.) Dhirendra Singh Kushwah (25+ Years Experience).
+              Identify your symptoms and receive modern, packless and stitchless daycare ENT treatment from Dr. (Prof.) Dhirendra Singh Kushwah (25+ Years Experience).
             </p>
           </div>
 
@@ -203,7 +203,7 @@ export default function PatientCareFinder() {
               {/* Header */}
               <div className="border-b border-slate-100 pb-6 mb-6">
                 <span className="text-xs font-bold text-teal-700 uppercase tracking-wider bg-teal-50 px-2.5 py-0.5 rounded-md">
-                  Common Symptoms &amp; Painless Cure
+                  Common Symptoms &amp; Treatment
                 </span>
                 <h3 className="text-xl sm:text-2xl font-black text-slate-900 mt-2 leading-snug">
                   {currentCategory.headline}
@@ -234,7 +234,7 @@ export default function PatientCareFinder() {
                   </div>
                 </div>
 
-                {/* Right Column: Dr. Kushwah's Painless Solution (7 Cols) */}
+                {/* Right Column: Dr. Kushwah's Solution (7 Cols) */}
                 <div className="lg:col-span-7 pcf-card-gradient rounded-2xl p-6 sm:p-8 border border-teal-100/80">
                   <span className="text-[11px] font-extrabold text-teal-800 bg-teal-100/70 px-2.5 py-1 rounded-full uppercase tracking-wider inline-block mb-2">
                     Dr. Kushwah&#39;s Advanced Medical Protocol

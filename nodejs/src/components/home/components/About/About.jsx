@@ -23,7 +23,7 @@ const credentials = [
 ];
 
 const clinicalHighlights = [
-  'Pioneer of Pain-Free Packless Septoplasty in Delhi NCR',
+  'Specialist in Packless Septoplasty in Delhi NCR',
   'Microsurgical Stitchless Ear Surgeries (Tympanoplasty & Mastoidectomy)',
   'Bionic Hearing Center: Cochlear & Bone-Anchored Hearing Implants',
   'Advanced HD Endoscopic Sinus Surgery (FESS) & Anterior Skull Base Surgeries',
@@ -45,7 +45,7 @@ const About = () => (
             <div className="doctor-img-container relative rounded-xl overflow-hidden aspect-[4/5] bg-gradient-to-b from-teal-50 to-slate-100">
               <Image
                 src="/images/banner/dhirendra kushwah.webp"
-                alt="Dr. (Prof.) Dhirendra Singh Kushwah - Best ENT Specialist and Surgeon in Delhi"
+                alt="Dr. (Prof.) Dhirendra Singh Kushwah - ENT Specialist and Surgeon in Delhi"
                 fill
                 sizes="(max-width: 768px) 100vw, 420px"
                 className="object-contain object-bottom sm:object-cover sm:object-top"
@@ -104,7 +104,7 @@ const About = () => (
               <strong>Dr. (Prof.) Dhirendra Singh Kushwah</strong> is a renowned <strong>ENT Specialist, ENT Doctor, and Head &amp; Neck Surgeon in Delhi</strong> with more than 25 years of surgical mastery. He provides comprehensive diagnostic and operative care to patients from South Delhi (Jasola, CR Park, Safdarjung Enclave), Delhi NCR, across India, and international patients.
             </p>
             <p>
-              He completed his <strong>MBBS</strong> (Jiwaji University, 1999) and earned his <strong>MS in ENT (Otorhinolaryngology)</strong> from Rani Durgawati University, Jabalpur (2005). A pioneer in minimally invasive techniques, Dr. Kushwah specializes in pain-free packless septoplasty, stitchless ear microsurgery, cochlear bionic implants, and skull base surgery.
+              He completed his <strong>MBBS</strong> (Jiwaji University, 1999) and earned his <strong>MS in ENT (Otorhinolaryngology)</strong> from Rani Durgawati University, Jabalpur (2005). A pioneer in minimally invasive techniques, Dr. Kushwah specializes in packless septoplasty, stitchless ear microsurgery, cochlear bionic implants, and skull base surgery.
             </p>
           </div>
 

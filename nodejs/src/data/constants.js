@@ -9,7 +9,7 @@ export const SPECIALITIES = [
   { href: "/specialities/cochlear-hearing-implants", label: "Cochlear & Hearing Implants" },
   { href: "/specialities/skull-base-surgery", label: "Skull Base Surgery" },
   { href: "/specialities/nose-sinus-rhinology", label: "Nose & Sinus (Rhinology)" },
-  { href: "/specialities/septoplasty", label: "Septoplasty (Pain free pack less septoplasty)" },
+  { href: "/specialities/septoplasty", label: "Septoplasty (Pack less septoplasty)" },
   { href: "/specialities/laryngology", label: "Voice & Throat (Laryngology)" },
   { href: "/specialities/neuro-otology", label: "Dizziness Vertigo / Neuro-otology" },
   { href: "/specialities/pediatric-ent", label: "Pediatric ENT" },

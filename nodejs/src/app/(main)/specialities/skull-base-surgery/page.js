@@ -10,7 +10,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Skull Base Surgeon in Delhi | Advanced ENT & Brain Tumor Surgery - Dr. Dhirendra Singh Kushwah",
+      "Skull Base Surgeon in Delhi | Advanced ENT & Brain Tumor Surgery - Dr. Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, a leading skull base surgeon in Delhi specializing in advanced ENT and skull base procedures. Expert treatment for tumors, acoustic neuroma, and complex head & neck conditions with precision and care.",
@@ -47,7 +47,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Best Skull Base Surgeon in Delhi",
+        "Skull Base Surgeon in Delhi",
       description:
         "Expert care for skull base tumors and complex ENT surgeries.",
     },
@@ -70,7 +70,7 @@ export default async function DepartmentPage() {
         "@type": "MedicalWebPage",
         "@id": "https://www.drdhirendrasinghkushwah.com/specialities/skull-base-surgery",
         "url": "https://www.drdhirendrasinghkushwah.com/specialities/skull-base-surgery",
-        "name": "Best Skull Base Surgery Specialist in India – Dr Dhirendra Singh Kushwah",
+        "name": "Skull Base Surgery Specialist in India – Dr Dhirendra Singh Kushwah",
         "description": "Advanced skull base surgery for tumors, nerve disorders, and complex conditions using minimally invasive techniques.",
         "mainEntity": {
           "@id": "https://www.drdhirendrasinghkushwah.com/#skullbasesurgery"
@@ -236,7 +236,7 @@ export default async function DepartmentPage() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-              Best Skull Base Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
+              Skull Base Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
             </h1>
 
             {/* Trust Badges */}

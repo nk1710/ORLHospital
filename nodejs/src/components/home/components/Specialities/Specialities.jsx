@@ -48,7 +48,7 @@ const specialities = [
   {
     icon: '/images/icons_sq/septoplasty.png',
     title: 'Septoplasty \u2014 Deviated Septum',
-    desc: 'Pioneering pain-free, pack-less surgical correction of deviated nasal septum (DNS) to restore effortless nasal breathing.',
+    desc: 'Pack-less surgical correction of deviated nasal septum (DNS) to restore effortless nasal breathing.',
     tags: ['DNS', 'Packless', 'Nasal Breathing'],
     link: 'Septoplasty',
     href: '/specialities/septoplasty',

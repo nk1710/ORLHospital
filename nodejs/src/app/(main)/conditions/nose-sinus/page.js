@@ -606,7 +606,7 @@ export default async function NoseSinusPage() {
 
                         <div className="bg-white p-6 rounded-2xl border border-slate-100 hover:border-teal-200 transition-all">
                             <h3 className="text-xl font-bold text-slate-800 mb-3">Septoplasty - Deviated Septum Surgery in Delhi</h3>
-                            <p className="text-slate-600 text-sm leading-relaxed">Septoplasty straightens the deviated nasal septum to restore normal airflow through both nasal passages. It is performed entirely through the nostrils - no external incisions, no change to the nose's shape - under general or local anaesthesia. Dr. kushwah performs a pain-free, pack-free septoplasty approach that significantly reduces post-operative discomfort and recovery time compared to traditional techniques.</p>
+                            <p className="text-slate-600 text-sm leading-relaxed">Septoplasty straightens the deviated nasal septum to restore normal airflow through both nasal passages. It is performed entirely through the nostrils - no external incisions, no change to the nose's shape - under general or local anaesthesia. Dr. kushwah performs a pack-free septoplasty approach that significantly reduces post-operative discomfort and recovery time compared to traditional techniques.</p>
                         </div>
 
                         <div className="bg-white p-6 rounded-2xl border border-slate-100 hover:border-teal-200 transition-all">
@@ -1166,7 +1166,7 @@ export default async function NoseSinusPage() {
                             <p className="text-slate-600 leading-relaxed">
                                 Dr.(Prof.) Dhirendra Singh Kushwah combines 25 years of ENT clinical experience with advanced rhinology surgical skills and a genuinely patient-centred approach. He is fluent in English and Hindi, and takes the time to explain each diagnosis and treatment option clearly - so patients never feel rushed or uncertain about their care.
                                 <br /><br />
-                                He is trusted by patients not just in Delhi, but from across India, for the following reasons: expertise in advanced endoscopic sinus surgery including FESS and skull base procedures; a pain-free, pack-free septoplasty technique that significantly improves post-operative comfort; high-definition video nasal endoscopy that allows patients to see their own diagnosis in real time; multidisciplinary care combining allergy testing, audiological assessment, and surgical expertise under one roof; and two accessible clinic locations in South Delhi, with WhatsApp availability for urgent queries.
+                                He is trusted by patients not just in Delhi, but from across India, for the following reasons: expertise in advanced endoscopic sinus surgery including FESS and skull base procedures; a pack-free septoplasty technique that significantly improves post-operative comfort; high-definition video nasal endoscopy that allows patients to see their own diagnosis in real time; multidisciplinary care combining allergy testing, audiological assessment, and surgical expertise under one roof; and two accessible clinic locations in South Delhi, with WhatsApp availability for urgent queries.
                             </p>
                             <div className="space-y-6">
                                 {trustPoints.map((point, i) => (

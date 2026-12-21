@@ -24,14 +24,13 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Tonsillectomy Surgeon in Delhi | Coblation Plasma Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Tonsillectomy Surgeon in Delhi | Coblation Plasma Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) in Delhi for Coblation Plasma Tonsillectomy. Minimal pain, zero bleeding, rapid 48-hr recovery, 100% cashless mediclaim.",
 
     keywords: [
       "Tonsillectomy Surgeon in Delhi",
-      "Best Tonsillectomy Surgeon in Delhi",
       "Tonsillectomy Surgery Delhi",
       "Tonsil Removal Surgery in Delhi",
       "Tonsil Surgery in Delhi",
@@ -48,7 +47,6 @@ export async function generateMetadata() {
       "Child Tonsillectomy Delhi",
       "ENT Surgeon in Delhi",
       "ENT Specialist in South Delhi",
-      "Best ENT Doctor Delhi",
       "Dr Dhirendra Singh Kushwah",
     ],
 
@@ -64,7 +62,7 @@ export async function generateMetadata() {
 
     openGraph: {
       title:
-        "Best Tonsillectomy Surgeon in Delhi | Tonsil Removal Specialist",
+        "Tonsillectomy Surgeon in Delhi | Tonsil Removal Specialist",
       description:
         "ENT evaluation and tonsillectomy surgery for recurrent tonsillitis, enlarged tonsils, tonsil stones and selected sleep-related breathing problems by Dr. Dhirendra Singh Kushwah.",
       url,
@@ -75,7 +73,7 @@ export async function generateMetadata() {
 
     twitter: {
       card: "summary_large_image",
-      title: "Best Tonsillectomy Surgeon in Delhi",
+      title: "Tonsillectomy Surgeon in Delhi",
       description:
         "Tonsillectomy and tonsil removal evaluation for recurrent tonsillitis, enlarged tonsils and tonsil-related breathing or swallowing problems.",
     },
@@ -157,7 +155,7 @@ export default async function DepartmentPage() {
         "@id": `${url}#webpage`,
         url,
         name:
-          "Best Tonsillectomy Surgeon in Delhi – Dr. Dhirendra Singh Kushwah",
+          "Tonsillectomy Surgeon in Delhi – Dr. Dhirendra Singh Kushwah",
         description:
           "Information about tonsillectomy, tonsil removal surgery, recurrent tonsillitis, enlarged tonsils, diagnosis, treatment, recovery and when to consult an ENT specialist in Delhi.",
         inLanguage: "en-IN",
@@ -324,7 +322,7 @@ export default async function DepartmentPage() {
               </div>
 
               <h1 className="text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
-                Best Tonsillectomy Surgeon in Delhi
+                Tonsillectomy Surgeon in Delhi
               </h1>
 
               <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">

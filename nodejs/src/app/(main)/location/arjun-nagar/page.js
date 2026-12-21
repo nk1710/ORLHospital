@@ -73,38 +73,25 @@ const AddressOne = () => (
 export async function generateMetadata() {
   return {
     title:
-      "Best ENT Doctor in Arjun Nagar, Safdarjung | Dr. D.S. Kushwah",
+      "ENT Doctor in Arjun Nagar, Safdarjung | Dr. D.S. Kushwah",
 
     description:
-      "Consult Dr. (Prof.) Dhirendra Singh Kushwah, top-rated ENT specialist & surgeon near you in Safdarjung Enclave & Arjun Nagar, South Delhi. 25+ yrs experience.",
+      "Consult Dr. (Prof.) Dhirendra Singh Kushwah, experienced ENT specialist & surgeon near you in Safdarjung Enclave & Arjun Nagar, South Delhi. 25+ yrs experience.",
 
     keywords: [
-      "best ENT doctor near me",
-      "best ENT doctor in Safdarjung Enclave",
-      "best ENT doctor in South Delhi",
-      "best ENT surgeon in Safdarjung Enclave",
       "ENT specialist in Safdarjung Enclave",
-      "best ENT surgeon in Arjun Nagar",
       "ENT specialist in Arjun Nagar",
       "ENT doctor in Arjun Nagar",
       "ENT surgeon in Arjun Nagar",
-      "best ENT specialist in Arjun Nagar",
-      "best ENT doctor in Arjun Nagar",
       "ENT clinic in Arjun Nagar",
 
       // Safdarjung Enclave
-      "best ENT surgeon in Safdarjung Enclave",
       "ENT specialist in Safdarjung Enclave",
       "ENT doctor in Safdarjung Enclave",
       "ENT surgeon in Safdarjung Enclave",
-      "best ENT specialist in Safdarjung Enclave",
-      "best ENT doctor in Safdarjung Enclave",
       "ENT clinic in Safdarjung Enclave",
 
       // South Delhi
-      "best ENT surgeon in South Delhi",
-      "best ENT specialist in South Delhi",
-      "best ENT doctor in South Delhi",
       "ENT specialist in South Delhi",
       "ENT doctor in South Delhi",
       "ENT surgeon in South Delhi",
@@ -131,7 +118,6 @@ export async function generateMetadata() {
       "sinus specialist in Arjun Nagar",
       "sinus surgeon in Arjun Nagar",
       "sinus surgery in South Delhi",
-      "best sinus surgeon in Delhi",
       "endoscopic sinus surgery in Delhi",
       "ear specialist in Safdarjung Enclave",
       "hearing loss specialist in South Delhi",
@@ -155,7 +141,7 @@ export async function generateMetadata() {
 
     openGraph: {
       title:
-        "Best ENT Surgeon in Arjun Nagar, Safdarjung Enclave | Dr. Dhirendra Singh Kushwah",
+        "ENT Surgeon in Arjun Nagar, Safdarjung Enclave | Dr. Dhirendra Singh Kushwah",
 
       description:
         "Experienced ENT specialist and surgeon providing comprehensive ear, nose and throat care in Arjun Nagar, Safdarjung Enclave, South Delhi.",
@@ -549,7 +535,7 @@ export default async function ArjunNagarPage() {
             </span>
 
             <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-              Best ENT Doctor in Arjun Nagar, Safdarjung Enclave
+              ENT Doctor in Arjun Nagar, Safdarjung Enclave
             </h1>
 
             <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">

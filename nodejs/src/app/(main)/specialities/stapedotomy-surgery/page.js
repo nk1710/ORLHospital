@@ -10,7 +10,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Stapedotomy Surgeon in Delhi | Otosclerosis Hearing Surgery - Dr. Dhirendra Singh Kushwah",
+      "Stapedotomy Surgeon in Delhi | Otosclerosis Hearing Surgery - Dr. Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, an experienced ENT surgeon in Delhi specializing in stapedotomy surgery for otosclerosis. Restore hearing with advanced, minimally invasive ear surgery and expert care.",
@@ -23,7 +23,6 @@ export async function generateMetadata() {
       "Middle ear surgery India",
       "ENT ear surgeon Delhi",
       "Hearing restoration surgery",
-      "Best ENT doctor Delhi",
       "Dr Dhirendra Singh Kushwah",
     ],
 
@@ -47,7 +46,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Best Stapedotomy Surgeon in Delhi",
+        "Stapedotomy Surgeon in Delhi",
       description:
         "Specialized surgery for otosclerosis and hearing loss treatment.",
     },
@@ -70,7 +69,7 @@ export default async function DepartmentPage() {
         "@type": "MedicalWebPage",
         "@id": "https://www.drdhirendrasinghkushwah.com/specialities/stapedotomy-surgery",
         "url": "https://www.drdhirendrasinghkushwah.com/specialities/stapedotomy-surgery",
-        "name": "Best Stapedotomy Surgeon in Delhi – Dr Dhirendra Singh Kushwah",
+        "name": "Stapedotomy Surgeon in Delhi – Dr Dhirendra Singh Kushwah",
         "description": "Advanced stapedotomy surgery for otosclerosis and hearing loss by experienced ENT specialist. Safe and effective ear microsurgery.",
         "mainEntity": {
           "@id": "https://www.drdhirendrasinghkushwah.com/#stapedotomy"
@@ -217,7 +216,7 @@ export default async function DepartmentPage() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-              Best Stapedotomy Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
+              Stapedotomy Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
             </h1>
 
             {/* Trust Badges */}

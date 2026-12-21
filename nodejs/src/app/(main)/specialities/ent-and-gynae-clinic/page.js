@@ -5,13 +5,12 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best ENT & Gynaecology Clinic in Delhi | Dr. Pooja Choudhary & ENT Specialists",
+      "ENT & Gynaecology Clinic in Delhi | Dr. Pooja Choudhary & ENT Specialists",
 
     description:
       "Visit a leading ENT & Gynaecology clinic in Safdarjung Enclave, Delhi. Dr. Pooja Choudhary specializes in high-risk pregnancy, IVF, infertility & laparoscopic gynecology, alongside advanced ENT care under one roof.",
 
     keywords: [
-      "Best gynecologist in Safdarjung Enclave",
       "Gynecologist in South Delhi",
       "ENT and Gynae clinic Delhi",
       "High risk pregnancy doctor Delhi",
@@ -43,7 +42,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Best ENT & Gynae Clinic in Delhi",
+        "ENT & Gynae Clinic in Delhi",
       description:
         "Expert gynecology & ENT care in Delhi including IVF, infertility, and advanced treatments.",
     },

@@ -62,7 +62,7 @@ export function buildMetadata({ location, problem, intent }) {
 
   const titlePattern = int
     ? int.metaTitlePattern
-    : "Best {problem} Treatment in {location} | {doctor}";
+    : "{problem} Treatment in {location} | {doctor}";
 
   const descPattern = int
     ? int.metaDescPattern

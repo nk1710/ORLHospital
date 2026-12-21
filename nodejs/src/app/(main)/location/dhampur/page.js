@@ -4,13 +4,10 @@ import PatientCareFinder from "@/components/home/components/PatientCareFinder/Pa
 
 export async function generateMetadata() {
   return {
-    title: "Best ENT Doctor in Dhampur, UP | Dr. Dhirendra Singh Kushwah",
+    title: "ENT Doctor in Dhampur, UP | Dr. Dhirendra Singh Kushwah",
     description:
       "Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon near RSM Tiraha, Muradabad Road, Dhampur. Expert care for sinus, ear, hearing, nose, throat and vertigo conditions.",
     keywords: [
-      "best ENT surgeon in Dhampur",
-      "best ENT specialist in Dhampur",
-      "best ENT doctor in Dhampur",
       "ENT specialist in Dhampur",
       "ENT doctor in Dhampur",
       "ENT surgeon in Dhampur",
@@ -27,7 +24,6 @@ export async function generateMetadata() {
       "ENT specialist near Pari Farm House",
       "ENT doctor near Pari Farm House Dhampur",
       "sinus specialist in Dhampur",
-      "best sinus doctor in Dhampur",
       "sinus surgeon in Dhampur",
       "sinus surgery in Dhampur",
       "endoscopic sinus surgery in Dhampur",
@@ -51,7 +47,7 @@ export async function generateMetadata() {
     },
     openGraph: {
       title:
-        "Best ENT Surgeon in Dhampur, UP | Dr. Dhirendra Singh Kushwah",
+        "ENT Surgeon in Dhampur, UP | Dr. Dhirendra Singh Kushwah",
       description:
         "Expert ENT consultation and treatment for ear, nose, sinus, hearing, throat, voice and balance conditions in Dhampur, Uttar Pradesh.",
       url: "https://www.drdhirendrasinghkushwah.com/location/dhampur",
@@ -64,7 +60,7 @@ export async function generateMetadata() {
 
 const faqs = [
   {
-    question: "Who is the best ENT surgeon in Dhampur?",
+    question: "Which ENT surgeon can I consult in Dhampur?",
     answer:
       "Dr. Dhirendra Singh Kushwah is a senior ENT specialist and surgeon with more than 25 years of clinical experience. He specializes in comprehensive ear, nose and throat care, including advanced ENT surgery, cochlear implants, endoscopic sinus surgery, head and neck surgery and sleep apnea surgery.",
   },
@@ -333,7 +329,7 @@ export default async function DhampurLocationPage() {
             </span>
 
             <h1 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-              Best ENT Doctor in Dhampur, Uttar Pradesh
+              ENT Doctor in Dhampur, Uttar Pradesh
             </h1>
 
             <p className="mt-6 text-lg md:text-xl leading-8 text-slate-300 max-w-3xl">

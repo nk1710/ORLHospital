@@ -30,7 +30,6 @@ export async function generateMetadata() {
       "Explore state-of-the-art ENT hospital facilities: modular laminar-flow OTs, Carl Zeiss surgical microscopes, Karl Storz 4K endoscopy, cochlear implant & audiology labs in Delhi NCR.",
     keywords: [
       "ENT hospital facilities Delhi",
-      "best ENT hospital in Delhi",
       "modular OT ENT surgery Delhi",
       "Karl Storz 4K endoscopy Delhi",
       "Zeiss ear surgery microscope Delhi",
@@ -128,7 +127,7 @@ export default async function Facilities() {
   const faqItems = [
     {
       q: "What surgical infrastructure is available at the hospital?",
-      a: "Our hospital features ultra-modern modular operation theatres equipped with HEPA laminar air filtration, Carl Zeiss operating microscopes, Karl Storz 4K HD endoscopic visualization towers, and low-temperature Coblation plasma surgical systems for painless, bloodless procedures.",
+      a: "Our hospital features ultra-modern modular operation theatres equipped with HEPA laminar air filtration, Carl Zeiss operating microscopes, Karl Storz 4K HD endoscopic visualization towers, and low-temperature Coblation plasma surgical systems for minimally invasive procedures.",
     },
     {
       q: "Is pediatric cochlear implant surgery available with full rehabilitation?",
@@ -297,7 +296,7 @@ export default async function Facilities() {
               </p>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
-                Equipped with ultra-modern modular operation theatres, Carl Zeiss surgical microscopes, Karl Storz 4K HD video endoscopy, and complete sound-treated audiology labs designed for accurate diagnosis, painless surgery, and faster patient recovery.
+                Equipped with ultra-modern modular operation theatres, Carl Zeiss surgical microscopes, Karl Storz 4K HD video endoscopy, and complete sound-treated audiology labs designed for accurate diagnosis and surgical care.
               </p>
 
               {/* Action Buttons */}

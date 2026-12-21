@@ -21,7 +21,6 @@ export async function generateMetadata() {
       "Dr Dhirendra Singh Kushwah reviews",
       "ENT doctor feedback Delhi",
       "Patient reviews ORL International Hospital",
-      "Best ENT surgeon testimonials",
     ],
     authors: [{ name: "Dr.(Prof.) Dhirendra Singh Kushwah" }],
     alternates: {

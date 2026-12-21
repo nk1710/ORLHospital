@@ -10,7 +10,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Best Nose & Sinus Surgeon in Delhi | FESS Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Nose & Sinus Surgeon in Delhi | FESS Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) in Delhi for FESS sinus surgery, chronic sinusitis, nasal polyps & DNS. Daycare micro-FESS, no packing, 100% cashless mediclaim.",
@@ -23,7 +23,6 @@ export async function generateMetadata() {
       "ENT sinus specialist Delhi",
       "FESS surgery India",
       "Allergic rhinitis treatment",
-      "Best ENT doctor Delhi",
       "Dr Dhirendra Singh Kushwah",
     ],
 
@@ -47,7 +46,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Best Nose & Sinus Surgeon in Delhi",
+        "Nose & Sinus Surgeon in Delhi",
       description:
         "Advanced treatment for sinus and nasal problems with expert ENT care.",
     },
@@ -69,7 +68,7 @@ export default async function DepartmentPage() {
         "@type": "MedicalWebPage",
         "@id": "https://www.drdhirendrasinghkushwah.com/specialities/nose-sinus-rhinology",
         "url": "https://www.drdhirendrasinghkushwah.com/specialities/nose-sinus-rhinology",
-        "name": "Best Nose and Sinus Surgeon in India – Dr Dhirendra Singh Kushwah",
+        "name": "Nose and Sinus Surgeon in India – Dr Dhirendra Singh Kushwah",
         "description": "Advanced rhinology treatments for sinusitis, nasal blockage, deviated septum, and breathing disorders using modern surgical techniques.",
         "mainEntity": {
           "@id": "https://www.drdhirendrasinghkushwah.com/#rhinology"
@@ -199,7 +198,7 @@ export default async function DepartmentPage() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-tight">
-              Best Nose and Sinus Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
+              Nose and Sinus Surgeon in Delhi – Dr. Dhirendra Singh Kushwah
             </h1>
 
             {/* Trust Badges */}
