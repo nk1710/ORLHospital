@@ -5,10 +5,13 @@
 // ─────────────────────────────────────────────────────────────
 
 export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "G-T33BSPH0Z0"; // Google Tag ID
-export const GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "";
-export const GOOGLE_ADS_LEAD_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_LEAD_LABEL || "";
-export const GOOGLE_ADS_CALL_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_CALL_LABEL || "";
-export const GOOGLE_ADS_WHATSAPP_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_WHATSAPP_LABEL || "";
+export const GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "AW-411107602";
+// Form, call and WhatsApp clicks all report to the "contact form submissiom" conversion action;
+// GA4 events (form_submit / phone_click / whatsapp_click) still tell them apart.
+const DEFAULT_ADS_LABEL = "5rncCODR8OcZEJKChMQB";
+export const GOOGLE_ADS_LEAD_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_LEAD_LABEL || DEFAULT_ADS_LABEL;
+export const GOOGLE_ADS_CALL_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_CALL_LABEL || DEFAULT_ADS_LABEL;
+export const GOOGLE_ADS_WHATSAPP_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_WHATSAPP_LABEL || DEFAULT_ADS_LABEL;
 
 // Sends a Google Ads conversion only when both the Ads ID and the label are configured.
 function adsConversion(label) {
