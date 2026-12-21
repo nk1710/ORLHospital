@@ -1,4 +1,6 @@
+import Link from "next/link";
 import ContactForm from "@/components/forms/ContactForm";
+import EntTopicLinks from "@/components/seo/EntTopicLinks";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
 
 const Adddres_one = () => (
@@ -89,17 +91,12 @@ export async function generateMetadata() {
       "ENT doctor at ORL International Hospital, Jasola Vihar for sinus, ear, hearing and throat problems. Dr. D.S. Kushwah, MS (ENT). Call +91-9311449825.",
 
     keywords: [
-      "best ENT doctor in Jasola",
-      "best ENT doctor in Jasola Vihar",
-      "best ENT doctor in South Delhi",
-      "best ENT surgeon in Jasola",
       "ENT specialist in Jasola",
       "ENT doctor in Jasola",
       "ENT surgeon in Jasola",
       "ENT specialist in Jasola Vihar",
       "ENT doctor in Jasola Vihar",
       "ENT surgeon in Jasola Vihar",
-      "best ENT surgeon in Delhi",
       "ENT specialist in South Delhi",
       "ENT doctor in South Delhi",
       "ENT surgeon in South Delhi",
@@ -178,9 +175,6 @@ export default async function JasolaPage() {
         telephone: "+91-9311449825",
 
         priceRange: "₹₹₹",
-
-        image:
-          "https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp",
 
 
         sameAs: [
@@ -297,6 +291,24 @@ export default async function JasolaPage() {
           longitude: "77.270000",
         },
 
+        openingHoursSpecification: {
+          "@type": "OpeningHoursSpecification",
+
+          dayOfWeek: [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday",
+          ],
+
+          opens: "09:30",
+
+          closes: "15:30",
+        },
+
         medicalSpecialty: "Otolaryngology",
 
         areaServed: [
@@ -342,7 +354,7 @@ export default async function JasolaPage() {
             "@type": "Question",
 
             name:
-              "Who is a leading ENT surgeon in Jasola, South Delhi?",
+              "Which ENT surgeon can I consult in Jasola, South Delhi?",
 
             acceptedAnswer: {
               "@type": "Answer",
@@ -473,15 +485,15 @@ export default async function JasolaPage() {
         <div className="relative mx-auto max-w-7xl px-4">
           <div className="mx-auto max-w-4xl text-center">
             <span className="mb-5 inline-block rounded-full border border-teal-400/30 bg-teal-400/10 px-4 py-2 text-sm font-medium text-teal-300">
-              Top-Rated ENT Specialist & Surgeon in Jasola Vihar
+              ENT Specialist & Surgeon in Jasola Vihar
             </span>
 
             <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-              Best ENT Doctor in Jasola, South Delhi
+              ENT Doctor in Jasola, South Delhi
             </h1>
 
             <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">
-              Consult Dr. (Prof.) Dhirendra Singh Kushwah, widely recognized as the best ENT doctor in Jasola Vihar with 25+ years of surgical excellence. Providing advanced microscopic ear surgery, 4K endoscopic sinus surgery (FESS), cochlear implants, and vertigo treatment at ORL International Group of Hospitals, Plot No. 89, Pocket 1, Jasola Vihar.
+              Consult Dr. (Prof.) Dhirendra Singh Kushwah, ENT specialist and surgeon with 25+ years of experience. Microscopic ear surgery, 4K endoscopic sinus surgery (FESS), cochlear implants and vertigo treatment at ORL International Group of Hospitals, Plot No. 89, Pocket 1, Jasola Vihar. OPD daily, 9:30 AM to 3:30 PM.
             </p>
 
             <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
@@ -769,9 +781,55 @@ export default async function JasolaPage() {
       </section>
 
       {/* =========================================================
-          TREATMENT KEYWORDS
+          VISITING THE JASOLA CLINIC
       ========================================================== */}
       <section className="bg-white py-16 md:py-20">
+        <div className="mx-auto max-w-4xl px-4">
+          <span className="text-sm font-semibold uppercase tracking-wider text-teal-600">
+            Visiting the Jasola Clinic
+          </span>
+
+          <h2 className="mt-3 text-3xl font-bold text-slate-900 md:text-4xl">
+            Daytime ENT OPD in Jasola Vihar
+          </h2>
+
+          <p className="mt-6 leading-8 text-slate-600">
+            Dr. (Prof.) Dhirendra Singh Kushwah sees patients at ORL
+            International Group of Hospitals, Plot No. 89, Pocket 1,
+            Jasola Vihar, every day from <strong>9:30 AM to 3:30 PM</strong>,
+            including Sundays. Patients from Jasola Vihar, Sarita Vihar,
+            Okhla, Kalindi Kunj, Shaheen Bagh and Abul Fazal Enclave can
+            visit this clinic for ENT consultation and treatment.
+          </p>
+
+          <p className="mt-4 leading-8 text-slate-600">
+            If you cannot come during the day, the{" "}
+            <Link
+              href="/location/cr-park"
+              className="font-semibold text-teal-700 hover:underline"
+            >
+              CR Park clinic
+            </Link>{" "}
+            runs an evening OPD from Monday to Saturday, 6:30 PM to 9:00 PM.
+          </p>
+
+          <p className="mt-4 leading-8 text-slate-600">
+            Please call{" "}
+            <a
+              href="tel:+919311449825"
+              className="font-semibold text-teal-700 hover:underline"
+            >
+              +91-9311449825
+            </a>{" "}
+            before your visit to confirm your OPD slot.
+          </p>
+        </div>
+      </section>
+
+      {/* =========================================================
+          ENT TOPICS
+      ========================================================== */}
+      <section className="bg-white pb-16 md:pb-20">
         <div className="mx-auto max-w-7xl px-4">
           <div className="mx-auto max-w-4xl text-center">
             <span className="text-sm font-semibold uppercase tracking-wider text-teal-600">
@@ -787,32 +845,10 @@ export default async function JasolaPage() {
               allergies to conditions that require specialist assessment
               or surgery. At the Jasola location, patients can receive
               evaluation for ear, hearing, sinus, nasal, throat and voice
-              concerns.
+              concerns. Choose a topic below to read more.
             </p>
 
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
-              {[
-                "ENT Specialist in Jasola",
-                "ENT Surgeon in South Delhi",
-                "Sinus Specialist in Jasola",
-                "Sinus Surgeon in Delhi",
-                "Hearing Loss Specialist",
-                "Ear Specialist in South Delhi",
-                "Endoscopic Sinus Surgery",
-                "Cochlear Implant",
-                "Nasal Blockage Treatment",
-                "Vertigo Evaluation",
-                "Throat Treatment",
-                "Voice Disorder Treatment",
-              ].map((keyword) => (
-                <span
-                  key={keyword}
-                  className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm text-slate-700"
-                >
-                  {keyword}
-                </span>
-              ))}
-            </div>
+            <EntTopicLinks />
           </div>
         </div>
       </section>
@@ -881,7 +917,7 @@ export default async function JasolaPage() {
             {[
               {
                 question:
-                  "Who is a leading ENT surgeon in Jasola, South Delhi?",
+                  "Which ENT surgeon can I consult in Jasola, South Delhi?",
                 answer:
                   "Dr.(Prof.) Dhirendra Singh Kushwah is an experienced ENT specialist and surgeon providing consultation and treatment for a wide range of ear, nose and throat conditions at ORL International Group of Hospitals in Jasola Vihar, South Delhi.",
               },

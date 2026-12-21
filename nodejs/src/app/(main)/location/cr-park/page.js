@@ -1,4 +1,6 @@
+import Link from "next/link";
 import ContactForm from "@/components/forms/ContactForm";
+import EntTopicLinks from "@/components/seo/EntTopicLinks";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
 
 const AddressOne = () => (
@@ -77,26 +79,16 @@ export async function generateMetadata() {
       "ENT clinic in CR Park, South Delhi for ear, nose, throat, sinus and hearing problems. Dr. D.S. Kushwah, MS (ENT). Call +91-9311449825 for OPD timings.",
 
     keywords: [
-      "best ENT doctor near me",
-      "best ENT doctor in CR Park",
-      "best ENT surgeon in CR Park",
       "ENT specialist in CR Park",
       "ENT doctor in CR Park",
-      "best ENT doctor in South Delhi",
       "ENT specialist near Greater Kailash",
       "ENT doctor near Kalkaji",
-      "best ENT surgeon in CR Park",
       "ENT specialist in CR Park",
       "ENT doctor in CR Park",
       "ENT surgeon in CR Park",
-      "best ENT specialist in CR Park",
-      "best ENT doctor in CR Park",
-      "best ENT surgeon in Chittaranjan Park",
       "ENT specialist in Chittaranjan Park",
       "ENT doctor in Chittaranjan Park",
       "ENT surgeon in Chittaranjan Park",
-      "best ENT specialist in South Delhi",
-      "best ENT surgeon in South Delhi",
       "ENT specialist in South Delhi",
       "ENT doctor in South Delhi",
       "ENT surgeon in South Delhi",
@@ -384,7 +376,7 @@ export default async function CRParkPage() {
             "@type": "Question",
 
             name:
-              "Who is a leading ENT surgeon in CR Park, South Delhi?",
+              "Which ENT surgeon can I consult in CR Park, South Delhi?",
 
             acceptedAnswer: {
               "@type": "Answer",
@@ -537,7 +529,7 @@ export default async function CRParkPage() {
             </span>
 
             <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-              Best ENT Doctor in CR Park, South Delhi
+              ENT Doctor in CR Park, South Delhi
             </h1>
 
             <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">
@@ -858,10 +850,58 @@ export default async function CRParkPage() {
       </section>
 
       {/* =========================================================
-          TREATMENT + KEYWORD TOPICS
+          EVENING OPD AT CR PARK
       ========================================================== */}
-
       <section className="bg-white py-16 md:py-20">
+        <div className="mx-auto max-w-4xl px-4">
+          <span className="text-sm font-semibold uppercase tracking-wider text-teal-600">
+            Visiting the CR Park Clinic
+          </span>
+
+          <h2 className="mt-3 text-3xl font-bold text-slate-900 md:text-4xl">
+            Evening ENT OPD in CR Park
+          </h2>
+
+          <p className="mt-6 leading-8 text-slate-600">
+            The CR Park clinic runs an evening OPD from{" "}
+            <strong>Monday to Saturday, 6:30 PM to 9:00 PM</strong>, so
+            working professionals and school-going children can consult
+            Dr. (Prof.) Dhirendra Singh Kushwah after office or school
+            hours.
+          </p>
+
+          <p className="mt-4 leading-8 text-slate-600">
+            The clinic is at J-1981, near Market No. 1, below ICICI Bank,
+            on Bipin Chandra Pal Marg, CR Park, New Delhi - 110019. It is
+            convenient for patients from Chittaranjan Park, Greater
+            Kailash, Kalkaji, Nehru Place, Alaknanda and Govindpuri.
+          </p>
+
+          <p className="mt-4 leading-8 text-slate-600">
+            For a daytime consultation, Dr. Kushwah also sees patients
+            every day from 9:30 AM to 3:30 PM at the{" "}
+            <Link
+              href="/location/jasola"
+              className="font-semibold text-teal-700 hover:underline"
+            >
+              Jasola Vihar clinic
+            </Link>
+            . Please call{" "}
+            <a
+              href="tel:+919311449825"
+              className="font-semibold text-teal-700 hover:underline"
+            >
+              +91-9311449825
+            </a>{" "}
+            before your visit to confirm your OPD slot.
+          </p>
+        </div>
+      </section>
+
+      {/* =========================================================
+          ENT TOPICS
+      ========================================================== */}
+      <section className="bg-white pb-16 md:pb-20">
         <div className="mx-auto max-w-7xl px-4">
           <div className="mx-auto max-w-4xl text-center">
             <span className="text-sm font-semibold uppercase tracking-wider text-teal-600">
@@ -877,34 +917,10 @@ export default async function CRParkPage() {
               allergies to conditions requiring specialist assessment
               or surgery. At the CR Park location, patients can seek
               evaluation for ear, hearing, sinus, nasal, throat and
-              voice concerns.
+              voice concerns. Choose a topic below to read more.
             </p>
 
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
-              {[
-                "ENT Specialist in CR Park",
-                "ENT Surgeon in South Delhi",
-                "ENT Doctor in Chittaranjan Park",
-                "Sinus Specialist in CR Park",
-                "Sinus Surgeon in Delhi",
-                "Sinus Surgery in South Delhi",
-                "Hearing Loss Specialist",
-                "Ear Specialist in South Delhi",
-                "Endoscopic Sinus Surgery",
-                "Cochlear Implant",
-                "Nasal Blockage Treatment",
-                "Vertigo Evaluation",
-                "Throat Treatment",
-                "Voice Disorder Treatment",
-              ].map((keyword) => (
-                <span
-                  key={keyword}
-                  className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm text-slate-700"
-                >
-                  {keyword}
-                </span>
-              ))}
-            </div>
+            <EntTopicLinks />
           </div>
         </div>
       </section>
@@ -975,7 +991,7 @@ export default async function CRParkPage() {
             {[
               {
                 question:
-                  "Who is a leading ENT surgeon in CR Park, South Delhi?",
+                  "Which ENT surgeon can I consult in CR Park, South Delhi?",
                 answer:
                   "Dr.(Prof.) Dhirendra Singh Kushwah is an experienced ENT specialist and surgeon providing consultation and treatment for a wide range of ear, nose and throat conditions at his CR Park clinic in South Delhi.",
               },
