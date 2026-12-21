@@ -10,7 +10,6 @@ import {
   HeartHandshake,
   Award,
   Users,
-  Video,
   ZoomIn,
   Phone,
   Calendar,
@@ -68,7 +67,6 @@ export default function GalleryClient() {
   const patientItems = moments.filter((item) => item.category === "patients");
   const conferenceItems = moments.filter((item) => item.category === "conferences");
   const teamItems = moments.filter((item) => item.category === "team");
-  const videoItems = moments.filter((item) => item.category === "videos");
 
   // All image slides for full-screen lightbox
   const allImageSlides = moments
@@ -142,15 +140,6 @@ export default function GalleryClient() {
               <Users className="w-3.5 h-3.5 text-teal-600" />
               <span>Team &amp; Staff ({teamItems.length})</span>
             </a>
-            {videoItems.length > 0 && (
-              <a
-                href="#video-stories"
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-teal-50 hover:text-teal-800 text-slate-700 transition shrink-0 border border-slate-200/60"
-              >
-                <Video className="w-3.5 h-3.5 text-teal-600" />
-                <span>Video Stories ({videoItems.length})</span>
-              </a>
-            )}
           </div>
         </div>
       </nav>
@@ -460,51 +449,6 @@ export default function GalleryClient() {
           </div>
         </section>
 
-        {/* ══════════════════════════════════════════════════════════════
-            SECTION 6: VIDEO TESTIMONIALS & EXPERIENCES
-        ══════════════════════════════════════════════════════════════ */}
-        {videoItems.length > 0 && (
-          <section id="video-stories" className="scroll-mt-36 pt-8 border-t border-slate-200">
-            <div className="max-w-3xl mb-8">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100/80 text-teal-800 text-xs font-bold uppercase tracking-wider mb-2">
-                <Video className="w-3.5 h-3.5 text-teal-700" />
-                <span>Patient Video Reviews</span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                Authentic Patient Stories &amp; Surgical Feedback
-              </h2>
-              <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                Real, unscripted video experiences shared by domestic and international patients detailing their diagnosis, surgical experience, and prompt recovery under Dr. Kushwah's care.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl">
-              {videoItems.map((item, idx) => (
-                <div
-                  key={item.id}
-                  className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden"
-                >
-                  <div className="relative aspect-video bg-slate-950">
-                    <video
-                      controls
-                      playsInline
-                      preload="metadata"
-                      className="w-full h-full object-contain bg-black"
-                      poster="/images/dr-kushwah-banner.webp"
-                    >
-                      <source src={item.src} type="video/mp4" />
-                      Your browser does not support the video tag.
-                    </video>
-                  </div>
-                  <div className="p-4">
-                    <h3 className="font-bold text-slate-900 text-sm">{item.title}</h3>
-                    <p className="text-xs text-slate-600 mt-1 leading-relaxed">{item.caption}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
 
       </div>
 

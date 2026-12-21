@@ -203,7 +203,7 @@ export default function AboutPage() {
   ]
 
   const faqItems = [
-    { type: "header", text: "Patient Testimonials & Case Success" },
+    { type: "header", text: "About the Doctor" },
     {
       q: "Who is Dr.(Prof.) Dhirendra Singh Kushwah?",
       a: "Dr. Dhirendra Singh Kushwah is a highly experienced Otorhinolaryngologist (ENT Specialist) with over 25 years of practice. He is the Head of the ENT Department at ORL International Group of Hospitals and a Senior Consultant at Saket City Hospital. He is globally trained in Austria and Australia, specializing in advanced sinus, skull base, and ear surgeries."

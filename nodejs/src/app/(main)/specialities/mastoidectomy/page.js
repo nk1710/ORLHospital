@@ -112,15 +112,6 @@ export default async function DepartmentPage() {
       },
 
       {
-        "@type": "VideoObject",
-        "name": "Mastoidectomy Patient Testimonial",
-        "description": "Patient testimonial after mastoidectomy surgery by Dr. Dhirendra Singh Kushwah.",
-        "thumbnailUrl": "https://img.youtube.com/vi/oC-REFK3qpo/hqdefault.jpg",
-        "uploadDate": "2024-01-01",
-        "embedUrl": "https://www.youtube.com/embed/oC-REFK3qpo"
-      },
-
-      {
         "@type": "FAQPage",
         "mainEntity": [
           {

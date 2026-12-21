@@ -118,15 +118,6 @@ export default async function HeadSpecialityPage() {
       },
   
       {
-        "@type": "VideoObject",
-        "name": "Head and Neck Surgery Patient Testimonial",
-        "description": "Patient shares their experience with head and neck surgery performed by Dr. Dhirendra Singh Kushwah.",
-        "thumbnailUrl": "https://img.youtube.com/vi/oC-REFK3qpo/hqdefault.jpg",
-        "uploadDate": "2024-01-01",
-        "embedUrl": "https://www.youtube.com/embed/oC-REFK3qpo"
-      },
-  
-      {
         "@type": "FAQPage",
         "mainEntity": [
           {
