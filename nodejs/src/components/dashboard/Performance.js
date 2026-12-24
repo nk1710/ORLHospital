@@ -155,7 +155,7 @@ export function Performance({ chartData = [], branchCounts = {} }) {
                 <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
                   <div
                     className="h-full bg-teal-600 rounded-full transition-all duration-500"
-                    style={{ width: `${Math.max(pct, 8)}%` }}
+                    style={{ width: `${pct}%` }}
                   ></div>
                 </div>
               </div>

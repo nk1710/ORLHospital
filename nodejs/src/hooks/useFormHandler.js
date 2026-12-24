@@ -35,8 +35,8 @@ export default function useFormHandler(type = "appointment") {
     const sanitizedPhone = normalizeIndianPhone(formData.number);
     const trimmedEmail = formData.email.trim();
 
-    if (!trimmedName || !trimmedCity || !formData.number.trim()) {
-      const msg = "Please fill in your name, phone number, and city.";
+    if (!trimmedName || !formData.number.trim()) {
+      const msg = "Please fill in your name and phone number.";
       setError(msg);
       GTMEvents.formError(trimmedCity || "unknown", msg);
       return;

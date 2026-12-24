@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { recordLead } from "@/lib/leads";
+import { submitLead, LEAD_FAILED_MESSAGE } from "@/lib/leads";
 import { sendEmail } from "@/lib/sendEmail";
 import { buildEmailTemplate } from "@/lib/template/baseTemplate";
 import { normalizeIndianPhone, isValidIndianPhone } from "@/lib/phone";
@@ -24,14 +24,12 @@ export async function POST(req) {
       name: data.name.trim(),
       phone: sanitizedPhone,
       email: data.email?.trim() || "",
-      city: data.city?.trim() || data.location?.trim() || "South Delhi",
+      city: data.city?.trim() || data.location?.trim() || "",
       department: data.department || "General ENT",
       message: data.message?.trim() || "Contact Form Inquiry",
     };
 
-    const recorded = await recordLead(leadPayload);
-
-    try {
+    const { ok, lead } = await submitLead(leadPayload, async () => {
       const html = buildEmailTemplate({
         title: "New Contact Inquiry",
         subtitle: "Website Contact Form",
@@ -48,11 +46,13 @@ export async function POST(req) {
         subject: `New Website Inquiry - ${leadPayload.name}`,
         html,
       });
-    } catch (emailErr) {
-      console.warn("Contact email notification:", emailErr.message);
+    });
+
+    if (!ok) {
+      return NextResponse.json({ success: false, message: LEAD_FAILED_MESSAGE }, { status: 500 });
     }
 
-    return NextResponse.json({ success: true, lead: recorded });
+    return NextResponse.json({ success: true, lead });
   } catch (err) {
     return NextResponse.json({ success: false, message: err.message }, { status: 500 });
   }

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { sendAppointmentEmail } from "@/lib/sendAppointmentEmail";
-import { recordLead } from "@/lib/leads";
+import { submitLead, LEAD_FAILED_MESSAGE } from "@/lib/leads";
 import { normalizeIndianPhone, isValidIndianPhone, isValidEmail } from "@/lib/phone";
 
 export const runtime = "nodejs";
@@ -10,9 +10,9 @@ export async function POST(req) {
     const body = await req.json();
     const { name, number, email, city, department, type = "appointment" } = body;
 
-    if (!name?.trim() || !number || !city?.trim()) {
+    if (!name?.trim() || !number) {
       return NextResponse.json(
-        { success: false, message: "Please fill in your name, phone number, and city." },
+        { success: false, message: "Please fill in your name and phone number." },
         { status: 400 }
       );
     }
@@ -33,28 +33,26 @@ export async function POST(req) {
     }
 
     // Record lead in verified store & DB
-    const recorded = await recordLead({
+    const { ok, lead } = await submitLead({
       type,
       name: name.trim(),
       phone: sanitizedNumber,
       email: email?.trim() || "",
-      city: city.trim(),
+      city: city?.trim() || "",
       department: department || "General ENT",
-    });
+    }, () => sendAppointmentEmail({
+      name: name.trim(),
+      number: sanitizedNumber,
+      email: email?.trim() || "",
+      city: city?.trim() || "",
+      department,
+    }));
 
-    try {
-      await sendAppointmentEmail({
-        name: name.trim(),
-        number: sanitizedNumber,
-        email: email?.trim() || "",
-        city: city.trim(),
-        department,
-      });
-    } catch (emailError) {
-      console.warn("Appointment email notification:", emailError.message);
+    if (!ok) {
+      return NextResponse.json({ success: false, message: LEAD_FAILED_MESSAGE }, { status: 500 });
     }
 
-    return NextResponse.json({ success: true, lead: recorded }, { status: 200 });
+    return NextResponse.json({ success: true, lead }, { status: 200 });
   } catch (error) {
     console.error("Backend Error:", error);
 

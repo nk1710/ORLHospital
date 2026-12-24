@@ -64,8 +64,8 @@ export default function AppointmentModal({ open, onClose }) {
         const sanitizedPhone = normalizeIndianPhone(formData.number);
         const trimmedEmail = formData.email.trim();
 
-        if (!trimmedName || !trimmedCity || !formData.number.trim()) {
-            const msg = "Please fill in your name, phone number, and city.";
+        if (!trimmedName || !formData.number.trim()) {
+            const msg = "Please fill in your name and phone number.";
             setError(msg);
             GTMEvents.formError(trimmedCity || "modal", msg);
             return;
@@ -219,9 +219,8 @@ export default function AppointmentModal({ open, onClose }) {
                             name="city"
                             value={formData.city}
                             onChange={handleChange}
-                            placeholder="Your City *"
+                            placeholder="Your City (optional)"
                             className={inputStyle + " pr-10"}
-                            required
                         />
                         <MapPin strokeWidth={1} className={iconStyle} />
                     </div>

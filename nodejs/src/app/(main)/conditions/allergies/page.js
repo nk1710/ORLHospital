@@ -1055,7 +1055,7 @@ animal dander.
 </a>
 
                         <a
-                            href="tel:+91XXXXXXXXXX"
+                            href="tel:+919311449825"
                             className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 px-7 py-3.5 font-bold text-white transition hover:bg-white/10"
                         >
                             Contact Clinic

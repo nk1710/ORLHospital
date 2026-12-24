@@ -44,8 +44,13 @@ export default function AutoPopupModal() {
       minStayTimer = true;
     }, 8000);
 
+    // Never interrupt someone who is already filling in a form.
+    const isTyping = () =>
+      ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName);
+
     // 25 Seconds Timer: full popup on desktop, small bottom teaser on mobile
     const timer = setTimeout(() => {
+      if (isTyping()) return;
       if (window.innerWidth <= 767) {
         setTeaser(true);
       } else {
@@ -55,7 +60,7 @@ export default function AutoPopupModal() {
 
     // Desktop Exit Intent
     const handleMouseLeave = (e) => {
-      if (e.clientY <= 15 && minStayTimer && window.innerWidth > 768) {
+      if (e.clientY <= 15 && minStayTimer && window.innerWidth > 768 && !isTyping()) {
         setOpen(true);
       }
     };

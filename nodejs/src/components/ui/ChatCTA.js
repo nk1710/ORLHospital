@@ -6,22 +6,24 @@ import ChatForm from "./ChatForm"
 export default function ChatCTA() {
   const [open, setOpen] = useState(false)
 
-  const buttonClassName = "fixed bottom-4 md:bottom-6 right-2 md:right-6 z-50 bg-gradient-to-l from-sky-700 to-teal-700 hover:bg-sky-500 hover:scale-105 text-white !flex !items-center !justify-center !gap-3 !px-7 !py-4 !min-h-[50px] !min-w-[150px] rounded-full shadow-lg transition !border !border-white/20"
+  const buttonClassName = "help-callback-btn bg-gradient-to-l from-sky-700 to-teal-700 hover:bg-sky-500 hover:scale-105 text-white !flex !items-center !justify-center !gap-3 rounded-full shadow-lg transition !border !border-white/20"
 
   return (
     <>
       {/* Floating Button */}
-      {/* <button
+      <button
+        type="button"
+        aria-expanded={open}
         onClick={() => setOpen(!open)}
         className={buttonClassName}
       >
         <span className="!text-xl">💬</span>
         <span className="!font-bold !tracking-wide !block">Need Help?</span>
-      </button> */}
+      </button>
 
       {/* Chat Window */}
       {open && (
-        <div className="fixed bottom-20 md:bottom-24 right-2 md:right-6 z-50 w-[92%] md:w-[350px] bg-white rounded-2xl shadow-2xl border border-slate-100 overflow-hidden">
+        <div className="help-callback-panel bg-white rounded-2xl shadow-2xl border border-slate-100 overflow-hidden">
           <div className="bg-gradient-to-l from-sky-700 to-teal-700 text-white p-4 flex justify-between items-center">
             <div className="flex items-center gap-2 mt-2">
               <span className="font-semibold tracking-tight">Hospital Support</span>
@@ -30,6 +32,7 @@ export default function ChatCTA() {
 
             <button
               onClick={() => setOpen(false)}
+              aria-label="Close"
               className="!p-1 text-white text-xl transition-transform duration-300 hover:rotate-90"
             >
               ✕

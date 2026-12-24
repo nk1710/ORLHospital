@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { sendEmail } from "@/lib/sendEmail";
 import { buildEmailTemplate } from "@/lib/template/baseTemplate";
-import { recordLead } from "@/lib/leads";
+import { submitLead, LEAD_FAILED_MESSAGE } from "@/lib/leads";
 import { normalizeIndianPhone, isValidIndianPhone } from "@/lib/phone";
 
 export const runtime = "nodejs";
@@ -30,9 +30,9 @@ export async function POST(req) {
     const body = await req.json();
     const { name, phone, city, department, message } = body;
 
-    if (!name?.trim() || !phone || !city?.trim()) {
+    if (!name?.trim() || !phone) {
       return NextResponse.json(
-        { success: false, message: "Please fill in your name, phone number, and city." },
+        { success: false, message: "Please fill in your name and phone number." },
         { status: 400 }
       );
     }
@@ -45,28 +45,20 @@ export async function POST(req) {
       );
     }
 
-    const recorded = await recordLead({
+    const { ok, lead } = await submitLead({
       type: "callback",
       name: name.trim(),
       phone: sanitizedPhone,
-      city: city.trim(),
+      city: city?.trim() || "",
       department: department || "General ENT",
       message: message || "Urgent Callback Requested",
-    });
+    }, sendCallRequestEmail);
 
-    try {
-      await sendCallRequestEmail({
-        name: name.trim(),
-        phone: sanitizedPhone,
-        city: city.trim(),
-        department,
-        message,
-      });
-    } catch (emailErr) {
-      console.warn("Callback email notification:", emailErr.message);
+    if (!ok) {
+      return NextResponse.json({ success: false, message: LEAD_FAILED_MESSAGE }, { status: 500 });
     }
 
-    return NextResponse.json({ success: true, lead: recorded }, { status: 200 });
+    return NextResponse.json({ success: true, lead }, { status: 200 });
   } catch (error) {
     console.error("API ERROR:", error);
     return NextResponse.json(

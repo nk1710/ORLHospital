@@ -148,6 +148,9 @@ export default function RecentEnquiries({ leads = [], onStatusUpdate }) {
                       <span>{lead.phone}</span>
                       {lead.email && <span className="text-slate-400">· {lead.email}</span>}
                     </div>
+                    {lead.email_status === "failed" && (
+                      <div className="text-[11px] font-semibold text-red-700 mt-0.5">Email failed</div>
+                    )}
                     {lead.message && (
                       <p className="text-[11px] text-slate-600 italic mt-1 line-clamp-1 max-w-xs">
                         "{lead.message}"
@@ -164,7 +167,7 @@ export default function RecentEnquiries({ leads = [], onStatusUpdate }) {
                   <td className="p-3.5">
                     <div className="flex items-center gap-1 text-slate-600">
                       <MapPin size={12} className="text-slate-400 shrink-0" />
-                      <span>{lead.city || "South Delhi"}</span>
+                      <span>{lead.city || "Not given"}</span>
                     </div>
                   </td>
 

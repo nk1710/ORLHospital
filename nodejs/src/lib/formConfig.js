@@ -29,8 +29,8 @@ export const formFields = [
       type: "input",
       label: "City",
       name: "city",
-      placeholder: "Your City",
-      required: true,
+      placeholder: "Your City (optional)",
+      required: false,
     },
     {
       type: "select",

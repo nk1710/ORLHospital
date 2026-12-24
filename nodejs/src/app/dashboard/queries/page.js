@@ -186,11 +186,16 @@ export default function QueriesPage() {
                       <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-100">
                         {query.department || "General ENT"}
                       </span>
+                      {query.email_status === "failed" && (
+                        <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200">
+                          Email failed
+                        </span>
+                      )}
                     </div>
                     <div className="flex items-center gap-2 text-xs text-gray-500 mt-1">
                       <span className="flex items-center gap-1">
                         <MapPin size={12} className="text-gray-400" />
-                        {query.city || "South Delhi"}
+                        {query.city || "City not given"}
                       </span>
                       <span>·</span>
                       <span className="flex items-center gap-1">

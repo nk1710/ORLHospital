@@ -29,8 +29,8 @@ export default function ChatForm() {
     const trimmedCity = form.city.trim();
     const sanitizedPhone = normalizeIndianPhone(form.phone);
 
-    if (!trimmedName || !trimmedCity || !form.phone.trim()) {
-      setStatus({ type: "error", text: "Please fill in your name, phone number, and city." });
+    if (!trimmedName || !form.phone.trim()) {
+      setStatus({ type: "error", text: "Please fill in your name and phone number." });
       return;
     }
 
@@ -112,8 +112,7 @@ export default function ChatForm() {
         id="city"
         name="city"
         value={form.city}
-        placeholder="Your City"
-        required
+        placeholder="Your City (optional)"
         onChange={handleChange}
         className={inputStyle}
       />

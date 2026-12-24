@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { sendEmail } from "@/lib/sendEmail";
 import { buildEmailTemplate } from "@/lib/template/baseTemplate";
-import { recordLead } from "@/lib/leads";
+import { submitLead, LEAD_FAILED_MESSAGE } from "@/lib/leads";
 import { normalizeIndianPhone, isValidIndianPhone } from "@/lib/phone";
 
 export const runtime = "nodejs";
@@ -37,25 +37,17 @@ export async function POST(req) {
     const sourcePage = pageUrl || "https://www.drdhirendrasinghkushwah.com";
     const timestampStr = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }) + " IST";
 
-    // 1. Record lead locally and in database
-    let recorded = null;
-    try {
-      recorded = await recordLead({
-        type: "urgent_callback",
-        name: name.trim(),
-        phone: sanitizedNumber,
-        city: "Delhi NCR",
-        department: patientConcern,
-        message: `25-Second Smart Popup Lead. Concern: ${patientConcern} | Source: ${sourcePage}`,
-      });
-    } catch (recordErr) {
-      console.warn("Lead record notice:", recordErr.message);
-    }
-
-    // 2. Build email template and send notification
-    try {
+    // Save the lead, then email the clinic
+    const { ok, lead } = await submitLead({
+      type: "urgent_callback",
+      name: name.trim(),
+      phone: sanitizedNumber,
+      city: "",
+      department: patientConcern,
+      message: `Website callback request. Concern: ${patientConcern} | Source: ${sourcePage}`,
+    }, async () => {
       const emailHtml = buildEmailTemplate({
-        title: "🚨 URGENT SURGICAL / CALLBACK LEAD (Website Popup)",
+        title: "🚨 URGENT SURGICAL / CALLBACK LEAD (Website)",
         subtitle: "Dr. (Prof.) Dhirendra Singh Kushwah - Patient Lead Desk",
         fields: [
           { label: "Patient Name", value: name.trim() },
@@ -74,15 +66,17 @@ export async function POST(req) {
         subject: `🚨 [URGENT LEAD] ${name.trim()} - ${sanitizedNumber} (${patientConcern})`,
         html: emailHtml,
       });
-    } catch (emailErr) {
-      console.warn("Callback email send notice:", emailErr.message);
+    });
+
+    if (!ok) {
+      return NextResponse.json({ success: false, message: LEAD_FAILED_MESSAGE }, { status: 500 });
     }
 
     return NextResponse.json(
       { 
         success: true, 
         message: "Callback request received. Our team will contact you within 10-15 minutes.",
-        lead: recorded 
+        lead 
       },
       { status: 200 }
     );

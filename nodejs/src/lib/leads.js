@@ -52,25 +52,37 @@ function ensureDataFile() {
 }
 
 export function readLocalLeads() {
-  ensureDataFile();
   try {
-    const raw = fs.readFileSync(DATA_FILE, "utf-8");
-    return JSON.parse(raw);
+    ensureDataFile();
+    const leads = JSON.parse(fs.readFileSync(DATA_FILE, "utf-8"));
+    if (!Array.isArray(leads)) throw new Error("Leads file is not a list");
+    return leads;
   } catch (err) {
-    console.error("Error reading leads file:", err);
+    console.error("Error reading leads file:", err.message);
+    // Keep a copy of an unreadable file: the next save would overwrite it.
+    try {
+      if (fs.existsSync(DATA_FILE)) fs.copyFileSync(DATA_FILE, `${DATA_FILE}.corrupt-${Date.now()}`);
+    } catch {}
     return [];
   }
 }
 
+// Returns true only when the leads were really written to disk.
 export function writeLocalLeads(leads) {
-  ensureDataFile();
   try {
-    fs.writeFileSync(DATA_FILE, JSON.stringify(leads, null, 2), "utf-8");
+    ensureDataFile();
+    // Write to a temp file first so a crash cannot leave a half-written file.
+    const tmp = `${DATA_FILE}.tmp`;
+    fs.writeFileSync(tmp, JSON.stringify(leads, null, 2), "utf-8");
+    fs.renameSync(tmp, DATA_FILE);
+    return true;
   } catch (err) {
-    console.error("Error writing leads file:", err);
+    console.error("Error writing leads file:", err.message);
+    return false;
   }
 }
 
+// Returns { lead, saved }; saved is false when neither the file nor MySQL kept it.
 export async function recordLead({
   type = "appointment",
   name,
@@ -85,7 +97,7 @@ export async function recordLead({
     name: name?.trim() || "Anonymous Patient",
     phone: phone?.toString().trim() || "",
     email: email?.trim() || "",
-    city: city?.trim() || "South Delhi",
+    city: city?.trim() || "",
     department: department?.trim() || "General ENT",
     message: message?.trim() || "",
     type,
@@ -96,7 +108,7 @@ export async function recordLead({
   // 1. Always persist to local verified storage
   const currentLeads = readLocalLeads();
   currentLeads.unshift(newLead);
-  writeLocalLeads(currentLeads);
+  let saved = writeLocalLeads(currentLeads);
 
   // 2. Also try MySQL database if available
   try {
@@ -114,13 +126,52 @@ export async function recordLead({
         [newLead.type, newLead.name, newLead.phone, newLead.email, newLead.city, newLead.department]
       );
     }
+    saved = true;
   } catch (dbErr) {
-    // Database connection may not be present in local environment; local store already preserved lead
-    console.warn("[Leads Service] Database write bypassed or unavailable, saved locally:", dbErr.message);
+    // Database connection may not be present in local environment
+    console.warn("[Leads Service] Database write bypassed or unavailable:", dbErr.message);
   }
 
-  return newLead;
+  return { lead: newLead, saved };
 }
+
+function setLeadEmailStatus(id, emailStatus) {
+  const leads = readLocalLeads();
+  const lead = leads.find((l) => l.id === id);
+  if (!lead) return;
+  lead.email_status = emailStatus;
+  writeLocalLeads(leads);
+}
+
+// Saves a lead and emails the clinic. The dashboard shows leads whose email
+// failed. ok is false only when the lead was neither saved nor emailed, so the
+// patient must not be told it was received.
+export async function submitLead(leadData, sendNotification) {
+  const { lead, saved } = await recordLead(leadData);
+
+  let emailed = false;
+  try {
+    await sendNotification(lead);
+    emailed = true;
+  } catch (err) {
+    console.error(`[Leads Service] Email FAILED for lead ${lead.id}:`, err.message);
+  }
+  setLeadEmailStatus(lead.id, emailed ? "sent" : "failed");
+
+  if (!saved && !emailed) {
+    console.error(`[Leads Service] LEAD LOST: ${lead.id} was neither saved nor emailed.`);
+  }
+  return { ok: saved || emailed, lead };
+}
+
+export const LEAD_FAILED_MESSAGE =
+  "We could not submit your request. Please call or WhatsApp us at +91-9311449825.";
+
+const isCallback = (lead) => lead.type === "callback" || lead.type === "urgent_callback";
+
+// Calendar day in India (YYYY-MM-DD).
+const istDay = (date) =>
+  new Date(new Date(date).getTime() + 5.5 * 60 * 60 * 1000).toISOString().slice(0, 10);
 
 export async function getAllLeads() {
   const localLeads = readLocalLeads();
@@ -231,7 +282,7 @@ export async function getLiveDashboardMetrics() {
 
   const totalEnquiries = leads.length;
   const newLeadsCount = leads.filter((l) => l.status === "New").length;
-  const callbackCount = leads.filter((l) => l.type === "callback").length;
+  const callbackCount = leads.filter(isCallback).length;
 
   // Breakdown by department
   const deptCounts = {};
@@ -247,6 +298,7 @@ export async function getLiveDashboardMetrics() {
     "Arjun Nagar / Safdarjung": 0,
     "Palwal": 0,
     "Dhampur": 0,
+    "Other / not given": 0,
   };
 
   leads.forEach((l) => {
@@ -256,25 +308,21 @@ export async function getLiveDashboardMetrics() {
     else if (c.includes("arjun") || c.includes("safdarjung")) branchCounts["Arjun Nagar / Safdarjung"]++;
     else if (c.includes("palwal") || c.includes("haryana")) branchCounts["Palwal"]++;
     else if (c.includes("dhampur")) branchCounts["Dhampur"]++;
-    else branchCounts["Jasola Vihar"]++;
+    else branchCounts["Other / not given"]++;
   });
 
-  // Dynamic 30-day timeline chart data
+  // 14-day timeline chart data
   const chartData = [];
   const days = 14;
   for (let i = days - 1; i >= 0; i--) {
-    const d = new Date();
-    d.setDate(d.getDate() - i);
-    const dateStr = d.toISOString().split("T")[0];
-
-    // Count actual leads for this day
-    const dayLeads = leads.filter((l) => l.created_at && l.created_at.startsWith(dateStr)).length;
-    // Base traffic representation with real enquiry multiplier
+    const dateStr = istDay(Date.now() - i * 24 * 60 * 60 * 1000);
+    const dayLeads = leads.filter((l) => l.created_at && istDay(l.created_at) === dateStr);
+    const callbacks = dayLeads.filter(isCallback).length;
     chartData.push({
       date: dateStr,
-      appointments: dayLeads + (i % 3 === 0 ? 3 : i % 2 === 0 ? 2 : 1),
-      callbacks: Math.max(0, Math.floor(dayLeads * 0.4) + (i % 4 === 0 ? 1 : 0)),
-      total: dayLeads + (i % 3 === 0 ? 4 : 2),
+      appointments: dayLeads.length - callbacks,
+      callbacks,
+      total: dayLeads.length,
     });
   }
 

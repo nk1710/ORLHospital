@@ -7036,6 +7036,36 @@ h5 {
   }
 }
 
+/* "Need Help?" callback button and its form panel */
+.help-callback-btn {
+  position: fixed !important;
+  right: 16px !important;
+  bottom: 24px !important;
+  padding: 14px 26px !important;
+  z-index: 9998 !important;
+}
+.help-callback-panel {
+  position: fixed !important;
+  right: 16px !important;
+  bottom: 90px !important;
+  width: 350px !important;
+  max-width: calc(100vw - 24px) !important;
+  z-index: 100000 !important;
+}
+@media (max-width: 767px) {
+  /* Left side, above the sticky call bar; the language dock is on the right. */
+  .help-callback-btn {
+    right: auto !important;
+    left: 12px !important;
+    bottom: 82px !important;
+    padding: 10px 16px !important;
+  }
+  .help-callback-panel {
+    right: 12px !important;
+    bottom: 82px !important;
+  }
+}
+
 /* RTL layout adjustments for Arabic, Urdu, Persian */
 html[dir="rtl"] {
   direction: rtl !important;

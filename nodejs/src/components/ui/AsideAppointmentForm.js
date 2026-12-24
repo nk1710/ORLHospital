@@ -40,8 +40,8 @@ export default function AsideAppointmentForm() {
     const sanitizedPhone = normalizeIndianPhone(formData.number);
     const trimmedEmail = formData.email.trim();
 
-    if (!trimmedName || !trimmedCity || !formData.number.trim()) {
-      const msg = "Please fill in your name, phone number, and city.";
+    if (!trimmedName || !formData.number.trim()) {
+      const msg = "Please fill in your name and phone number.";
       setError(msg);
       GTMEvents.formError(trimmedCity || "sidebar", msg);
       return;
@@ -189,8 +189,7 @@ export default function AsideAppointmentForm() {
                   id="cityinput"
                   value={formData.city}
               onChange={handleChange}
-                  placeholder="City"
-                  required
+                  placeholder="City (optional)"
                   className="pl-10 h-10 rounded-xl"
                 />
               </div>
