@@ -1,3 +1,4 @@
+import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -673,6 +674,8 @@ export default async function DepartmentPage() {
               </div>
             </div>
           </section>
+
+          <ChoosingDoctor topic="cochlear" />
 
           {/* VIP Surgical Desk & 100% Cashless / Insurance Support */}
           <SurgeryLeadDesk 

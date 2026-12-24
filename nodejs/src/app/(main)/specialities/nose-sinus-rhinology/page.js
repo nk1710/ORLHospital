@@ -1,3 +1,4 @@
+import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -345,6 +346,8 @@ export default async function DepartmentPage() {
                 allowFullScreen
               />
             </div>
+
+            <ChoosingDoctor topic="sinus" />
 
             {/* VIP Surgical Desk & 100% Cashless Mediclaim */}
             <SurgeryLeadDesk 

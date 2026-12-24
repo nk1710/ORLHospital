@@ -1,3 +1,4 @@
+import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import Link from "next/link";
 import ContactForm from "@/components/forms/ContactForm";
 import EntTopicLinks from "@/components/seo/EntTopicLinks";
@@ -967,6 +968,8 @@ export default async function CRParkPage() {
           </div>
         </div>
       </section>
+
+      <ChoosingDoctor topic="crPark" />
 
       {/* =========================================================
           FAQ

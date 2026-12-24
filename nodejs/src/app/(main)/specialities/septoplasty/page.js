@@ -1,3 +1,4 @@
+import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import Link from "next/link";
 import styles from "@/components/ui/SurgeryPage.module.css";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -248,6 +249,8 @@ export default async function DepartmentPage() {
             </Link>
           </div>
         </section>
+
+        <ChoosingDoctor topic="septoplasty" />
 
         <SurgeryFaqSection faqs={faqs} />
 

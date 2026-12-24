@@ -1,3 +1,4 @@
+import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -807,6 +808,8 @@ export default async function DepartmentPage() {
             ))}
           </div>
         </section>
+
+        <ChoosingDoctor topic="tympanoplasty" />
 
         {/* =====================================================
             FAQ

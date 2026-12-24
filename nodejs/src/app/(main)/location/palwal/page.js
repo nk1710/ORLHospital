@@ -1,3 +1,4 @@
+import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import ContactForm from "@/components/forms/ContactForm";
 import Link from "next/link";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
@@ -662,6 +663,8 @@ export default function PalwalLocationPage() {
 
       {/* MAP */}
       <AddressSection />
+
+      <ChoosingDoctor topic="palwal" />
 
       {/* FAQ */}
       <section className="py-20 bg-white">

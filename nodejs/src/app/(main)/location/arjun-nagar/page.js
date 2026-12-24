@@ -1,3 +1,4 @@
+import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import ContactForm from "@/components/forms/ContactForm";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
 
@@ -953,6 +954,8 @@ export default async function ArjunNagarPage() {
           </div>
         </div>
       </section>
+
+      <ChoosingDoctor topic="arjunNagar" />
 
       {/* =========================================================
           FAQ

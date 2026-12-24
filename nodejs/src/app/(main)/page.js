@@ -1,3 +1,4 @@
+import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import '../../components/home/styles/home.css';
 import HeroSlider from "@/components/homee/HeroSlider";
 import HospitalQuickActions from "@/components/home/components/HospitalQuickActions";
@@ -606,6 +607,8 @@ export default async function Home() {
       {/* 11. Clinical Safety & Why Choose Dr. Kushwah */}
       <WhyChoose />
 
+
+      <ChoosingDoctor topic="delhi" />
 
       {/* 13. Patient FAQ Accordion */}
       <FAQ />
