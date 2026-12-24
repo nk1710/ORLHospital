@@ -31,7 +31,7 @@ export function FaqAccordion({ faqItems }) {
                                     className="w-full text-left px-6 py-4 flex justify-between items-center focus:outline-none transition-colors hover:bg-gray-100"
                                     onClick={() => setOpenIndex(isOpen ? null : idx)}
                                 >
-                                    <span className="font-semibold text-slate-800 text-base md:text-lg">{item.q}</span>
+                                    <span className="font-semibold text-slate-800 text-base md:text-lg">{item.q || item.question}</span>
                                     <svg
                                         className="w-5 h-5 text-teal-600 transition-transform duration-200 flex-shrink-0"
                                         style={{ transform: isOpen ? "rotate(180deg)" : "rotate(0deg)" }}
@@ -46,7 +46,7 @@ export function FaqAccordion({ faqItems }) {
                                     style={{ maxHeight: isOpen ? "600px" : "0px" }}
                                 >
                                     <div className="border-t border-slate-200 bg-white px-6 py-4 text-slate-600 text-sm md:text-base leading-relaxed">
-                                        {item.a}
+                                        {item.a || item.answer}
                                     </div>
                                 </div>
                             </div>
