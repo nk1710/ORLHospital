@@ -288,7 +288,7 @@ export default async function Facilities() {
               </div>
 
               <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                World-Class ENT Facilities &amp; Technology
+                ENT Facilities &amp; Technology
               </h1>
 
               <p className="text-sm sm:text-base md:text-lg font-medium text-teal-800">

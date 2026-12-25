@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -926,6 +927,7 @@ export default async function DepartmentPage() {
         </section>
 
       </main>
+    <ConsultSection topic="tympanoplasty" />
     </>
   );
 }

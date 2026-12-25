@@ -12,7 +12,7 @@ export async function generateMetadata() {
     keywords: [
       "Dr.(Prof.) Dhirendra Singh Kushwah",
       "Dr Dhirendra Singh Kushwah ENT",
-      "Top ENT specialist India",
+      "ENT specialist India",
       "ENT doctor in Delhi",
       "Cochlear implant surgeon India",
       "Skull base surgeon India",
@@ -36,9 +36,9 @@ export async function generateMetadata() {
     },
     twitter: {
       card: "summary_large_image",
-      title: "Top ENT Doctor in India | Dr.(Prof.) Dhirendra Singh Kushwah",
+      title: "ENT Doctor in Delhi, India | Dr.(Prof.) Dhirendra Singh Kushwah",
       description:
-        "Explore the journey and expertise of Dr.(Prof.) Dhirendra Singh Kushwah, leading ENT Specialist and Skull Base Surgeon in Delhi.",
+        "Explore the journey and expertise of Dr.(Prof.) Dhirendra Singh Kushwah, ENT Specialist and Skull Base Surgeon in Delhi.",
     },
     robots: { index: true, follow: true },
     category: "healthcare",
@@ -360,7 +360,7 @@ export default function AboutPage() {
               </h2>
               <div className="w-12 h-0.5 bg-teal-600 rounded" />
               <p className="text-slate-600 leading-relaxed text-semibold">
-                To bring world-class ENT care to India, Dr. Kushwah has pursued extensive international training and fellowships at some of the world’s most prestigious medical institutions:
+                Dr. Kushwah has pursued extensive international training and fellowships at some of the world’s most prestigious medical institutions:
               </p>
               <ul className="flex flex-col divide-y divide-gray-100 mt-1 ">
                 {trainingData.map((item, i) => (

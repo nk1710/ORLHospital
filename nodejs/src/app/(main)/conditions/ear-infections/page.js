@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import "./EarInfections.css";
 
@@ -899,6 +900,7 @@ export default function EarInfectionsPage() {
         </div>
       </section>
 
+    <ConsultSection topic="earInfections" withForm />
     </main>
   );
 }

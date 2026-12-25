@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import React from 'react';
 import { DoctorImage, FaqAccordion } from "@/components/ui/custom";
 import { Award, Calendar, Ear, AirVent, Mic, Wind, Moon, Brain, Stethoscope, FileText } from "lucide-react";
@@ -762,6 +763,7 @@ export default function WeCarePage() {
                     </div>
                 </div>
             </section>
-        </div>
+        <ConsultSection topic="weCare" withForm />
+    </div>
     );
 }

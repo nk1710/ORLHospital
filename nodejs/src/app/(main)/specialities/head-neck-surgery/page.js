@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -12,7 +13,7 @@ export async function generateMetadata() {
       "Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
 
     description:
-      "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp), leading Head and Neck Surgeon in Delhi NCR. Specialized care for thyroid, salivary gland tumors, airway & reconstructive ENT surgery. Call +91-9311449825.",
+      "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp), Head and Neck Surgeon in Delhi NCR. Specialized care for thyroid, salivary gland tumors, airway & reconstructive ENT surgery. Call +91-9311449825.",
 
     keywords: [
       "head and neck surgeon in delhi ncr",
@@ -291,6 +292,7 @@ export default async function HeadSpecialityPage() {
         <PatientCareFinder />
       </div>
     </main>
+    <ConsultSection topic="headNeck" />
     </>
   );
 }

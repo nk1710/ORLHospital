@@ -7,11 +7,11 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Top ENT Specialist | ENT FAQs – Common Ear, Nose & Throat Questions Answered",
+      "ENT FAQs – Common Ear, Nose & Throat Questions Answered",
     description:
       "Get answers to common ENT questions including sinus issues, throat problems, surgeries, recovery, and treatments by an experienced ENT specialist, Dr.(Prof.) Dhirendra Singh Kushwah.",
     keywords: [
-      "Top ENT Surgeon in India",
+      "ENT Surgeon in India",
       "ENT FAQs",
       "Tympanoplasty Surgery Delhi",
       "Sinus Issues",

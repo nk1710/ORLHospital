@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -302,6 +303,7 @@ export default async function DepartmentPage() {
         </div>
       </div>
     </main>
+    <ConsultSection topic="mastoidectomy" />
     </>
   );
 }

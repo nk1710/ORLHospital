@@ -192,6 +192,15 @@ export default async function Footer() {
             <li><Link href="/conditions/ear-hearing" className="hover:text-teal-300">Hearing Loss Treatment</Link></li>
             <li><Link href="/conditions/vertigo" className="hover:text-teal-300">Vertigo &amp; Balance Disorders</Link></li>
             <li><Link href="/conditions/sinusitis" className="hover:text-teal-300">Chronic Sinusitis</Link></li>
+            <li><Link href="/conditions/tinnitus" className="hover:text-teal-300">Tinnitus (Ear Ringing)</Link></li>
+            <li><Link href="/conditions/ear-wax-removal" className="hover:text-teal-300">Ear Wax Removal</Link></li>
+            <li><Link href="/conditions/snoring-sleep-apnea" className="hover:text-teal-300">Snoring &amp; Sleep Apnea</Link></li>
+            <li><Link href="/conditions/adenoids" className="hover:text-teal-300">Adenoids in Children</Link></li>
+            <li><Link href="/conditions/nasal-polyps" className="hover:text-teal-300">Nasal Polyps</Link></li>
+            <li><Link href="/conditions/nosebleed" className="hover:text-teal-300">Nosebleed</Link></li>
+            <li><Link href="/conditions/thyroid-neck-lump" className="hover:text-teal-300">Thyroid &amp; Neck Lump</Link></li>
+            <li><Link href="/conditions/loss-of-smell" className="hover:text-teal-300">Loss of Smell</Link></li>
+            <li><Link href="/conditions/facial-paralysis" className="hover:text-teal-300">Facial Paralysis</Link></li>
             <li><Link href="/conditions/paediatric-ent" className="hover:text-teal-300">Pediatric Glue Ear &amp; Tonsils</Link></li>
           </ul>
         </div>
@@ -213,6 +222,7 @@ export default async function Footer() {
             <li><Link href="/about/drdhirendrasinghkushwah" className="hover:text-teal-300">About Dr. Kushwah</Link></li>
             <li><Link href="/facilities" className="hover:text-teal-300">Hospital Facilities &amp; OT</Link></li>
             <li><Link href="/gallery" className="hover:text-teal-300">Clinical Gallery &amp; Moments</Link></li>
+            <li><Link href="/patients-outside-delhi" className="hover:text-teal-300">Patients Outside Delhi</Link></li>
             <li><Link href="/faq" className="hover:text-teal-300">Patient FAQ &amp; Guidance</Link></li>
             <li><Link href="/contact" className="hover:text-teal-300">Book OPD Appointment</Link></li>
           </ul>

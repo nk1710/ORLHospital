@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import Link from "next/link";
 import styles from "@/components/ui/SurgeryPage.module.css";
@@ -266,6 +267,7 @@ export default async function DepartmentPage() {
           {contactButtons}
         </section>
       </main>
+    <ConsultSection topic="septoplasty" />
     </>
   );
 }

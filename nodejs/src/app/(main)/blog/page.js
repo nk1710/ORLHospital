@@ -11,7 +11,7 @@ export async function generateMetadata() {
   return {
     title: "ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
     description:
-      "Read expert ENT health tips, insights, and advice from Dr. Dhirendra Singh kushwah, one of India’s top ENT specialists. Learn about ear, nose, throat care, treatments, surgeries, and patient experiences.",
+      "Read expert ENT health tips, insights, and advice from Dr. Dhirendra Singh kushwah, an ENT specialist in Delhi, India. Learn about ear, nose, throat care, treatments, surgeries, and patient experiences.",
     keywords: [
       "ENT Blog India",
       "ENT Health Tips",
@@ -28,7 +28,7 @@ export async function generateMetadata() {
     openGraph: {
       title: "ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
       description:
-        "Explore ENT health insights and advice from Dr. Dhirendra Singh kushwah, one of India’s top ENT specialists. Stay informed about treatments, surgeries, and patient care.",
+        "Explore ENT health insights and advice from Dr. Dhirendra Singh kushwah, an ENT specialist in Delhi, India. Stay informed about treatments, surgeries, and patient care.",
       url: "https://www.drdhirendrasinghkushwah.com/blog",
       siteName: "Dr Dhirendra Singh kushwah ENT Blog",
       type: "website",

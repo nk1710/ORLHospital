@@ -1,4 +1,5 @@
 
+import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -12,7 +13,7 @@ export async function generateMetadata() {
       "Otology Surgeon in India | Ear Specialist in Delhi - Dr. Dhirendra Singh Kushwah",
 
     description:
-      "Consult Dr. Dhirendra Singh Kushwah, a leading otology surgeon in Delhi with 25+ years of experience in treating hearing loss, ear infections, cochlear implants, and complex ear disorders. Book your appointment today.",
+      "Consult Dr. Dhirendra Singh Kushwah, an otology surgeon in Delhi with 25+ years of experience in treating hearing loss, ear infections, cochlear implants, and complex ear disorders. Book your appointment today.",
 
     keywords: [
       "Otology surgeon India",
@@ -303,6 +304,7 @@ export default async function OtologyPage() {
 
       </div>
     </main>
+    <ConsultSection topic="otology" />
     </>
   );
 }

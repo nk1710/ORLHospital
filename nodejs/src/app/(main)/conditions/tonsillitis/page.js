@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import React from "react";
 import { FaqAccordion } from "@/components/ui/custom";
 import {
@@ -1319,6 +1320,7 @@ export default function TonsillitisPage() {
 
             </section>
 
-        </div>
+        <ConsultSection topic="tonsillitis" withForm />
+    </div>
     );
 }

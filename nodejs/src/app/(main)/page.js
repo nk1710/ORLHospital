@@ -23,13 +23,13 @@ import ExperienceCarousel from "@/components/homee/ExperienceCarousel";
 <meta name="language" content="English">
 <meta name="revisit-after" content="1 days">
     <meta property="og:title" content="Dr. Dhirendra Singh Kushwah – ENT Specialist in Delhi | Ear Nose Throat Surgeon">
-<meta property="og:description" content="Dr. Dhirendra Singh Kushwah is a leading ENT specialist in Delhi with 25+ years experience in sinus surgery, cochlear implant, hearing loss, vertigo & snoring treatment. Book appointment today.">
+<meta property="og:description" content="Dr. Dhirendra Singh Kushwah is an ENT specialist in Delhi with 25+ years experience in sinus surgery, cochlear implant, hearing loss, vertigo & snoring treatment. Book appointment today.">
 <meta property="og:image" content="https://www.drdhirendrasinghkushwah.com/images/gallery/11.webp">
 <meta property="og:url" content="https://www.drdhirendrasinghkushwah.com/">
 <meta property="og:type" content="website">
     <meta name="author" content="Dr. Dhirendra Singh kushwah">
     <meta name="description"
-        content="Dr. Dhirendra Singh Kushwah is a leading ENT specialist in Delhi with 25+ years experience in sinus surgery, cochlear implant, hearing loss, vertigo & snoring treatment. Book appointment today.">
+        content="Dr. Dhirendra Singh Kushwah is an ENT specialist in Delhi with 25+ years experience in sinus surgery, cochlear implant, hearing loss, vertigo & snoring treatment. Book appointment today.">
     <meta name="keywords"
         content="ENT specialist in Delhi, ENT doctor in Delhi, ENT surgeon in Delhi, Dr Dhirendra Singh Kushwah, sinus surgery Delhi, cochlear implant Delhi, hearing loss treatment Delhi, vertigo treatment Delhi">
     <!-- Canonical -->
@@ -39,10 +39,10 @@ export async function generateMetadata() {
   return {
     title: "Dr. Dhirendra Singh Kushwah | ENT Doctor in South Delhi",
     description:
-      "Consult Dr. Dhirendra Singh Kushwah, top ENT specialist in South Delhi & Jasola. 25+ yrs expertise in sinus, ear & hearing care.",
+      "Consult Dr. Dhirendra Singh Kushwah, ENT specialist in South Delhi & Jasola. 25+ yrs expertise in sinus, ear & hearing care.",
     keywords: [
       "ent doctor near me",
-      "top ent doctor in new delhi",
+      "ent doctor in new delhi",
       "ENT specialist in Delhi",
       "ENT doctor in Delhi",
       "ENT surgeon in Delhi",
@@ -73,7 +73,7 @@ export async function generateMetadata() {
     openGraph: {
       title: "ENT Specialist in Delhi | Dr. Dhirendra Singh Kushwah",
       description:
-        "Consult Dr. Dhirendra Singh Kushwah, top ENT specialist & surgeon in Delhi (Jasola & CR Park). Expert care for sinus, ear, hearing & vertigo.",
+        "Consult Dr. Dhirendra Singh Kushwah, ENT specialist & surgeon in Delhi (Jasola & CR Park). Expert care for sinus, ear, hearing & vertigo.",
       url: "https://www.drdhirendrasinghkushwah.com/",
       type: "website",
       images: [
@@ -112,7 +112,7 @@ export default async function Home() {
         "@id": "https://www.drdhirendrasinghkushwah.com/#physician",
         "name": "Dr. Dhirendra Singh Kushwah",
         "alternateName": "Dr. Dhirendra Singh Kushwah ENT Specialist in Delhi",
-        "jobTitle": "Top ENT Specialist & Surgeon in Delhi",
+        "jobTitle": "ENT Specialist & Surgeon in Delhi",
         "medicalSpecialty": [
           "https://schema.org/Otolaryngologic",
           "Otolaryngology",
@@ -124,7 +124,7 @@ export default async function Home() {
           "@type": "SpeakableSpecification",
           "cssSelector": ["#about-h2", "#proc-h2", "#loc-h2", ".faq-question-title"]
         },
-        "description": "Dr. Dhirendra Singh Kushwah is a leading ENT specialist in Delhi with 25+ years experience in sinus surgery, cochlear implant, hearing loss, vertigo & snoring treatment. Book appointment today",
+        "description": "Dr. Dhirendra Singh Kushwah is an ENT specialist in Delhi with 25+ years experience in sinus surgery, cochlear implant, hearing loss, vertigo & snoring treatment. Book appointment today",
         "affiliation": [
           { "@id": "https://www.drdhirendrasinghkushwah.com/#clinic-crpark" }
         ],

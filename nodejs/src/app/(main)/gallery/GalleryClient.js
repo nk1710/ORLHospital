@@ -190,7 +190,7 @@ export default function GalleryClient() {
               International Patients &amp; Overseas Care
             </h2>
             <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              Patients travel from the United Kingdom, Middle East, Africa, CIS countries, and neighboring South Asian nations seeking Dr. Kushwah's world-class clinical expertise. Our international medical desk provides medical visa invitation letters, language coordination, airport pick-up assistance, and comprehensive surgical rehabilitation.
+              Patients travel from the United Kingdom, Middle East, Africa, CIS countries, and neighboring South Asian nations seeking Dr. Kushwah's clinical expertise. Our international medical desk provides medical visa invitation letters, language coordination, airport pick-up assistance, and comprehensive surgical rehabilitation.
             </p>
           </div>
 

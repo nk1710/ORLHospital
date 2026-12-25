@@ -235,7 +235,7 @@ export default async function LocationHubPage() {
             </h1>
 
             <p className="mt-4 text-base sm:text-lg text-teal-50 leading-relaxed font-normal">
-              Dr.(Prof.) Dhirendra Singh Kushwah offers consultation and surgical services across premier hospital facilities and neighborhood speciality clinics, ensuring accessible, world-class ENT care near you.
+              Dr.(Prof.) Dhirendra Singh Kushwah offers consultation and surgical services across premier hospital facilities and neighborhood speciality clinics, ensuring accessible ENT care near you.
             </p>
 
             <div className="mt-6 flex flex-wrap gap-3">

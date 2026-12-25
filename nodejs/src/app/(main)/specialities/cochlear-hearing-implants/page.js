@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import React from "react";
 import Image from "next/image";
@@ -167,7 +168,7 @@ export default async function DepartmentPage() {
               </div>
 
               <h1 className="text-3xl md:text-4xl lg:text-[2.4rem] font-extrabold text-slate-900 leading-tight">
-                Top Cochlear &amp; Hearing Implant Surgeon in Delhi &ndash; Dr. (Prof.) Dhirendra Singh Kushwah
+                Cochlear &amp; Hearing Implant Surgeon in Delhi &ndash; Dr. (Prof.) Dhirendra Singh Kushwah
               </h1>
 
               {/* Direct Anchor Pill to Before/After Photos & Videos */}
@@ -723,6 +724,7 @@ export default async function DepartmentPage() {
 
         </div>
       </main>
+    <ConsultSection topic="cochlear" />
     </>
   );
 }

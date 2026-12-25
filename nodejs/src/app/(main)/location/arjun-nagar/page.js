@@ -383,7 +383,7 @@ export default async function ArjunNagarPage() {
             "@type": "Question",
 
             name:
-              "Who is a leading ENT surgeon in Arjun Nagar, South Delhi?",
+              "Where can I consult an ENT surgeon in Arjun Nagar, South Delhi?",
 
             acceptedAnswer: {
               "@type": "Answer",
@@ -980,7 +980,7 @@ export default async function ArjunNagarPage() {
             {[
               {
                 question:
-                  "Who is a leading ENT surgeon in Arjun Nagar, South Delhi?",
+                  "Where can I consult an ENT surgeon in Arjun Nagar, South Delhi?",
                 answer:
                   "Dr.(Prof.) Dhirendra Singh Kushwah is an experienced ENT specialist and surgeon providing consultation and treatment for a wide range of ear, nose and throat conditions at his Arjun Nagar clinic near Safdarjung Enclave, South Delhi.",
               },

@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
 import "./HearingLoss.css";
@@ -1837,6 +1838,7 @@ export default function HearingLossPage() {
         <PatientCareFinder />
       </div>
 
+    <ConsultSection topic="hearingloss" withForm />
     </main>
   );
 }

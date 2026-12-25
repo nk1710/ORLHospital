@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import {
   Wind,
@@ -724,6 +725,7 @@ export default function NasalBlockagePage() {
         </div>
       </section>
 
+    <ConsultSection topic="nasalBlockage" withForm />
     </main>
   );
 }

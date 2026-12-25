@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
 import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
@@ -1422,6 +1423,7 @@ export default async function DepartmentPage() {
 </div>
         </div>
       </section>
+    <ConsultSection topic="tonsillectomy" />
     </>
   );
 }

@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import React from 'react';
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -1397,6 +1398,7 @@ export default async function NoseSinusPage() {
     </div>
 </section>
 
-        </div>
+        <ConsultSection topic="noseSinus" />
+    </div>
     );
 }

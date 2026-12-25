@@ -1,0 +1,188 @@
+// Copy for ConsultSection. Pages that already show <ChoosingDoctor> have no
+// question here, so the same question is not repeated.
+export const CONSULT_TOPICS = {
+  vertigo: {
+    service: "Vertigo treatment",
+    question: "How do I choose the best vertigo doctor in Delhi?",
+    answer: "Look for a doctor who asks how long each spell lasts and what triggers it, checks your eye movements and hearing, and performs a positional test before giving medicines. BPPV is treated with head movements, not long courses of tablets.",
+    remote: "A video consultation can help sort out your history and past reports. A short phone video of your eyes during a spell can be useful. Positional tests need a clinic visit.",
+  },
+  sinusitis: {
+    service: "Sinusitis treatment",
+    question: "How do I choose the best sinusitis doctor in Delhi?",
+    answer: "Choose an ENT specialist who confirms the diagnosis, often with nasal endoscopy, treats allergy as well as infection, and explains when surgery is and is not needed.",
+    remote: "Share your CT scan of the sinuses and a list of medicines you have already tried. These help the doctor advise whether you need to travel to Delhi.",
+  },
+  tonsillitis: {
+    service: "Tonsillitis treatment",
+    question: "How do I choose the best tonsil doctor in Delhi?",
+    answer: "A good consultation counts how many infections you had in the last year, checks for breathing problems in sleep, and does not suggest surgery for every sore throat.",
+    remote: "Keep a note of the dates of each throat infection and the medicines used. This record is the most useful thing to share in a video consultation.",
+  },
+  hearingloss: {
+    service: "Hearing loss treatment",
+    question: "How do I choose the best doctor for hearing loss in Delhi?",
+    answer: "Look for an ENT specialist who examines the ear, arranges audiometry and explains the type of hearing loss before you buy a hearing aid or agree to surgery.",
+    remote: "Get an audiometry and tympanometry report in your own city and share it before a video consultation. Sudden hearing loss should not wait: see the nearest ENT doctor the same day.",
+  },
+  earInfections: {
+    service: "Ear infection treatment",
+    question: "How do I choose the best ear infection doctor in Delhi?",
+    answer: "The doctor should look at the eardrum, clean the ear if there is discharge, and check hearing if the infection keeps coming back. Repeated drops without an examination can miss a hole or cholesteatoma.",
+    remote: "If your ear keeps discharging, share hearing tests, CT scans and past prescriptions. The ear itself must be examined in a clinic.",
+  },
+  nasalBlockage: {
+    service: "Nasal blockage treatment",
+    question: "How do I choose the best doctor for a blocked nose in Delhi?",
+    answer: "Choose an ENT specialist who looks inside the nose to tell allergy, a bent septum, polyps and spray overuse apart. Each needs a different treatment.",
+    remote: "Tell the doctor which nasal sprays you use and for how long, and share any CT scan. You will be told if an endoscopy or a visit to Delhi is worthwhile.",
+  },
+  allergies: {
+    service: "Nasal allergy treatment",
+    question: "How do I choose the best nose allergy doctor in Delhi?",
+    answer: "Look for a doctor who identifies your triggers, teaches the correct way to use a nasal spray, and checks for asthma, polyps or sinus disease.",
+    remote: "Many allergy follow-ups can be done by video. Keep a note of your triggers, the season and your current medicines.",
+  },
+  voice: {
+    service: "Voice disorder treatment",
+    question: "How do I choose the best voice doctor in Delhi?",
+    answer: "Hoarseness that lasts more than three weeks needs an examination of the vocal cords. Choose an ENT doctor who can view the voice box and who works with speech therapy when it is needed.",
+    remote: "A voice recording and any laryngoscopy video help in a video consultation. The vocal cords still have to be seen in a clinic.",
+  },
+  paediatric: {
+    service: "Children's ENT care",
+    question: "How do I choose the best ENT doctor for my child in Delhi?",
+    answer: "Look for a doctor who is patient with children, checks hearing when there is repeated ear trouble, and explains when it is safe to wait and when surgery helps.",
+    remote: "Parents can share a phone video of the child sleeping or breathing, along with hearing tests and X-rays, before deciding whether to travel.",
+  },
+  weCare: {
+    service: "ENT care",
+    question: "How do I choose the best ENT specialist in Delhi?",
+    answer: "Check the doctor's degree and registration, experience with your own problem, and how clearly the options and risks are explained. A clinic you can return to for follow-up matters too.",
+    remote: "Start with a video consultation and share your reports. You will be told whether a visit is needed or whether an ENT doctor near you can help.",
+  },
+  earHearing: {
+    service: "Ear doctor",
+    question: "How do I choose the best ear doctor in Delhi?",
+    answer: "Choose an ENT specialist who examines the ear under a good view, arranges a hearing test when needed, and can treat both common problems such as wax and those that need surgery.",
+    remote: "Share hearing tests, scans and earlier surgery notes for a video consultation. Wax, discharge and eardrum problems need an examination in person.",
+  },
+  noseSinus: {
+    service: "Nose and sinus doctor",
+    question: "How do I choose the best nose specialist in Delhi?",
+    answer: "Look for an ENT doctor who examines the nose with an endoscope where needed, tries medical treatment first in most cases, and explains the reason for any scan or surgery.",
+    remote: "Share your sinus CT images, not only the written report, and list the treatments you have tried.",
+  },
+  voiceThroat: {
+    service: "Throat doctor",
+    question: "How do I choose the best throat specialist in Delhi?",
+    answer: "Choose an ENT doctor who can examine the throat and voice box, and who takes lasting hoarseness, trouble swallowing or a neck lump seriously, especially if you use tobacco.",
+    remote: "Describe how long the problem has lasted and share any endoscopy or scan. Trouble breathing or being unable to swallow liquids needs emergency care near you.",
+  },
+  otology: {
+    service: "Ear surgery consultation",
+    question: "How do I choose the best ear surgeon in Delhi?",
+    answer: "Ask how often the surgeon performs the operation you need, which technique is planned and why, and what hearing result is realistic for your ear.",
+    remote: "Send your audiometry and, if done, a CT scan of the temporal bone. The surgeon can then tell you which visits and tests would be needed.",
+  },
+  tympanoplasty: {
+    service: "Tympanoplasty (eardrum repair)",
+    remote: "Send a recent hearing test and any photo or video of the eardrum. Plan your stay around surgery and the first check-up, and ask before booking a flight home.",
+  },
+  ossiculoplasty: {
+    service: "Ossiculoplasty",
+    question: "How do I choose the best ossiculoplasty surgeon in Delhi?",
+    answer: "Ask which hearing bone is affected, what implant or graft may be used, whether infection must be cleared first, and what hearing gain is realistic.",
+    remote: "Hearing tests, CT scans and notes from any earlier ear surgery are essential. Share them before planning travel.",
+  },
+  mastoidectomy: {
+    service: "Mastoidectomy",
+    question: "How do I choose the best mastoid surgeon in Delhi?",
+    answer: "The first goal is a safe, dry ear. Ask which type of mastoidectomy is planned, how the facial nerve is protected, and how the ear will be checked for returning disease.",
+    remote: "Send your temporal bone CT and hearing test. Long-term ear checks are needed after surgery, so ask how follow-up can be shared with a doctor near you.",
+  },
+  tonsillectomy: {
+    service: "Tonsillectomy",
+    question: "How do I choose the best tonsillectomy surgeon in Delhi?",
+    answer: "Ask why surgery is advised, which technique will be used, how pain and bleeding are managed, and whom to call at night during recovery.",
+    remote: "Bleeding can happen up to about two weeks after tonsil surgery. Ask how long to stay near the hospital and which emergency hospital is closest to your home.",
+  },
+  stapedotomy: {
+    service: "Stapedotomy for otosclerosis",
+    question: "How do I choose the best stapedotomy surgeon in India?",
+    answer: "Ask about the surgeon's experience with stapes surgery, the small risk of permanent hearing loss, and whether a hearing aid is a good choice for you instead.",
+    remote: "A pure tone audiogram and tympanogram with stapedial reflexes are the key reports. Do not fly after surgery until your surgeon says it is safe.",
+  },
+  cochlear: {
+    service: "Cochlear implant consultation",
+    remote: "Share hearing tests, hearing aid trial details and CT or MRI scans. Ask early about mapping and speech therapy near your home, because these continue long after surgery.",
+  },
+  skullBase: {
+    service: "Skull base surgery consultation",
+    question: "How do I choose the best skull base surgeon in India?",
+    answer: "These operations need a team. Ask whether a neurosurgeon will be involved, how many similar cases the team has treated, and what the alternatives are, including observation or radiation.",
+    remote: "Send the full MRI and CT images with the written reports and any biopsy result. Sudden loss of vision, severe headache with fever or drowsiness needs emergency care near you.",
+  },
+  septoplasty: {
+    service: "Septoplasty (DNS surgery)",
+    remote: "Share your CT scan or endoscopy report and list the sprays you have tried. Ask how many days to stay in Delhi for the first nasal check.",
+  },
+  pediatricSpeciality: {
+    service: "Pediatric ENT specialist",
+    question: "How do I choose the best pediatric ENT specialist in Delhi?",
+    answer: "Ask about the doctor's experience with children, how anaesthesia is planned for a young child, and whether non-surgical options have been tried.",
+    remote: "Share growth details, hearing tests and past prescriptions. A baby or child who is struggling to breathe should go to the nearest emergency department.",
+  },
+  headNeck: {
+    service: "Head and neck consultation",
+    question: "How do I choose the best head and neck surgeon in Delhi?",
+    answer: "Look for clear steps: examination, scan, needle test and a discussion of all options. For cancer, ask whether the case will be planned with radiation and medical oncology doctors.",
+    remote: "Send ultrasound, CT or MRI images and the needle test (FNAC) or biopsy report. A neck lump that lasts more than three weeks should be examined soon.",
+  },
+  laryngology: {
+    service: "Voice and throat surgery consultation",
+    question: "How do I choose the best laryngologist in Delhi?",
+    answer: "Ask whether your vocal cords will be seen on video, whether speech therapy could avoid surgery, and how your voice will be protected if surgery is needed.",
+    remote: "Share a laryngoscopy video if you have one. Singers, teachers and call-centre staff should mention how they use their voice at work.",
+  },
+  neuroOtology: {
+    service: "Neuro-otology consultation",
+    question: "How do I choose the best neuro-otologist in Delhi?",
+    answer: "Choose a doctor who looks at hearing, balance and nerve function together, and who refers you to a neurologist when the signs point away from the ear.",
+    remote: "Send audiometry, balance tests and MRI scans if done. Keep a diary of attacks with date, duration and hearing changes.",
+  },
+  sinusSurgery: {
+    service: "Sinus and FESS consultation",
+    remote: "Share CT images of the sinuses and notes from any earlier surgery. Nasal cleaning visits are often needed after FESS, so plan your stay with the team.",
+  },
+  costTympanoplasty: {
+    service: "Tympanoplasty cost estimate",
+    question: "How do I choose the best hospital for eardrum surgery in Delhi?",
+    answer: "Compare what each estimate includes: surgeon, anaesthesia, operation theatre, medicines and follow-up. The lowest figure may leave some of these out.",
+    remote: "Send your hearing test and insurance card details to ask for an estimate before you travel.",
+  },
+  costSinus: {
+    service: "FESS cost estimate",
+    question: "How do I choose the best hospital for sinus surgery in Delhi?",
+    answer: "Ask whether the estimate includes instruments used once, biopsy, medicines and nasal cleaning visits after FESS. Also ask who will perform the surgery.",
+    remote: "A sinus CT scan is needed for a useful estimate. Send the images before you plan travel.",
+  },
+  costSeptoplasty: {
+    service: "Septoplasty cost estimate",
+    question: "How do I choose the best hospital for septoplasty in Delhi?",
+    answer: "Ask if turbinate or sinus treatment is part of the plan, as this changes the cost, and whether splints and follow-up visits are included.",
+    remote: "Send your endoscopy or CT report to ask for an estimate and the expected number of days in Delhi.",
+  },
+  costTonsil: {
+    service: "Tonsillectomy cost estimate",
+    question: "How do I choose the best hospital for tonsil surgery in Delhi?",
+    answer: "Ask about the technique, the length of stay, care for children, and what happens if there is bleeding after discharge. Check that these are clear in the estimate.",
+    remote: "Share the history of infections and any sleep study. Allow time to stay near the hospital after surgery.",
+  },
+  costCochlear: {
+    service: "Cochlear implant cost estimate",
+    question: "How do I choose the best cochlear implant hospital in India?",
+    answer: "The device is a large part of the cost. Ask for separate figures for the implant, surgery, mapping and therapy, and about warranty and spare parts.",
+    remote: "Send hearing tests and scans first. Ask about government or charity support in your state as well as insurance.",
+  },
+};

@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import {
   Mic,
@@ -790,6 +791,7 @@ export default function VoiceDisordersPage() {
         </div>
       </section>
 
+    <ConsultSection topic="voice" withForm />
     </main>
   );
 }

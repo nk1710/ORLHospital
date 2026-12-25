@@ -188,8 +188,18 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: "/conditions/tinnitus",
-        destination: "/conditions/ear-hearing",
+        source: "/problems",
+        destination: "/conditions/ear-infections",
+        permanent: true,
+      },
+      {
+        source: "/city",
+        destination: "/location",
+        permanent: true,
+      },
+      {
+        source: "/treatment",
+        destination: "/conditions/sinusitis",
         permanent: true,
       },
       {

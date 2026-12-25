@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import React from "react";
 import { FaqAccordion } from "@/components/ui/custom";
 import {
@@ -1534,6 +1535,7 @@ export default function PaediatricENTPage() {
                     </div>
                 </div>
             </section>
-        </div>
+        <ConsultSection topic="paediatric" withForm />
+    </div>
     );
 }

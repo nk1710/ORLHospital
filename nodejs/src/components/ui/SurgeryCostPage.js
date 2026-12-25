@@ -4,6 +4,15 @@ import SurgeryCostForm from "@/components/ui/SurgeryCostForm";
 import SurgeryFaqSection from "@/components/ui/SurgeryFaqSection";
 import styles from "./SurgeryPage.module.css";
 import { Phone, MessageCircle, Stethoscope, Home, CalendarDays, ShieldCheck, Scissors, Activity, GraduationCap } from "lucide-react";
+import ConsultSection from "@/components/seo/ConsultSection";
+
+const COST_TOPICS = {
+  "/specialities/tympanoplasty-surgery": "costTympanoplasty",
+  "/specialities/nose-sinus-rhinology": "costSinus",
+  "/specialities/septoplasty": "costSeptoplasty",
+  "/specialities/tonsillectomy-surgery": "costTonsil",
+  "/specialities/cochlear-hearing-implants": "costCochlear",
+};
 
 const SITE = "https://www.drdhirendrasinghkushwah.com";
 const CARD_ICONS = { problem: Activity, method: Scissors, detail: Stethoscope, stay: Home, recovery: CalendarDays, insurance: ShieldCheck };
@@ -164,6 +173,7 @@ export default function SurgeryCostPage({
           {contactButtons}
         </section>
       </main>
+    <ConsultSection topic={COST_TOPICS[details.href]} />
     </>
   );
 }

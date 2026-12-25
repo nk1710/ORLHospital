@@ -13,6 +13,7 @@ export default async function sitemap() {
     { url: `${baseUrl}/our-branches`, priority: 0.9, changeFrequency: "weekly" },
     { url: `${baseUrl}/featuredblog`, priority: 0.8, changeFrequency: "daily" },
     { url: `${baseUrl}/gallery`, priority: 0.85, changeFrequency: "weekly" },
+    { url: `${baseUrl}/patients-outside-delhi`, priority: 0.9, changeFrequency: "monthly" },
     { url: `${baseUrl}/faq`, priority: 0.8, changeFrequency: "weekly" },
   ];
 
@@ -43,6 +44,15 @@ export default async function sitemap() {
     "/conditions/allergies",
     "/conditions/ear-infections",
     "/conditions/nasal-blockage",
+    "/conditions/tinnitus",
+    "/conditions/snoring-sleep-apnea",
+    "/conditions/ear-wax-removal",
+    "/conditions/adenoids",
+    "/conditions/nasal-polyps",
+    "/conditions/nosebleed",
+    "/conditions/thyroid-neck-lump",
+    "/conditions/loss-of-smell",
+    "/conditions/facial-paralysis",
     "/conditions/we-care",
   ].map((path) => ({
     url: `${baseUrl}${path}`,

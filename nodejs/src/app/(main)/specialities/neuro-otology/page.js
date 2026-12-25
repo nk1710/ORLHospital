@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -8,10 +9,10 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Top Neuro-Otology Surgeon in Delhi | Vertigo & Balance Disorder Specialist - Dr. Dhirendra Singh Kushwah",
+      "Neuro-Otology Surgeon in Delhi | Vertigo & Balance Disorder Specialist - Dr. Dhirendra Singh Kushwah",
 
     description:
-      "Consult Dr. Dhirendra Singh Kushwah, leading Neuro-Otology surgeon in Delhi. Expert treatment for vertigo, dizziness, balance disorders, Ménière's disease, and vestibular issues with advanced ENT care. Book your consultation today.",
+      "Consult Dr. Dhirendra Singh Kushwah, Neuro-Otology surgeon in Delhi. Expert treatment for vertigo, dizziness, balance disorders, Ménière's disease, and vestibular issues with advanced ENT care. Book your consultation today.",
 
     keywords: [
       "Neuro-otology surgeon Delhi",
@@ -44,7 +45,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Top Neuro-Otology Surgeon in Delhi",
+        "Neuro-Otology Surgeon in Delhi",
       description:
         "Expert ENT care for vertigo, dizziness, and vestibular disorders.",
     },
@@ -302,6 +303,7 @@ export default async function DepartmentPage() {
         </div>
       </div>
     </main>
+    <ConsultSection topic="neuroOtology" />
     </>
   );
 }

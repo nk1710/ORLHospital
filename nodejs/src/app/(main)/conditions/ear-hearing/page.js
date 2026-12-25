@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import React from 'react';
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -639,6 +640,7 @@ const earHearingTreatments = [
           </div> */}
                 </div>
             </section>
-        </div>
+        <ConsultSection topic="earHearing" />
+    </div>
     );
 }

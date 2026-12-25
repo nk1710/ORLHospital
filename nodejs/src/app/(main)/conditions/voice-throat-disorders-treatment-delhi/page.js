@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import React from 'react';
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -1154,6 +1155,7 @@ export default async function VoiceThroatPage() {
                 </div>
             </section>
 
-        </div>
+        <ConsultSection topic="voiceThroat" />
+    </div>
     );
 }

@@ -8,7 +8,7 @@ export async function generateMetadata() {
       "ENT & Gynaecology Clinic in Delhi | Dr. Pooja Choudhary & ENT Specialists",
 
     description:
-      "Visit a leading ENT & Gynaecology clinic in Safdarjung Enclave, Delhi. Dr. Pooja Choudhary specializes in high-risk pregnancy, IVF, infertility & laparoscopic gynecology, alongside advanced ENT care under one roof.",
+      "Visit an ENT & Gynaecology clinic in Safdarjung Enclave, Delhi. Dr. Pooja Choudhary specializes in high-risk pregnancy, IVF, infertility & laparoscopic gynecology, alongside advanced ENT care under one roof.",
 
     keywords: [
       "Gynecologist in South Delhi",
@@ -63,7 +63,7 @@ export default function DepartmentPage() {
     "url": "https://www.drdhirendrasinghkushwah.com",
     "logo": "https://www.drdhirendrasinghkushwah.com/images/logo.png",
     "image": "https://www.drdhirendrasinghkushwah.com/images/dr-pooja.webp",
-    "description": "Top ENT and Gynecology specialist in India. Dr. Pooja Choudhary offers high-risk pregnancy management, infertility treatment including IVF, laparoscopic gynecological procedures, antenatal and postnatal care, PCOS management, and women's preventive health.",
+    "description": "ENT and Gynecology clinic in Delhi, India. Dr. Pooja Choudhary offers high-risk pregnancy management, infertility treatment including IVF, laparoscopic gynecological procedures, antenatal and postnatal care, PCOS management, and women's preventive health.",
     "address": [
       {
         "@type": "PostalAddress",
@@ -164,7 +164,7 @@ export default function DepartmentPage() {
               ENT and Gynae Clinic in Arjun Nagar, Delhi
             </p>
             <h1 className="text-3xl font-bold leading-tight">
-              Top ENT and Gynae Clinic Specialist in India
+              ENT and Gynae Clinic in Safdarjung Enclave, Delhi
             </h1>
             <p className="text-sm text-slate-600 font-medium">
               Dr Pooja Choudhary — M.B.B.S., M.D., FICOG, D.MAS, Fellowship IVF

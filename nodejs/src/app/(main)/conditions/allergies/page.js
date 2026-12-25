@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import React from "react";
 import { FaqAccordion } from "@/components/ui/custom";
 import {
@@ -1065,6 +1066,7 @@ animal dander.
                 </div>
             </section>
 
-        </main>
+        <ConsultSection topic="allergies" withForm />
+    </main>
     );
 }

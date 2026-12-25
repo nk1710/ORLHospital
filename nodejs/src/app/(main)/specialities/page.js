@@ -304,7 +304,7 @@ export default async function SpecialitiesHubPage() {
       "Neurotology",
     ],
     description:
-      "World-class super-speciality ENT surgical care department headed by Dr.(Prof.) Dhirendra Singh Kushwah. Providing Cochlear Implants, Micro-Ear Surgery, FESS, Packless Septoplasty, Skull Base Surgery, and Coblation Tonsillectomy in Delhi NCR.",
+      "Super-speciality ENT surgical care department headed by Dr.(Prof.) Dhirendra Singh Kushwah. Providing Cochlear Implants, Micro-Ear Surgery, FESS, Packless Septoplasty, Skull Base Surgery, and Coblation Tonsillectomy in Delhi NCR.",
     address: {
       "@type": "PostalAddress",
       streetAddress: "Plot No. 89, Pocket 1, Jasola Vihar",

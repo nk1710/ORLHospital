@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import React from "react";
 import { FaqAccordion } from "@/components/ui/custom";
 import {
@@ -2172,6 +2173,7 @@ export default async function VertigoPage() {
 
             </section>
 
-        </div>
+        <ConsultSection topic="vertigo" withForm />
+    </div>
     );
 }

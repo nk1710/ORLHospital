@@ -1,3 +1,4 @@
+import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import "./sinusitis.css";
 
@@ -1069,6 +1070,7 @@ export default function SinusitisPage() {
         </div>
       </section>
 
+    <ConsultSection topic="sinusitis" withForm />
     </main>
   );
 }
