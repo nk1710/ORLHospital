@@ -1,3 +1,4 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import React from "react";
 import { FaqAccordion } from "@/components/ui/custom";
@@ -17,7 +18,7 @@ import {
 
 export const metadata = {
     title:
-        "Vertigo Treatment in Delhi | Symptoms, Causes & ENT Specialist | Dr. Dhirendra Singh Kushwah",
+        "Vertigo Treatment in Delhi | Dr. D.S. Kushwah",
 
     description:
         "Vertigo treatment in Delhi for BPPV, dizziness, balance disorders, Ménière's disease, vestibular neuritis and related inner-ear conditions. Learn symptoms, diagnosis, treatment and when to see an ENT specialist.",
@@ -2173,6 +2174,7 @@ export default async function VertigoPage() {
 
             </section>
 
+        <PageSchema path="/conditions/vertigo" name="Vertigo" condition="Vertigo" parent={{ name: "Conditions", path: "/conditions" }} faqs={faqItems} />
         <ConsultSection topic="vertigo" withForm />
     </div>
     );

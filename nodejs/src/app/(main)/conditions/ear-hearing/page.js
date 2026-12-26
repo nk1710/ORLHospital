@@ -15,7 +15,7 @@ import { Ear, Headphones, ShieldAlert, Award, Calendar, Activity } from "lucide-
 // };
 export const metadata = {
     title:
-        "Ear & Hearing Specialist in Delhi | Hearing Loss & Ear Treatment | Dr. Dhirendra Singh Kushwah",
+        "Ear & Hearing Specialist in Delhi | Dr. D.S. Kushwah",
 
     description:
         "Expert ear and hearing care in Delhi for hearing loss, ear infections, tinnitus, eardrum problems and other ear conditions. Advanced hearing tests, ear surgery and cochlear implant evaluation for children and adults.",
@@ -227,7 +227,7 @@ const earHearingTreatments = [
                 "@type": "Physician",
                 "name": "Dr.(Prof.) Dhirendra Singh kushwah",
                 "url": "https://www.drdhirendrasinghkushwah.com/",
-                "image": "https://www.drdhirendrasinghkushwah.com/images/dherendra_patient.png",
+                "image": "https://www.drdhirendrasinghkushwah.com/images/dherendra_patient.webp",
                 "description": "Senior ENT and Otology Specialist in New Delhi with over 25 years of experience",
                 "medicalSpecialty": "Otology",
                 "qualifications": [

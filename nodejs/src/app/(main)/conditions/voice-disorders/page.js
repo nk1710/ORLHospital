@@ -1,3 +1,4 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import {
@@ -14,7 +15,7 @@ import {
 
 export const metadata = {
   title:
-    "Voice Disorders: Causes, Symptoms, Diagnosis & Treatment | ENT Specialist in Delhi",
+    "Voice Disorder & Hoarseness Treatment Delhi | Dr. D.S. Kushwah",
   description:
     "Learn about voice disorders, hoarseness, vocal cord problems, causes, symptoms, diagnosis and treatment. Consult Dr. Dhirendra Singh Kushwah, ENT Specialist in Delhi.",
   alternates: {
@@ -791,6 +792,7 @@ export default function VoiceDisordersPage() {
         </div>
       </section>
 
+    <PageSchema path="/conditions/voice-disorders" name="Voice Disorders" condition="Voice Disorders" parent={{ name: "Conditions", path: "/conditions" }} faqs={faqs} />
     <ConsultSection topic="voice" withForm />
     </main>
   );

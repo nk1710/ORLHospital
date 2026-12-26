@@ -1,10 +1,11 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import SurgeryCostPage from "@/components/ui/SurgeryCostPage";
 
 export const metadata = {
   title: "FESS Sinus Surgery Cost in Delhi | Dr. D.S. Kushwah",
   description: "What decides the cost of FESS (endoscopic sinus surgery) in Delhi, how it is done, recovery, risks and insurance. Ask for an estimate: +91-9311449825.",
   alternates: { canonical: "https://www.drdhirendrasinghkushwah.com/surgery/sinus-fess-cost-delhi" },
-  openGraph: { title: "FESS Sinus Surgery Cost in Delhi | Dr. D.S. Kushwah", description: "What decides the cost of FESS (endoscopic sinus surgery) in Delhi, how it is done, recovery, risks and insurance. Ask for an estimate: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/sinus-fess-cost-delhi", type: "website" },
+  openGraph: { images: SHARE_IMAGES, title: "FESS Sinus Surgery Cost in Delhi | Dr. D.S. Kushwah", description: "What decides the cost of FESS (endoscopic sinus surgery) in Delhi, how it is done, recovery, risks and insurance. Ask for an estimate: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/sinus-fess-cost-delhi", type: "website" },
 };
 
 const content = {

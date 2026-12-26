@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import Link from "next/link";
 import ContactForm from "@/components/forms/ContactForm";
@@ -86,10 +87,10 @@ const Adddres_one = () => (
 export async function generateMetadata() {
   return {
     title:
-      "ENT Doctor in Jasola, South Delhi | Dr. D.S. Kushwah",
+      "ENT Hospital in Jasola, South Delhi | Dr. D.S. Kushwah",
 
     description:
-      "ENT doctor at ORL International Hospital, Jasola Vihar for sinus, ear, hearing and throat problems. Dr. D.S. Kushwah, MS (ENT). Call +91-9311449825.",
+      "ENT hospital in Jasola Vihar: ORL International Hospital, for sinus, ear, hearing and throat problems. Dr. D.S. Kushwah, MS (ENT). Call +91-9311449825.",
 
     keywords: [
       "ENT specialist in Jasola",
@@ -125,11 +126,12 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
-        "ENT Doctor in Jasola, South Delhi | Dr. D.S. Kushwah",
+        "ENT Hospital in Jasola, South Delhi | Dr. D.S. Kushwah",
 
       description:
-        "ENT doctor at ORL International Hospital, Jasola Vihar for sinus, ear, hearing and throat problems. Dr. D.S. Kushwah, MS (ENT).",
+        "ENT hospital in Jasola Vihar: ORL International Hospital, for sinus, ear, hearing and throat problems. Dr. D.S. Kushwah, MS (ENT).",
 
       url: "https://www.drdhirendrasinghkushwah.com/location/jasola",
 
@@ -490,7 +492,7 @@ export default async function JasolaPage() {
             </span>
 
             <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-              ENT Doctor in Jasola, South Delhi
+              ENT Hospital in Jasola, South Delhi
             </h1>
 
             <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">

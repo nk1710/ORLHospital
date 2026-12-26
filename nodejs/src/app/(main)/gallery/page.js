@@ -17,7 +17,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Dr. (Prof.) Dhirendra Singh Kushwah — Clinical Gallery & Surgical Moments | Delhi",
+      "Clinic & Surgery Photo Gallery | Dr. D.S. Kushwah, ENT Delhi",
     description:
       "Explore verified clinical gallery & surgical moments of Dr. (Prof.) Dhirendra Singh Kushwah: advanced ear & skull base surgeries in laminar OT, cochlear implants & recovery stories at ORL Hospital Delhi.",
     keywords: [

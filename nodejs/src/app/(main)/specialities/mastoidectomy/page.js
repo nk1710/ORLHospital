@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -11,7 +12,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Mastoidectomy Surgeon in Delhi | Cholesteatoma & Ear Surgery Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Mastoidectomy Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) in Delhi for mastoidectomy surgery for chronic ear pus & cholesteatoma. 100% cashless mediclaim.",
@@ -34,6 +35,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Mastoidectomy Surgeon in Delhi | Advanced Ear Surgery",
       description:

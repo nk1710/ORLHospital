@@ -35,7 +35,7 @@ export default function ConsultSection({ topic, withForm = false }) {
                 <h3>{clinic.name}</h3>
                 <p className={styles.meta}>{clinic.address}</p>
                 <p className={styles.meta}><strong>OPD:</strong> {clinic.hours}</p>
-                <p><Link className={styles.link} href={clinic.href}>ENT clinic in {clinic.name}</Link></p>
+                <p><Link className={styles.link} href={clinic.href}>{clinic.linkText}</Link></p>
               </li>
             ))}
           </ul>

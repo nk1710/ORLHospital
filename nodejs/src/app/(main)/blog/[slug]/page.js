@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import { cache } from "react";
 import { generateSchema } from "@/lib/schemaGenerator";
 import { notFound } from "next/navigation";
@@ -29,6 +30,7 @@ export async function generateMetadata({ params }) {
     },
     robots: isThinPost(post) ? "noindex, follow" : "index, follow",
     openGraph: {
+      images: SHARE_IMAGES,
       title: post.meta_title || post.title,
       description: post.meta_description || post.excerpt,
       url: canonicalUrl,

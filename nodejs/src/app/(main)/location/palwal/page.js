@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import ContactForm from "@/components/forms/ContactForm";
 import Link from "next/link";
@@ -7,7 +8,7 @@ export async function generateMetadata() {
   return {
     title: "ENT Doctor in Palwal, Haryana | Dr. Dhirendra Singh Kushwah",
     description:
-      "Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon in Palwal, Haryana. Expert care for sinus, ear, hearing, nose, throat and voice conditions at Asha Tower, New Sohna Road.",
+      "Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon in Palwal, Haryana. Expert care for sinus, ear, hearing, nose, throat and voice conditions at Aasha Tower, New Sohna Road.",
     keywords: [
       "ENT specialist in Palwal",
       "ENT doctor in Palwal",
@@ -19,7 +20,7 @@ export async function generateMetadata() {
       "ENT doctor in New Sohna Road Palwal",
       "ENT specialist near Ambedkar College Palwal",
       "ENT doctor near Ambedkar College Palwal",
-      "ENT specialist near Asha Tower Palwal",
+      "ENT specialist near Aasha Tower Palwal",
       "sinus specialist in Palwal",
       "sinus surgeon in Palwal",
       "sinus surgery in Palwal",
@@ -42,6 +43,7 @@ export async function generateMetadata() {
       canonical: "https://www.drdhirendrasinghkushwah.com/location/palwal",
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title: "ENT Surgeon in Palwal, Haryana | Dr. Dhirendra Singh Kushwah",
       description:
         "Expert ENT consultation and surgical care in Palwal for ear, nose, sinus, hearing, throat, voice, vertigo and sleep-related conditions.",
@@ -62,7 +64,7 @@ const faqs = [
   {
     question: "Where is the ENT hospital in Palwal?",
     answer:
-      "The Palwal hospital is located at Asha Tower, Ground Floor, New Sohna Road, near Ambedkar College, Palwal, Haryana – 121103.",
+      "The Palwal hospital is located at Aasha Tower, Ground Floor, New Sohna Road, near Ambedkar College, Palwal, Haryana – 121103.",
   },
   {
     question: "Does Dr. Dhirendra Singh Kushwah visit Palwal?",
@@ -138,7 +140,7 @@ const schemaData = {
       address: {
         "@type": "PostalAddress",
         streetAddress:
-          "Asha Tower, Ground Floor, New Sohna Road, Ambedkar College",
+          "Aasha Tower, Ground Floor, New Sohna Road, Ambedkar College",
         addressLocality: "Palwal",
         addressRegion: "Haryana",
         postalCode: "121103",
@@ -231,7 +233,7 @@ function AddressSection() {
               <div>
                 <h3 className="font-semibold text-white mb-1">Address</h3>
                 <p>
-                  Asha Tower, Ground Floor,
+                  Aasha Tower, Ground Floor,
                   <br />
                   New Sohna Road,
                   <br />
@@ -633,7 +635,7 @@ export default function PalwalLocationPage() {
                 </p>
 
                 <p>
-                  <strong className="text-white">Location:</strong> Asha Tower,
+                  <strong className="text-white">Location:</strong> Aasha Tower,
                   Ground Floor, New Sohna Road, Ambedkar College, Palwal
                 </p>
 

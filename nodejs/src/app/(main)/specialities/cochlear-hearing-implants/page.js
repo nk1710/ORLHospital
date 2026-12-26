@@ -29,7 +29,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Cochlear Implant Surgeon in Delhi | Pediatric & Adult Hearing Specialist - Dr. Dhirendra Singh Kushwah",
+      "Cochlear Implant Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah, senior ENT surgeon in Delhi specializing in minimally invasive cochlear implant surgery for infants, children, and adults. Real pediatric patient recovery case studies, switch-on photos & hospital follow-up videos.",

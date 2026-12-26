@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
@@ -12,7 +13,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Nose & Sinus Surgeon in Delhi | FESS Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
+      "FESS Sinus Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) in Delhi for FESS sinus surgery, chronic sinusitis, nasal polyps & DNS. Daycare micro-FESS, no packing, 100% cashless mediclaim.",
@@ -35,6 +36,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Nose & Sinus Specialist in Delhi | Advanced ENT Care",
       description:

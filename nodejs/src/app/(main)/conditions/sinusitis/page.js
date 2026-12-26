@@ -1,10 +1,11 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import "./sinusitis.css";
 
 export const metadata = {
   title:
-    "Sinusitis: Symptoms, Causes, Treatment & When to See an ENT | Dr.(Prof.) Dhirendra Singh Kushwah",
+    "Sinusitis Treatment in Delhi | Dr. D.S. Kushwah",
   description:
     "Learn about sinusitis symptoms, causes, risk factors, diagnosis, prevention and treatment. Consult Dr. Dhirendra Singh Kushwah, ENT Specialist & Surgeon in Delhi.",
   keywords: [
@@ -270,7 +271,7 @@ export default function SinusitisPage() {
 
             <div className="sinus-split-image">
               <img
-                src="/images/sinusitis-Desc.png"
+                src="/images/sinusitis-Desc.webp"
                 alt="Patient experiencing sinusitis symptoms"
               />
             </div>
@@ -582,7 +583,7 @@ export default function SinusitisPage() {
 
             <div className="sinus-split-image">
               <img
-                src="/images/nasal-endoscopy.png"
+                src="/images/nasal-endoscopy.webp"
                 alt="ENT specialist performing nasal endoscopy"
               />
             </div>
@@ -604,7 +605,7 @@ export default function SinusitisPage() {
 
             <div className="sinus-split-image">
               <img
-                src="/images/nasal-endoscopy.png"
+                src="/images/nasal-endoscopy.webp"
                 alt="Healthy habits that may help prevent sinus problems"
               />
             </div>
@@ -747,7 +748,7 @@ export default function SinusitisPage() {
 
             <div className="sinus-split-image">
               <img
-                src="/images/fess-surgery.png"
+                src="/images/fess-surgery.webp"
                 alt="Functional endoscopic sinus surgery concept"
               />
             </div>
@@ -914,7 +915,7 @@ export default function SinusitisPage() {
               <div className="doctor-actions">
 
                 <Link
-                  href="/about"
+                  href="/about/drdhirendrasinghkushwah"
                   className="sinus-btn sinus-btn-secondary"
                 >
                   About Dr. Kushwah
@@ -1070,6 +1071,7 @@ export default function SinusitisPage() {
         </div>
       </section>
 
+    <PageSchema path="/conditions/sinusitis" name="Sinusitis" condition="Sinusitis" parent={{ name: "Conditions", path: "/conditions" }} />
     <ConsultSection topic="sinusitis" withForm />
     </main>
   );

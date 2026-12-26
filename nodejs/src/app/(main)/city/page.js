@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 
 export const metadata = {
   title: "ENT Specialist in Delhi | ENT Doctor Near Me",
@@ -7,6 +8,7 @@ export const metadata = {
     canonical: "https://www.drdhirendrasinghkushwah.com/city",
   },
   openGraph: {
+    images: SHARE_IMAGES,
     title: "ENT Specialist in Delhi",
     description: "Expert ENT care in Delhi for all ear, nose, throat problems.",
     url: "https://www.drdhirendrasinghkushwah.com/city",

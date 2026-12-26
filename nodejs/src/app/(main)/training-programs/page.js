@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import Link from "next/link";
 import {
   Award,
@@ -32,6 +33,7 @@ export async function generateMetadata() {
       canonical: url,
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title: "ENT Surgical Training & Workshops | Dr. Dhirendra Singh Kushwah",
       description:
         "Comprehensive hands-on cadaveric dissection, microscopic otology, and endoscopic sinus workshops in Delhi NCR.",

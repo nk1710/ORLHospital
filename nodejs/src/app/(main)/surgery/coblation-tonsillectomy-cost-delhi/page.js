@@ -1,10 +1,11 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import SurgeryCostPage from "@/components/ui/SurgeryCostPage";
 
 export const metadata = {
   title: "Coblation Tonsillectomy Cost in Delhi | Dr. D.S. Kushwah",
   description: "What decides the cost of coblation tonsillectomy in Delhi for children and adults, plus recovery, risks and insurance. For an estimate: +91-9311449825.",
   alternates: { canonical: "https://www.drdhirendrasinghkushwah.com/surgery/coblation-tonsillectomy-cost-delhi" },
-  openGraph: { title: "Coblation Tonsillectomy Cost in Delhi | Dr. D.S. Kushwah", description: "What decides the cost of coblation tonsillectomy in Delhi for children and adults, plus recovery, risks and insurance. For an estimate: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/coblation-tonsillectomy-cost-delhi", type: "website" },
+  openGraph: { images: SHARE_IMAGES, title: "Coblation Tonsillectomy Cost in Delhi | Dr. D.S. Kushwah", description: "What decides the cost of coblation tonsillectomy in Delhi for children and adults, plus recovery, risks and insurance. For an estimate: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/coblation-tonsillectomy-cost-delhi", type: "website" },
 };
 
 const content = {

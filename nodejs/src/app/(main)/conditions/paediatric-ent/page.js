@@ -1,3 +1,4 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import React from "react";
 import { FaqAccordion } from "@/components/ui/custom";
@@ -19,7 +20,7 @@ import {
 
 export const metadata = {
     title:
-        "Paediatric ENT Specialist in Delhi | Child ENT Doctor | Dr. Dhirendra Singh Kushwah",
+        "Paediatric ENT Doctor in Delhi | Child Ear, Nose & Throat",
     description:
         "Paediatric ENT care in Delhi for children with ear infections, hearing loss, enlarged adenoids, tonsils, snoring, mouth breathing, allergies, sinus problems and other ear, nose and throat conditions.",
     alternates: {
@@ -1535,6 +1536,7 @@ export default function PaediatricENTPage() {
                     </div>
                 </div>
             </section>
+        <PageSchema path="/conditions/paediatric-ent" name="Paediatric ENT" parent={{ name: "Conditions", path: "/conditions" }} faqs={faqItems} />
         <ConsultSection topic="paediatric" withForm />
     </div>
     );

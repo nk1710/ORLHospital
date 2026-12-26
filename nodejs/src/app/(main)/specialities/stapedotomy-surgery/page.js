@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -11,7 +12,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Stapedotomy Surgeon in Delhi | Otosclerosis Hearing Surgery - Dr. Dhirendra Singh Kushwah",
+      "Stapedotomy Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, an experienced ENT surgeon in Delhi specializing in stapedotomy surgery for otosclerosis. Restore hearing with advanced, minimally invasive ear surgery and expert care.",
@@ -34,6 +35,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Stapedotomy (Otosclerosis Surgery) in Delhi",
       description:

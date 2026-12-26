@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -11,7 +12,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Skull Base Surgeon in Delhi | Advanced ENT & Brain Tumor Surgery - Dr. Dhirendra Singh Kushwah",
+      "Skull Base Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, a skull base surgeon in Delhi specializing in advanced ENT and skull base procedures. Expert treatment for tumors, acoustic neuroma, and complex head & neck conditions with precision and care.",
@@ -35,6 +36,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Skull Base Surgery Specialist in Delhi",
       description:

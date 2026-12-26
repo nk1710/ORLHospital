@@ -2,7 +2,6 @@ import { getAllBlogs, isThinPost } from "@/lib/blog";
 
 export default async function sitemap() {
   const baseUrl = "https://www.drdhirendrasinghkushwah.com";
-  const now = new Date();
 
   // Core Static Pages
   const coreRoutes = [
@@ -19,6 +18,7 @@ export default async function sitemap() {
 
   // 5 Hospital & Clinic Locations
   const locationRoutes = [
+    "/location",
     "/location/jasola",
     "/location/cr-park",
     "/location/arjun-nagar",
@@ -44,6 +44,7 @@ export default async function sitemap() {
     "/conditions/allergies",
     "/conditions/ear-infections",
     "/conditions/nasal-blockage",
+    "/conditions/voice-disorders",
     "/conditions/tinnitus",
     "/conditions/snoring-sleep-apnea",
     "/conditions/ear-wax-removal",
@@ -107,7 +108,7 @@ export default async function sitemap() {
         url: `${baseUrl}/blog/${b.slug}`,
         priority: 0.85,
         changeFrequency: "weekly",
-        lastModified: b.updated_at ? new Date(b.updated_at) : now,
+        lastModified: b.updated_at ? new Date(b.updated_at) : undefined,
       }));
     }
   } catch (err) {
@@ -128,7 +129,8 @@ export default async function sitemap() {
 
   return allUrls.map((entry) => ({
     url: entry.url,
-    lastModified: entry.lastModified || now,
+    // Only sent when the real date is known; a fake "today" makes Google ignore it
+    ...(entry.lastModified && { lastModified: entry.lastModified }),
     changeFrequency: entry.changeFrequency,
     priority: entry.priority,
   }));

@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import Link from "next/link";
 import { ThumbsUp } from "lucide-react";
 
@@ -19,6 +20,7 @@ export async function generateMetadata() {
       canonical: url,
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title: "Patient Feedback | Dr. Dhirendra Singh Kushwah",
       description:
         "Share your consultation or treatment experience with our ENT team.",

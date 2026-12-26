@@ -25,7 +25,7 @@ export async function generateMetadata() {
   const url = "https://www.drdhirendrasinghkushwah.com/facilities";
 
   return {
-    title: "Hospital Facilities & Technology | Dr. (Prof.) Dhirendra Singh Kushwah",
+    title: "ENT Hospital Facilities & Technology | Dr. D.S. Kushwah",
     description:
       "Explore state-of-the-art ENT hospital facilities: modular laminar-flow OTs, Carl Zeiss surgical microscopes, Karl Storz 4K endoscopy, cochlear implant & audiology labs in Delhi NCR.",
     keywords: [
@@ -41,7 +41,7 @@ export async function generateMetadata() {
     authors: [{ name: "Dr. (Prof.) Dhirendra Singh Kushwah" }],
     alternates: { canonical: url },
     openGraph: {
-      title: "Hospital Facilities & Technology | Dr. (Prof.) Dhirendra Singh Kushwah",
+      title: "ENT Hospital Facilities & Technology | Dr. D.S. Kushwah",
       description:
         "Modern modular OTs, Zeiss microscopes, Karl Storz 4K endoscopy, and cochlear implant facilities under Dr. (Prof.) Dhirendra Singh Kushwah.",
       url: url,
@@ -59,7 +59,7 @@ export async function generateMetadata() {
     },
     twitter: {
       card: "summary_large_image",
-      title: "Hospital Facilities & Technology | Dr. (Prof.) Dhirendra Singh Kushwah",
+      title: "ENT Hospital Facilities & Technology | Dr. D.S. Kushwah",
       description:
         "Advanced modular OTs, Zeiss microscopes, Storz 4K endoscopy, and audiology suites in Delhi NCR.",
     },

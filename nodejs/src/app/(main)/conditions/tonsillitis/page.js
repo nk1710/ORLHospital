@@ -1,3 +1,4 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import React from "react";
 import { FaqAccordion } from "@/components/ui/custom";
@@ -16,7 +17,7 @@ import {
 
 export const metadata = {
     title:
-        "Tonsillitis: Symptoms, Causes, Types, Treatment & When to See an ENT Doctor | Dr.(Prof.) Dhirendra Singh Kushwah",
+        "Tonsillitis Treatment in Delhi | Dr. D.S. Kushwah",
     description:
         "Learn about tonsillitis symptoms, causes, types, diagnosis and treatment. Understand recurrent tonsillitis, tonsil stones, tonsillectomy and when to see an ENT specialist in Delhi.",
     alternates: {
@@ -1320,6 +1321,7 @@ export default function TonsillitisPage() {
 
             </section>
 
+        <PageSchema path="/conditions/tonsillitis" name="Tonsillitis" condition="Tonsillitis" parent={{ name: "Conditions", path: "/conditions" }} faqs={faqItems} />
         <ConsultSection topic="tonsillitis" withForm />
     </div>
     );

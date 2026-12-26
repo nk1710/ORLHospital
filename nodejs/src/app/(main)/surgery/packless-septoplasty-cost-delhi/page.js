@@ -1,10 +1,11 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import SurgeryCostPage from "@/components/ui/SurgeryCostPage";
 
 export const metadata = {
   title: "Packless Septoplasty Cost in Delhi | Dr. D.S. Kushwah",
   description: "What decides the cost of packless septoplasty (DNS surgery) in Delhi, how it is done, recovery, risks and insurance. For an estimate: +91-9311449825.",
   alternates: { canonical: "https://www.drdhirendrasinghkushwah.com/surgery/packless-septoplasty-cost-delhi" },
-  openGraph: { title: "Packless Septoplasty Cost in Delhi | Dr. D.S. Kushwah", description: "What decides the cost of packless septoplasty (DNS surgery) in Delhi, how it is done, recovery, risks and insurance. For an estimate: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/packless-septoplasty-cost-delhi", type: "website" },
+  openGraph: { images: SHARE_IMAGES, title: "Packless Septoplasty Cost in Delhi | Dr. D.S. Kushwah", description: "What decides the cost of packless septoplasty (DNS surgery) in Delhi, how it is done, recovery, risks and insurance. For an estimate: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/packless-septoplasty-cost-delhi", type: "website" },
 };
 
 const content = {

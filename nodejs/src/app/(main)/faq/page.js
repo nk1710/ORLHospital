@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import Link from "next/link";
 import FaqClient from "./FaqClient";
 import { HelpCircle, Phone, Sparkles } from "lucide-react";
@@ -25,6 +26,7 @@ export async function generateMetadata() {
       canonical: url,
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title: "ENT FAQs | Dr.(Prof.) Dhirendra Singh Kushwah - Senior ENT Surgeon",
       description:
         "Frequently asked questions regarding ear surgeries, sinus treatments, tonsillitis, and OPD consultations.",

@@ -183,15 +183,23 @@ export default async function Footer() {
             <li><Link href="/specialities/tympanoplasty-surgery" className="hover:text-teal-300">Tympanoplasty Eardrum Surgery</Link></li>
             <li><Link href="/specialities/septoplasty" className="hover:text-teal-300">Packless Septoplasty (DNS)</Link></li>
             <li><Link href="/specialities/nose-sinus-rhinology" className="hover:text-teal-300">Endoscopic Sinus Surgery (FESS)</Link></li>
+            <li><Link href="/specialities/pediatric-ent" className="hover:text-teal-300">Pediatric ENT</Link></li>
+            <li><Link href="/specialities/neuro-otology" className="hover:text-teal-300">Neuro-Otology (Balance Disorders)</Link></li>
+            <li><Link href="/specialities/laryngology" className="hover:text-teal-300">Laryngology (Voice &amp; Throat)</Link></li>
+            <li><Link href="/specialities/head-neck-surgery" className="hover:text-teal-300">Head &amp; Neck Surgery</Link></li>
           </ul>
         </div>
 
         <div>
           <strong className="block text-slate-200 mb-2 uppercase tracking-wider font-semibold">Conditions:</strong>
           <ul className="space-y-3">
-            <li><Link href="/conditions/ear-hearing" className="hover:text-teal-300">Hearing Loss Treatment</Link></li>
+            <li><Link href="/conditions/hearingloss" className="hover:text-teal-300">Hearing Loss Treatment</Link></li>
             <li><Link href="/conditions/vertigo" className="hover:text-teal-300">Vertigo &amp; Balance Disorders</Link></li>
             <li><Link href="/conditions/sinusitis" className="hover:text-teal-300">Chronic Sinusitis</Link></li>
+            <li><Link href="/conditions/nasal-blockage" className="hover:text-teal-300">Nasal Blockage</Link></li>
+            <li><Link href="/conditions/allergies" className="hover:text-teal-300">Nasal Allergy</Link></li>
+            <li><Link href="/conditions/tonsillitis" className="hover:text-teal-300">Tonsillitis</Link></li>
+            <li><Link href="/conditions/voice-disorders" className="hover:text-teal-300">Voice Disorders &amp; Hoarseness</Link></li>
             <li><Link href="/conditions/tinnitus" className="hover:text-teal-300">Tinnitus (Ear Ringing)</Link></li>
             <li><Link href="/conditions/ear-wax-removal" className="hover:text-teal-300">Ear Wax Removal</Link></li>
             <li><Link href="/conditions/snoring-sleep-apnea" className="hover:text-teal-300">Snoring &amp; Sleep Apnea</Link></li>
@@ -208,11 +216,12 @@ export default async function Footer() {
         <div>
           <strong className="block text-slate-200 mb-2 uppercase tracking-wider font-semibold">Our Branches:</strong>
           <ul className="space-y-3">
-            <li><Link href="/location/jasola" className="hover:text-teal-300">ENT Doctor in Jasola (ORL Hospital)</Link></li>
+            <li><Link href="/location/jasola" className="hover:text-teal-300">ENT Hospital in Jasola (ORL)</Link></li>
             <li><Link href="/location/cr-park" className="hover:text-teal-300">ENT Doctor in CR Park</Link></li>
             <li><Link href="/location/arjun-nagar" className="hover:text-teal-300">ENT Doctor in Arjun Nagar (Safdarjung)</Link></li>
             <li><Link href="/location/palwal" className="hover:text-teal-300">ENT Doctor in Palwal (Haryana)</Link></li>
             <li><Link href="/location/dhampur" className="hover:text-teal-300">ENT Doctor in Dhampur (UP)</Link></li>
+            <li><Link href="/location" className="hover:text-teal-300">All Clinic Locations</Link></li>
           </ul>
         </div>
 

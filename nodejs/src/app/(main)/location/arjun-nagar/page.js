@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import ContactForm from "@/components/forms/ContactForm";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
@@ -141,6 +142,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "ENT Surgeon in Arjun Nagar, Safdarjung Enclave | Dr. Dhirendra Singh Kushwah",
 

@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import Link from "next/link";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
 import { DOCTOR_PHYSICIAN_SCHEMA, ORL_HOSPITAL_SCHEMA } from "@/lib/surgicalSchema";
@@ -19,7 +20,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "ENT Clinics Near Me in South Delhi & New Delhi | Locations & OPD | Dr. Kushwah",
+      "ENT Clinics in Delhi, Palwal & Dhampur | Dr. D.S. Kushwah",
     description:
       "Find an ENT doctor and hospital clinic near you across South Delhi (Jasola Vihar, CR Park, Safdarjung Enclave), Palwal & Dhampur. Book OPD consultation with Dr. Dhirendra Singh Kushwah.",
     keywords: [
@@ -37,6 +38,7 @@ export async function generateMetadata() {
       canonical: url,
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Hospital & Clinic Locations | Dr.(Prof.) Dhirendra Singh Kushwah ENT Specialist",
       description:

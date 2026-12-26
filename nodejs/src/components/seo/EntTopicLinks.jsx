@@ -25,6 +25,10 @@ const TOPICS = [
   { label: "Septoplasty", href: "/specialities/septoplasty" },
   { label: "Tympanoplasty", href: "/specialities/tympanoplasty-surgery" },
   { label: "Cochlear Implant", href: "/specialities/cochlear-hearing-implants" },
+  { label: "Pediatric ENT Surgery", href: "/specialities/pediatric-ent" },
+  { label: "Neuro-Otology", href: "/specialities/neuro-otology" },
+  { label: "Laryngology", href: "/specialities/laryngology" },
+  { label: "Head & Neck Surgery", href: "/specialities/head-neck-surgery" },
 ];
 
 export default function EntTopicLinks() {

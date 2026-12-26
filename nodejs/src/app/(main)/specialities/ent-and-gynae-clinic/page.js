@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import Image from "next/image";
 
 export async function generateMetadata() {
@@ -29,6 +30,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "ENT & Gynaecology Clinic in Delhi | Dr. Pooja Choudhary",
       description:

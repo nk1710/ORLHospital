@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ContactForm from "@/components/forms/ContactForm";
 import ConditionsSection from "@/components/sections/ConditionsSection";
 import DoctorsSection from "@/components/sections/DoctorsSection";
@@ -73,7 +74,7 @@ const Adddres_three = () => (
 )
 export async function generateMetadata() {
   return {
-    title: "Schedule Your ENT Consultation in Delhi – Dr.(Prof.) Dhirendra Singh Kushwah",
+    title: "Book ENT Appointment in Delhi | Dr. D.S. Kushwah",
     description:
       "Delhi’s trusted ENT specialist, Dr.(Prof.) Dhirendra Singh Kushwah. Clinics in CR Park, Jasola & Arjun Nagar. Call +91-9311449825 to schedule your appointment today.",
     keywords: [
@@ -92,7 +93,8 @@ export async function generateMetadata() {
       canonical: "https://www.drdhirendrasinghkushwah.com/contact",
     },
     openGraph: {
-      title: "Schedule Your ENT Consultation in Delhi – Dr.(Prof.) Dhirendra Singh Kushwah",
+      images: SHARE_IMAGES,
+      title: "Book ENT Appointment in Delhi | Dr. D.S. Kushwah",
       description:
         "Book your appointment with Delhi’s trusted ENT specialist, Dr.(Prof.) Dhirendra Singh Kushwah. Clinics in CR Park, Jasola & Arjun Nagar. Call +91-9311449825 today.",
       url: "https://www.drdhirendrasinghkushwah.com/contact",
@@ -102,7 +104,7 @@ export async function generateMetadata() {
     },
     twitter: {
       card: "summary_large_image",
-      title: "Schedule Your ENT Consultation in Delhi – Dr.(Prof.) Dhirendra Singh Kushwah",
+      title: "Book ENT Appointment in Delhi | Dr. D.S. Kushwah",
       description:
         "Book your appointment with Delhi’s trusted ENT specialist. Clinics in CR Park, Jasola & Arjun Nagar. Call +91-9311449825 now.",
     },
@@ -231,7 +233,7 @@ export default async function ContactPage() {
         "telephone": "+91-9311449825",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Near RSM Tiraha, Front of Pari Farm House, Muradabad Road",
+          "streetAddress": "Near RSM Tiraha, Front of Pari Farm House, Moradabad Road",
           "addressLocality": "Dhampur",
           "addressRegion": "Uttar Pradesh",
           "postalCode": "246761",

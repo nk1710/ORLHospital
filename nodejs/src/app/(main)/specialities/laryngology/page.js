@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -9,7 +10,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Laryngology Surgeon in Delhi | Voice & Throat Specialist - Dr. Dhirendra Singh Kushwah",
+      "Laryngologist in Delhi: Voice & Throat | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, an ENT surgeon in Delhi specializing in laryngology. Expert care for voice disorders, throat problems, vocal cord surgery, and swallowing issues with advanced treatment. Book your consultation today.",
@@ -32,6 +33,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Voice & Throat Specialist in Delhi | Laryngology Care",
       description:

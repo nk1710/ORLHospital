@@ -1,3 +1,4 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import React from 'react';
 import { DoctorImage, FaqAccordion } from "@/components/ui/custom";
@@ -726,7 +727,7 @@ export default function WeCarePage() {
                         <div className="relative">
                             <div className="absolute -inset-4 bg-teal-500/10 rounded-[40px] rotate-3" />
                             <DoctorImage
-                                src="images/dherendra_patient.png"
+                                src="images/dherendra_patient.webp"
                                 alt="Dr. Dhirendra Singh Kushwah – ENT Specialist"
                                 className="relative rounded-[32px] shadow-2xl"
                             />
@@ -763,6 +764,7 @@ export default function WeCarePage() {
                     </div>
                 </div>
             </section>
+        <PageSchema path="/conditions/we-care" name="ENT Care" parent={{ name: "Conditions", path: "/conditions" }} faqs={faqItems} />
         <ConsultSection topic="weCare" withForm />
     </div>
     );

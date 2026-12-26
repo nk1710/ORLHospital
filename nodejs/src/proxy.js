@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 import { verifyJWT } from "./lib/auth/jwt";
+import { RETIRED_BLOGS } from "./data/retiredBlogs";
 //import { getPool } from "./lib/db";
 
 export async function proxy(request) {
@@ -33,7 +34,8 @@ export async function proxy(request) {
     "/facilities.html": "/facilities",
     "/condition.html": "/conditions/ear-hearing",
     "/ent-and-gynae-clinic.html": "/",
-    "/blog.html": "/blog",
+    "/blog.html": "/featuredblog",
+    "/blog": "/featuredblog",
     "/gallery.html": "/gallery",
     "/contact.html": "/contact",
     "/ear.html": "/specialities/otology",
@@ -72,6 +74,12 @@ export async function proxy(request) {
     "/blog/best-ent-doctor-cr-park-south-delhi-2885": "/location/cr-park",
     "/blog/microscopic-stapedotomy-for-otosclerosis-delhi-0107": "/blog/microscopic-stapedotomy-for-otosclerosis-delhi"
   };
+
+  // Object.hasOwn: a path like /blog/constructor must not match a built-in key
+  const blogSlug = path.startsWith("/blog/") ? path.slice(6).replace(/\/+$/, "") : "";
+  if (Object.hasOwn(RETIRED_BLOGS, blogSlug)) {
+    return NextResponse.redirect(new URL(RETIRED_BLOGS[blogSlug], request.url), 301);
+  }
 
   if (REDIRECT_MAP[path]) {
     return NextResponse.redirect(

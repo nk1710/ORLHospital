@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import Link from "next/link";
 import {
   Briefcase,
@@ -29,6 +30,7 @@ export async function generateMetadata() {
       canonical: url,
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title: "Careers at ORL International Hospitals | Dr. Dhirendra Singh Kushwah",
       description:
         "Build your healthcare career in advanced Otorhinolaryngology, micro-ear surgery, and audiology.",

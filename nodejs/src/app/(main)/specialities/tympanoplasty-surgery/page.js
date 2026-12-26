@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
@@ -14,7 +15,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Tympanoplasty Surgeon in Delhi | Eardrum Repair Specialist - Dr. Dhirendra Singh Kushwah",
+      "Tympanoplasty Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, experienced ENT surgeon in Delhi for tympanoplasty and eardrum repair. Treatment for perforated eardrum, chronic ear discharge, hearing loss and recurrent ear infections.",
@@ -51,6 +52,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Tympanoplasty Surgeon in Delhi | Eardrum Repair Specialist",
       description:
@@ -90,7 +92,7 @@ export default async function DepartmentPage() {
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
         name:
-          "Tympanoplasty Surgeon in Delhi | Eardrum Repair Specialist - Dr. Dhirendra Singh Kushwah",
+          "Tympanoplasty Surgeon in Delhi | Dr. D.S. Kushwah",
         description:
           "Information about tympanoplasty surgery, eardrum perforation, symptoms, diagnosis, treatment, recovery and when to consult an ENT surgeon.",
         medicalAudience: {

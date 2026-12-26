@@ -1,6 +1,9 @@
 // /lib/blog.js
 import { getPool } from "./db";
 import fallbackBlogs from "../../data/blogs.json";
+import { RETIRED_BLOGS } from "../data/retiredBlogs";
+
+const isLive = (post) => !Object.hasOwn(RETIRED_BLOGS, post.slug);
 
 export async function getAllBlogs() {
   try {
@@ -10,12 +13,12 @@ export async function getAllBlogs() {
       ["published"]
     );
     if (rows && rows.length > 0) {
-      return rows;
+      return rows.filter(isLive);
     }
   } catch (error) {
     console.error("DB Error in getAllBlogs:", error?.message);
   }
-  return fallbackBlogs || [];
+  return (fallbackBlogs || []).filter(isLive);
 }
 
 // Posts shorter than this are too thin to rank for a medical topic. They stay

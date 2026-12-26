@@ -1,15 +1,18 @@
+import PageSchema from "@/components/seo/PageSchema";
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import React from 'react';
 import Link from 'next/link';
 import { MapPin, Phone, Clock, Stethoscope, Navigation, CheckCircle2, ShieldCheck, Calendar } from 'lucide-react';
 import Locations from '@/components/home/components/Locations/Locations';
 
 export const metadata = {
-  title: "ENT Hospital & Clinic Branches in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
+  title: "Our ENT Hospital & Clinic Branches | Dr. D.S. Kushwah",
   description: "Visit Dr. (Prof.) Dhirendra Singh Kushwah across 5 premier ENT hospital & clinic centers: Jasola Vihar, CR Park, Arjun Nagar (Safdarjung), Palwal & Dhampur. Book OPD consultation.",
   alternates: {
     canonical: "https://www.drdhirendrasinghkushwah.com/our-branches",
   },
   openGraph: {
+    images: SHARE_IMAGES,
     title: "ENT Hospital & Clinic Centers in Delhi NCR | Dr. Kushwah",
     description: "State-of-the-art ENT surgical facilities and OPD consultation clinics across South Delhi, Haryana & UP.",
     url: "https://www.drdhirendrasinghkushwah.com/our-branches",
@@ -20,6 +23,7 @@ export default function OurBranchesPage() {
   return (
     <div className="branches-page min-h-screen bg-slate-50/50">
       
+      <PageSchema path="/our-branches" name="Our Branches" type="CollectionPage" />
       {/* Hero Banner */}
       <section
         className="relative text-white py-16 px-4 sm:px-6 border-b border-slate-800"

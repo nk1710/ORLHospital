@@ -1,10 +1,11 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import SurgeryCostPage from "@/components/ui/SurgeryCostPage";
 
 export const metadata = {
   title: "Cochlear Implant Cost in India | Dr. D.S. Kushwah",
   description: "What decides the cost of a cochlear implant in India: device, surgery, speech therapy and insurance. Ask for an estimate in Delhi: +91-9311449825.",
   alternates: { canonical: "https://www.drdhirendrasinghkushwah.com/surgery/cochlear-implant-cost-india" },
-  openGraph: { title: "Cochlear Implant Cost in India | Dr. D.S. Kushwah", description: "What decides the cost of a cochlear implant in India: device, surgery, speech therapy and insurance. Ask for an estimate in Delhi: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/cochlear-implant-cost-india", type: "website" },
+  openGraph: { images: SHARE_IMAGES, title: "Cochlear Implant Cost in India | Dr. D.S. Kushwah", description: "What decides the cost of a cochlear implant in India: device, surgery, speech therapy and insurance. Ask for an estimate in Delhi: +91-9311449825.", url: "https://www.drdhirendrasinghkushwah.com/surgery/cochlear-implant-cost-india", type: "website" },
 };
 
 const content = {

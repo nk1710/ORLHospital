@@ -1,3 +1,5 @@
+import PageSchema from "@/components/seo/PageSchema";
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
@@ -5,7 +7,7 @@ import "./HearingLoss.css";
 
 export const metadata = {
   title:
-    "Hearing Loss Treatment in Delhi | Dr. (Prof.) Dhirendra Singh Kushwah",
+    "Hearing Loss Treatment in Delhi | Dr. D.S. Kushwah",
   description:
     "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) for hearing loss treatment in Delhi. Expert care for eardrum perforation, stitchless tympanoplasty, tinnitus & cochlear implants. Call +91-9311449825.",
   keywords: [
@@ -24,8 +26,9 @@ export const metadata = {
     canonical: "https://www.drdhirendrasinghkushwah.com/conditions/hearingloss",
   },
   openGraph: {
+    images: SHARE_IMAGES,
     title:
-      "Hearing Loss Treatment in Delhi | Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Hearing Loss Treatment in Delhi | Dr. D.S. Kushwah",
     description:
       "Advanced medical & stitchless surgical care for hearing loss, eardrum holes, and tinnitus by Senior ENT Surgeon Dr. (Prof.) Dhirendra Singh Kushwah.",
     url: "https://www.drdhirendrasinghkushwah.com/conditions/hearingloss",
@@ -79,7 +82,7 @@ export default function HearingLossPage() {
                   Book a Hearing Consultation
                 </Link>
 
-                <Link href="/about" className="secondary-btn">
+                <Link href="/about/drdhirendrasinghkushwah" className="secondary-btn">
                   Meet Dr.(Prof.) Dhirendra Singh Kushwah
                 </Link>
 
@@ -1414,7 +1417,7 @@ export default function HearingLossPage() {
               <div className="doctor-actions">
 
                 <Link
-                  href="/about"
+                  href="/about/drdhirendrasinghkushwah"
                   className="secondary-btn"
                 >
                   About Dr.(Prof.) Dhirendra Singh Kushwah
@@ -1838,6 +1841,7 @@ export default function HearingLossPage() {
         <PatientCareFinder />
       </div>
 
+    <PageSchema path="/conditions/hearingloss" name="Hearing Loss" condition="Hearing Loss" parent={{ name: "Conditions", path: "/conditions" }} />
     <ConsultSection topic="hearingloss" withForm />
     </main>
   );

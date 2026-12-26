@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ContactForm from "@/components/forms/ContactForm";
 import Link from "next/link";
 import PatientCareFinder from "@/components/home/components/PatientCareFinder/PatientCareFinder";
@@ -6,7 +7,7 @@ export async function generateMetadata() {
   return {
     title: "ENT Doctor in Dhampur, UP | Dr. Dhirendra Singh Kushwah",
     description:
-      "Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon near RSM Tiraha, Muradabad Road, Dhampur. Expert care for sinus, ear, hearing, nose, throat and vertigo conditions.",
+      "Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon near RSM Tiraha, Moradabad Road, Dhampur. Expert care for sinus, ear, hearing, nose, throat and vertigo conditions.",
     keywords: [
       "ENT specialist in Dhampur",
       "ENT doctor in Dhampur",
@@ -18,8 +19,8 @@ export async function generateMetadata() {
       "ENT specialist near RSM Tiraha Dhampur",
       "ENT doctor near RSM Tiraha Dhampur",
       "ENT surgeon near RSM Tiraha",
-      "ENT specialist on Muradabad Road Dhampur",
-      "ENT doctor on Muradabad Road Dhampur",
+      "ENT specialist on Moradabad Road Dhampur",
+      "ENT doctor on Moradabad Road Dhampur",
       "ENT clinic near Pari Farm House Dhampur",
       "ENT specialist near Pari Farm House",
       "ENT doctor near Pari Farm House Dhampur",
@@ -46,6 +47,7 @@ export async function generateMetadata() {
         "https://www.drdhirendrasinghkushwah.com/location/dhampur",
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "ENT Surgeon in Dhampur, UP | Dr. Dhirendra Singh Kushwah",
       description:
@@ -67,7 +69,7 @@ const faqs = [
   {
     question: "Where is the ENT clinic in Dhampur?",
     answer:
-      "The Dhampur clinic is located near RSM Tiraha, in front of Pari Farm House, on Muradabad Road, Dhampur, Uttar Pradesh – 246761.",
+      "The Dhampur clinic is located near RSM Tiraha, in front of Pari Farm House, on Moradabad Road, Dhampur, Uttar Pradesh – 246761.",
   },
   {
     question: "What ENT problems can be treated in Dhampur?",
@@ -142,7 +144,7 @@ const schemaData = {
       address: {
         "@type": "PostalAddress",
         streetAddress:
-          "Near RSM Tiraha, Front of Pari Farm House, Muradabad Road",
+          "Near RSM Tiraha, Front of Pari Farm House, Moradabad Road",
         addressLocality: "Dhampur",
         addressRegion: "Uttar Pradesh",
         postalCode: "246761",
@@ -151,7 +153,7 @@ const schemaData = {
       areaServed: [
         "Dhampur",
         "RSM Tiraha",
-        "Muradabad Road",
+        "Moradabad Road",
         "Seohara",
         "Nagina",
         "Afzalgarh",
@@ -214,7 +216,7 @@ function DhampurAddress() {
           <div className="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden min-h-[450px]">
             <iframe
               title="ENT Clinic Dhampur Location"
-              src="https://maps.google.com/maps?q=RSM+Tiraha+Pari+Farm+House+Muradabad+Road+Dhampur+Uttar+Pradesh+246761&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=RSM+Tiraha+Pari+Farm+House+Moradabad+Road+Dhampur+Uttar+Pradesh+246761&t=&z=15&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="100%"
               style={{
@@ -248,7 +250,7 @@ function DhampurAddress() {
                   <br />
                   Front of Pari Farm House,
                   <br />
-                  Muradabad Road,
+                  Moradabad Road,
                   <br />
                   Dhampur, Uttar Pradesh – 246761
                 </p>
@@ -290,7 +292,7 @@ function DhampurAddress() {
             </div>
 
             <a
-              href="https://www.google.com/maps/dir/?api=1&destination=Near+RSM+Tiraha,+Front+of+Pari+Farm+House,+Muradabad+Road,+Dhampur,+Uttar+Pradesh+246761"
+              href="https://www.google.com/maps/dir/?api=1&destination=Near+RSM+Tiraha,+Front+of+Pari+Farm+House,+Moradabad+Road,+Dhampur,+Uttar+Pradesh+246761"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center mt-8 px-6 py-3 rounded-xl bg-teal-500 hover:bg-teal-400 text-white font-semibold transition"
@@ -340,7 +342,7 @@ export default async function DhampurLocationPage() {
 
             <p className="mt-4 text-slate-400 max-w-3xl leading-7">
               The clinic is conveniently located near RSM Tiraha, in front of
-              Pari Farm House, on Muradabad Road, Dhampur.
+              Pari Farm House, on Moradabad Road, Dhampur.
             </p>
 
             <div className="flex flex-wrap gap-4 mt-8">
@@ -631,12 +633,12 @@ export default async function DhampurLocationPage() {
             </span>
 
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-3">
-              ENT Specialist Near RSM Tiraha & Muradabad Road, Dhampur
+              ENT Specialist Near RSM Tiraha & Moradabad Road, Dhampur
             </h2>
 
             <p className="mt-5 text-slate-600 leading-8">
               Patients searching for an ENT specialist near RSM Tiraha,
-              an ENT doctor on Muradabad Road or an ENT clinic near Pari
+              an ENT doctor on Moradabad Road or an ENT clinic near Pari
               Farm House can contact the Dhampur clinic for appointment
               information.
             </p>
@@ -654,7 +656,7 @@ export default async function DhampurLocationPage() {
               {[
                 "Dhampur",
                 "RSM Tiraha",
-                "Muradabad Road",
+                "Moradabad Road",
                 "Pari Farm House",
                 "Seohara",
                 "Nagina",
@@ -713,7 +715,7 @@ export default async function DhampurLocationPage() {
                     Location:
                   </strong>{" "}
                   Near RSM Tiraha, Front of Pari Farm House,
-                  Muradabad Road, Dhampur
+                  Moradabad Road, Dhampur
                 </p>
 
                 <p>

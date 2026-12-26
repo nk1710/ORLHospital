@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import React from 'react';
 import {
   Ear, Headphones, ShieldAlert, Award, Calendar,
@@ -11,7 +12,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "ENT Conditions Diagnosis & Advanced Treatments | Dr.(Prof.) Dhirendra Singh Kushwah Delhi",
+      "ENT Conditions We Treat in Delhi | Dr. D.S. Kushwah",
     description:
       "Suffering from hearing loss, ear infections, sinus pressure, sleep apnea, or voice disorders? Consult Dr.(Prof.) Dhirendra Singh Kushwah, senior ENT surgeon in New Delhi. Comprehensive care for children and adults.",
     keywords: [
@@ -28,6 +29,7 @@ export async function generateMetadata() {
       canonical: url,
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title: "ENT Conditions & Treatments | Dr.(Prof.) Dhirendra Singh Kushwah",
       description:
         "Comprehensive diagnosis and evidence-based treatments for ear, nose, throat, and balance conditions across Delhi NCR.",
@@ -65,7 +67,7 @@ export default async function EarHearingPage() {
     "physician": {
       "@type": "Physician",
       "name": "Dr.(Prof.) Dhirendra Singh kushwah",
-      "image": "https://www.drdhirendrasinghkushwah.com/images/dherendra_patient.png",
+      "image": "https://www.drdhirendrasinghkushwah.com/images/dherendra_patient.webp",
       "medicalSpecialty": "Otology",
       "description": "Senior ENT and otology specialist in New Delhi with over 25 years of experience. Over 700 cochlear and auditory brainstem implant recipients under his care."
     }
@@ -277,7 +279,7 @@ export default async function EarHearingPage() {
           </div>
           <div className="order-1 lg:order-2">
             <DoctorImage
-              src="images/dherendra_patient.png"
+              src="images/dherendra_patient.webp"
               alt="Dr.(Prof.) Dhirendra Singh kushwah examining a patient"
               className="rounded-[40px] shadow-2xl"
             />

@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import DoctorImage from './about'
 import { FaqAccordion } from './faq-accordion'
 import { Facebook, Instagram, Linkedin, Phone, X, Youtube, Mail } from "lucide-react";
@@ -6,7 +7,7 @@ export async function generateMetadata() {
   const url = "https://www.drdhirendrasinghkushwah.com/about/drdhirendrasinghkushwah"
 
   return {
-    title: "Dr. (Prof.) Dhirendra Singh Kushwah | ENT Surgeon in Delhi NCR (25+ Yrs Exp)",
+    title: "Dr. (Prof.) Dhirendra Singh Kushwah | ENT Surgeon in Delhi",
     description:
       "Dr.(Prof.) Dhirendra Singh Kushwah is a distinguished Senior Consultant ENT Specialist and Skull Base Surgeon in Delhi with 25+ years of experience. Head of ENT Department at ORL International Group of Hospitals. Expert in Cochlear Implants, FESS, and Skull Base Surgery.",
     keywords: [
@@ -26,6 +27,7 @@ export async function generateMetadata() {
     authors: [{ name: "Dr. Dhirendra Singh Kushwah" }],
     alternates: { canonical: url },
     openGraph: {
+      images: SHARE_IMAGES,
       title: "Dr. (Prof.) Dhirendra Singh Kushwah | ENT Surgeon in Delhi NCR",
       description:
         "25+ years of expertise in ENT care, cochlear implants, and advanced surgeries. Head of ENT at ORL International Group of Hospitals, Delhi.",
@@ -444,7 +446,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <DoctorImage
-              src="../images/dherendra_patient.png"
+              src="../images/dherendra_patient.webp"
               alt="Dr. Dhirendra Singh Kushwah – ENT Specialist"
             />
             <div className="flex flex-col gap-4">

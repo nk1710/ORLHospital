@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -10,7 +11,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Head and Neck Surgeon in Delhi NCR | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp), Head and Neck Surgeon in Delhi NCR. Specialized care for thyroid, salivary gland tumors, airway & reconstructive ENT surgery. Call +91-9311449825.",
@@ -33,8 +34,9 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
-        "Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
+        "Head and Neck Surgeon in Delhi NCR | Dr. D.S. Kushwah",
       description:
         "Expert surgical care for thyroid, head & neck tumors, salivary gland disease & reconstruction by Dr. (Prof.) Dhirendra Singh Kushwah.",
       url: url,
@@ -46,7 +48,7 @@ export async function generateMetadata() {
     twitter: {
       card: "summary_large_image",
       title:
-        "Head and Neck Surgeon in Delhi NCR | Dr. (Prof.) Dhirendra Singh Kushwah",
+        "Head and Neck Surgeon in Delhi NCR | Dr. D.S. Kushwah",
       description:
         "Advanced ENT surgery for thyroid, salivary & head-neck conditions by Dr. (Prof.) Dhirendra Singh Kushwah.",
     },

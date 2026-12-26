@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ChoosingDoctor from "@/components/seo/ChoosingDoctor";
 import Link from "next/link";
 import ContactForm from "@/components/forms/ContactForm";
@@ -126,6 +127,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "ENT Doctor in CR Park, South Delhi | Dr. D.S. Kushwah",
 

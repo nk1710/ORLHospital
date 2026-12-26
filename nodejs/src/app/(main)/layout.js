@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import { Barlow, Gilda_Display, Inter, Cormorant_Garamond } from "next/font/google";
 import "@/app/globals.css";
 
@@ -41,6 +42,8 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata = {
+  openGraph: { images: SHARE_IMAGES, locale: "en_IN", type: "website" },
+  twitter: { card: "summary_large_image" },
   icons: {
     icon: [
       { url: "/favicon.ico" },

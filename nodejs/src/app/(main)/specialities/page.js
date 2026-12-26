@@ -21,7 +21,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Advanced ENT Specialities & Surgical Care | Dr.(Prof.) Dhirendra Singh Kushwah Delhi",
+      "ENT Specialities & Surgery in Delhi | Dr. D.S. Kushwah",
     description:
       "Explore comprehensive super-speciality ENT surgical care by Dr.(Prof.) Dhirendra Singh Kushwah (25+ yrs exp). Expert Cochlear Implants, Micro-Ear Surgery, FESS Sinus Surgery, Rhinoplasty, Pediatric ENT & Skull Base Surgery across Delhi NCR.",
     keywords: [

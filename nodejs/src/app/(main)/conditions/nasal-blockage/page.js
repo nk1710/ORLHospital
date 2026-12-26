@@ -1,3 +1,4 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import {
@@ -16,7 +17,7 @@ import {
 
 export const metadata = {
   title:
-    "Nasal Blockage: Causes, Symptoms & Treatment | ENT Specialist in Delhi",
+    "Nasal Blockage Treatment in Delhi | Dr. D.S. Kushwah",
   description:
     "Learn about nasal blockage, common causes, symptoms, diagnosis and treatment options. Consult Dr. Dhirendra Singh Kushwah, experienced ENT specialist and surgeon in Delhi.",
   alternates: {
@@ -725,6 +726,7 @@ export default function NasalBlockagePage() {
         </div>
       </section>
 
+    <PageSchema path="/conditions/nasal-blockage" name="Nasal Blockage" condition="Nasal Blockage" parent={{ name: "Conditions", path: "/conditions" }} faqs={faqs} />
     <ConsultSection topic="nasalBlockage" withForm />
     </main>
   );

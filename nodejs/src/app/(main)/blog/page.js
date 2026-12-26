@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -26,6 +27,7 @@ export async function generateMetadata() {
       canonical: "https://www.drdhirendrasinghkushwah.com/blog",
     },
     openGraph: {
+      images: SHARE_IMAGES,
       title: "ENT Doctor Blog in India | Dr. Dhirendra Singh kushwah",
       description:
         "Explore ENT health insights and advice from Dr. Dhirendra Singh kushwah, an ENT specialist in Delhi, India. Stay informed about treatments, surgeries, and patient care.",

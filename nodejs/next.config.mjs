@@ -134,7 +134,7 @@ const nextConfig = {
       },
       {
         source: "/blog.html",
-        destination: "/blog",
+        destination: "/featuredblog",
         permanent: true,
       },
       {

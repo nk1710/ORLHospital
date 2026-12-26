@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -10,7 +11,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery - Dr. Dhirendra Singh Kushwah",
+      "Ossiculoplasty Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, experienced ENT surgeon in Delhi for ossiculoplasty and middle-ear hearing reconstruction. Treatment for conductive hearing loss, damaged ear bones, chronic ear disease and hearing problems.",
@@ -47,6 +48,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery",
       description:
@@ -86,7 +88,7 @@ export default async function DepartmentPage() {
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
         name:
-          "Ossiculoplasty Surgeon in Delhi | Hearing Reconstruction Surgery - Dr. Dhirendra Singh Kushwah",
+          "Ossiculoplasty Surgeon in Delhi | Dr. D.S. Kushwah",
         description:
           "Patient information about ossiculoplasty, ossicular chain reconstruction, conductive hearing loss, diagnosis, treatment, recovery and ENT consultation.",
         about: {

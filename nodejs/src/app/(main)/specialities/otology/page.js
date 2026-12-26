@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 
 import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
@@ -10,7 +11,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Otology Surgeon in India | Ear Specialist in Delhi - Dr. Dhirendra Singh Kushwah",
+      "Otologist & Ear Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, an otology surgeon in Delhi with 25+ years of experience in treating hearing loss, ear infections, cochlear implants, and complex ear disorders. Book your appointment today.",
@@ -33,6 +34,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Otology (Ear) Specialist | Dr. Dhirendra Singh Kushwah",
       description:

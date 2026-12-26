@@ -77,7 +77,7 @@ const conditionGroups = [
       { name: 'Cervical Lymphadenopathy (Neck Lumps)', href: '/specialities/head-neck-surgery' },
       { name: 'Facial Nerve Paralysis & Decompression', href: '/specialities/otology' },
       { name: 'Complex Paediatric Airway Conditions', href: '/specialities/pediatric-ent' },
-      { name: 'Tracheostomy Care & Management', href: '/conditions/head-neck' },
+      { name: 'Tracheostomy Care & Management', href: '/specialities/head-neck-surgery' },
     ],
   },
 ];

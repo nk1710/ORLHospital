@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
@@ -9,7 +10,7 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Pediatric ENT Specialists in Delhi | Child Ear, Nose & Throat Care - Dr. Dhirendra Singh Kushwah",
+      "Pediatric ENT Specialist in Delhi | Dr. D.S. Kushwah",
 
     description:
       "Consult Dr. Dhirendra Singh Kushwah, Pediatric ENT specialist in Delhi. Expert care for children with ear infections, tonsillitis, adenoids, hearing problems, and sinus issues. Schedule an appointment today.",
@@ -32,6 +33,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Pediatric ENT Specialists in Delhi | Child ENT Care",
       description:

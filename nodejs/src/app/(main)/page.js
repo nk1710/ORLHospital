@@ -393,7 +393,7 @@ export default async function Home() {
         "telephone": "+91-9311449825",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Near RSM Tiraha, Front of Pari Farm House, Muradabad Road",
+          "streetAddress": "Near RSM Tiraha, Front of Pari Farm House, Moradabad Road",
           "addressLocality": "Dhampur",
           "addressRegion": "Uttar Pradesh",
           "postalCode": "246761",

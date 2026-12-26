@@ -1,3 +1,4 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import React from "react";
 import { FaqAccordion } from "@/components/ui/custom";
@@ -18,7 +19,7 @@ import {
 
 export const metadata = {
     title:
-        "Allergies & Allergic Rhinitis: Symptoms, Causes, Types & Treatment | Dr.(Prof.) Dhirendra Singh Kushwah",
+        "Nasal Allergy Treatment in Delhi | Dr. D.S. Kushwah",
     description:
         "Learn about allergies and allergic rhinitis, including symptoms, causes, common triggers, diagnosis, treatment and prevention. Know when to see an ENT specialist for persistent nasal allergy symptoms in Delhi.",
     alternates: {
@@ -1066,6 +1067,7 @@ animal dander.
                 </div>
             </section>
 
+        <PageSchema path="/conditions/allergies" name="Allergic Rhinitis" condition="Allergic Rhinitis" parent={{ name: "Conditions", path: "/conditions" }} faqs={faqItems} />
         <ConsultSection topic="allergies" withForm />
     </main>
     );

@@ -1,3 +1,4 @@
+import { SHARE_IMAGES } from "@/lib/seo-image";
 import ConsultSection from "@/components/seo/ConsultSection";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
 import MedicalReviewBadge from "@/components/ui/MedicalReviewBadge";
@@ -25,10 +26,10 @@ export async function generateMetadata() {
 
   return {
     title:
-      "Tonsillectomy Surgeon in Delhi | Coblation Plasma Specialist - Dr. (Prof.) Dhirendra Singh Kushwah",
+      "Tonsillectomy Surgeon in Delhi | Dr. D.S. Kushwah",
 
     description:
-      "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) in Delhi for Coblation Plasma Tonsillectomy. Minimal pain, zero bleeding, rapid 48-hr recovery, 100% cashless mediclaim.",
+      "Consult Dr. (Prof.) Dhirendra Singh Kushwah (25+ Yrs Exp) in Delhi for Coblation Plasma Tonsillectomy. Who needs it, how it is done, recovery and risks explained.",
 
     keywords: [
       "Tonsillectomy Surgeon in Delhi",
@@ -62,6 +63,7 @@ export async function generateMetadata() {
     },
 
     openGraph: {
+      images: SHARE_IMAGES,
       title:
         "Tonsillectomy Surgeon in Delhi | Tonsil Removal Specialist",
       description:

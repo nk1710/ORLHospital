@@ -3,7 +3,7 @@ import SurgeryLeadDesk from "@/components/ui/SurgeryLeadDesk";
 import { ShieldCheck, CheckCircle2, FileText, ArrowRight, Award, Stethoscope, Sparkles } from "lucide-react";
 
 export const metadata = {
-  title: "ENT Surgery Cost in Delhi | Cashless Mediclaim Packages | Dr. Dhirendra Singh Kushwah",
+  title: "ENT Surgery Cost in Delhi | Dr. D.S. Kushwah",
   description:
     "Explore transparent ENT surgery costs in Delhi for Tympanoplasty, FESS Sinus, Septoplasty, Tonsillectomy & Cochlear Implants. 100% Cashless Mediclaim, 0% EMI & same-day discharge with Dr. (Prof.) Dhirendra Singh Kushwah.",
   keywords: [

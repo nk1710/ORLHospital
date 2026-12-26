@@ -1,3 +1,4 @@
+import PageSchema from "@/components/seo/PageSchema";
 import ConsultSection from "@/components/seo/ConsultSection";
 import Link from "next/link";
 import "./EarInfections.css";
@@ -49,7 +50,7 @@ export default function EarInfectionsPage() {
                   Book an ENT Consultation
                 </Link>
 
-                <Link href="/about" className="secondary-btn">
+                <Link href="/about/drdhirendrasinghkushwah" className="secondary-btn">
                   Meet Dr.(Prof.) Dhirendra Singh Kushwah
                 </Link>
               </div>
@@ -637,7 +638,7 @@ export default function EarInfectionsPage() {
               <div className="doctor-actions">
 
                 <Link
-                  href="/about"
+                  href="/about/drdhirendrasinghkushwah"
                   className="secondary-btn"
                 >
                   About Dr.(Prof.) Dhirendra Singh Kushwah
@@ -900,6 +901,7 @@ export default function EarInfectionsPage() {
         </div>
       </section>
 
+    <PageSchema path="/conditions/ear-infections" name="Ear Infection" condition="Ear Infection" parent={{ name: "Conditions", path: "/conditions" }} />
     <ConsultSection topic="earInfections" withForm />
     </main>
   );
