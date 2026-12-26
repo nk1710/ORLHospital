@@ -8,6 +8,7 @@ const content = {
   description:
     "Ringing or buzzing in the ear? Learn tinnitus causes, tests and treatment. ENT clinics in Jasola, CR Park and Arjun Nagar, South Delhi. Video consultation across India.",
   h1: "Tinnitus Treatment in Delhi: Help for Ringing in the Ears",
+  hero: "ringing-in-the-ear",
   lead: [
     "Tinnitus is a sound you hear in one or both ears, or in the head, when nothing outside is making it. It may be a ringing, buzzing, hissing, humming or whistling sound.",
     "It is a symptom, not a disease. The first step is an ear examination and a hearing test to look for the cause. Some causes, such as ear wax, are simple to treat. When the sound stays, there are good ways to make it less troublesome.",
@@ -17,14 +18,20 @@ const content = {
       heading: "What does tinnitus sound like?",
       intro: "Describing the sound helps your doctor decide which tests you need.",
       cards: [
-        ["Ringing or whistling", "A steady high-pitched sound, often linked with hearing loss from age or loud noise. It is usually most noticeable in a quiet room."],
-        ["Buzzing, humming or hissing", "This may come and go. Wax, fluid behind the eardrum or an inner-ear problem can all cause it."],
-        ["Heartbeat in the ear", "A whooshing or thumping sound in time with your pulse is called pulsatile tinnitus. It always needs a medical check."],
-        ["Clicking", "Quick clicks can come from small muscles in the middle ear or palate, or from the jaw joint."],
+        ["Ringing or whistling", "A steady high-pitched sound, often linked with hearing loss from age or loud noise. It is usually most noticeable in a quiet room.", "tinnitus-ringing"],
+        ["Buzzing, humming or hissing", "This may come and go. Wax, fluid behind the eardrum or an inner-ear problem can all cause it.", "tinnitus-buzzing"],
+        ["Heartbeat in the ear", "A whooshing or thumping sound in time with your pulse is called pulsatile tinnitus. It always needs a medical check.", "tinnitus-heartbeat"],
+        ["Clicking", "Quick clicks can come from small muscles in the middle ear or palate, or from the jaw joint.", "tinnitus-clicking"],
       ],
     },
     {
       heading: "What causes ringing in the ears?",
+      figures: {
+        cols: 1,
+        items: [
+          ["tinnitus-inside-the-ear", "What happens inside the ear", "Often the fine cells of the inner ear are damaged by age or loud noise. The brain then gets less sound from the ear and can create a sound of its own."],
+        ],
+      },
       intro: "Many people have more than one cause. In some, no single cause is found even after proper tests.",
       cards: [
         ["Hearing loss", "This is the most common link. Hearing can be reduced even if you have not noticed it."],

@@ -14,6 +14,7 @@ const content = {
   title: "Thyroid & Neck Lump Doctor in Delhi | Dr. D.S. Kushwah",
   description: "Found a lump in the neck or a thyroid nodule? Learn the causes, ultrasound and FNAC tests, and when surgery is needed. ENT clinics in Jasola, CR Park, Arjun Nagar.",
   h1: "Thyroid Swelling and Neck Lump: Tests and Treatment in Delhi",
+  hero: "thyroid-nodule-in-neck",
   lead: [
     "A lump in the neck is common, and most are not cancer. It may be a swollen lymph node, a thyroid nodule, a salivary gland swelling or a cyst.",
     "A lump that lasts more than three weeks should be examined, even if it does not hurt."
@@ -21,6 +22,12 @@ const content = {
   sections: [
     {
       heading: "Common causes of a neck lump",
+      figures: {
+        cols: 1,
+        items: [
+          ["where-neck-lumps-appear", "Where is the lump?", "The place gives the doctor a clue, but it does not prove the cause. Any lump that lasts more than three weeks needs a check."],
+        ],
+      },
       cards: [
         [
           "Lymph nodes",
@@ -46,6 +53,13 @@ const content = {
     },
     {
       heading: "Which tests are needed?",
+      figures: {
+        cols: 2,
+        items: [
+          ["neck-ultrasound", "Ultrasound", "A smooth probe slides over the neck. It uses sound waves, not X-rays."],
+          ["neck-lump-fnac-needle-test", "Needle test (FNAC)", "A thin needle takes a few cells, which are checked under a microscope."],
+        ],
+      },
       list: [
         "Examination of the neck, mouth, throat and voice box.",
         "Ultrasound of the neck, usually the first scan.",

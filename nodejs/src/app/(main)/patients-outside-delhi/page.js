@@ -6,6 +6,7 @@ const content = {
   title: "ENT Doctor in India: Online Consultation & Surgery in Delhi",
   description: "Live outside Delhi? How to get an online ENT consultation, share reports, plan surgery in Delhi and arrange follow-up with Dr. Dhirendra Singh Kushwah.",
   h1: "ENT Consultation and Surgery for Patients Across India",
+  hero: "online-ent-consultation",
   lead: [
     "You do not have to travel to Delhi just to find out whether you need to. Patients from any state can start with a video consultation and share their reports.",
     "If an examination or surgery in Delhi would help, the team will help you plan the visit. If a doctor near you can treat the problem, you will be told so."

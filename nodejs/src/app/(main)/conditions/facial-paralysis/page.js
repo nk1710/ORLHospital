@@ -14,6 +14,7 @@ const content = {
   title: "Facial Paralysis Treatment in Delhi | Bell's Palsy",
   description: "Sudden weakness on one side of the face? Know how to spot a stroke, what Bell's palsy is, and why early treatment matters. ENT clinics in South Delhi.",
   h1: "Facial Paralysis and Bell's Palsy Treatment in Delhi",
+  hero: "facial-paralysis-signs",
   lead: [
     "Sudden weakness of the face can be a stroke. If the face droops with arm or leg weakness, trouble speaking, confusion or loss of balance, call 112 at once.",
     "When the facial nerve alone is affected, the most common cause is Bell's palsy. Early treatment, ideally within 72 hours, gives a better chance of full recovery."
@@ -21,6 +22,12 @@ const content = {
   sections: [
     {
       heading: "Signs of facial nerve weakness",
+      figures: {
+        cols: 1,
+        items: [
+          ["bells-palsy-or-stroke", "Bell's palsy or stroke?", "Both can make the mouth droop. Only a doctor can tell them apart safely, so treat any sudden facial weakness as an emergency until a stroke has been ruled out."],
+        ],
+      },
       list: [
         "One side of the face droops, and the smile is uneven.",
         "The eye does not close fully, and may be dry or watery.",
@@ -32,6 +39,12 @@ const content = {
     },
     {
       heading: "What causes facial paralysis?",
+      figures: {
+        cols: 1,
+        items: [
+          ["facial-nerve-path-bells-palsy", "Why the face stops moving", "The facial nerve carries messages from the brain to the forehead, eye, cheek and mouth. In Bell's palsy it swells inside a narrow bony canal near the ear, so the messages do not get through."],
+        ],
+      },
       intro: "The facial nerve passes through the ear bone and the parotid gland, so an ear examination is important.",
       cards: [
         [
@@ -57,6 +70,23 @@ const content = {
       ]
     },
     {
+      heading: "Facial nerve grades 1 to 6 (House-Brackmann scale)",
+      figures: {
+        cols: 3,
+        compact: true,
+        items: [
+          ["facial-nerve-grade-1", "Grade 1: Normal", "Both sides move equally."],
+          ["facial-nerve-grade-2", "Grade 2: Mild", "Slight weakness, seen only on a close look. The eye closes easily."],
+          ["facial-nerve-grade-3", "Grade 3: Moderate", "The difference is clear, but the eye still closes fully with effort."],
+          ["facial-nerve-grade-4", "Grade 4: Moderately severe", "The eye does not close fully and the forehead does not move."],
+          ["facial-nerve-grade-5", "Grade 5: Severe", "Only a slight flicker of movement. The face is uneven even at rest."],
+          ["facial-nerve-grade-6", "Grade 6: Total", "No movement on the weak side."],
+        ],
+      },
+      intro: "Doctors use this scale to record how weak the face is and to follow recovery. The pictures show a person closing the eyes and raising the eyebrows. The shaded side is the weak side.",
+      outro: "Your doctor decides the grade after an examination. People with milder weakness are more likely to recover fully."
+    },
+    {
       heading: "How is facial paralysis treated?",
       cards: [
         [
@@ -68,23 +98,38 @@ const content = {
           "This is used for Ramsay Hunt syndrome and may be added in severe cases."
         ],
         [
-          "Eye care",
-          "Lubricating drops by day, and ointment with the eye taped shut at night, protect the cornea."
-        ],
-        [
-          "Facial exercises",
-          "A trained therapist can guide gentle exercises. Strong electrical stimulation is not routinely advised."
-        ],
-        [
           "Surgery",
           "It is needed only for some causes, such as cholesteatoma, injury or a tumour, or for lasting weakness."
         ]
       ],
       outro: "Most people with Bell's palsy start to improve within a few weeks, and many recover fully in three to six months. If there is no improvement by three months, more tests are needed."
+    },
+    {
+      heading: "Eye care and facial exercises",
+      intro: "The weak eye cannot blink or close well, so it needs protection until the nerve recovers.",
+      figures: {
+        cols: 3,
+        items: [
+          ["eye-drops-for-facial-paralysis", "Eye drops by day", "Lubricating drops keep the eye moist."],
+          ["tape-the-eye-shut-at-night", "Eye taped shut at night", "Ointment goes in first. Then the eye is closed and held with soft medical tape to protect the cornea."],
+          ["facial-exercises-with-mirror", "Gentle exercises", "Small, slow movements in front of a mirror, as shown by a trained therapist. Strong electrical stimulation is not routinely advised."],
+        ],
+      },
     }
   ],
   warning: {
     heading: "When is facial weakness an emergency?",
+    figures: {
+      title: "Signs of a stroke",
+      cols: 4,
+      compact: true,
+      items: [
+        ["stroke-sign-face-droops", "Face droops", "One side of the face or mouth falls."],
+        ["stroke-sign-arm-weakness", "Arm is weak", "One arm drifts down when both are raised."],
+        ["stroke-sign-speech-trouble", "Speech is unclear", "Words are slurred or mixed up."],
+        ["call-112-ambulance", "Call 112", "Do not wait for it to pass. Note the time it started."],
+      ],
+    },
     intro: "Call 112 or go to the nearest hospital immediately for:",
     list: [
       "Weakness or numbness of an arm or leg.",

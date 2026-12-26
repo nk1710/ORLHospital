@@ -13,6 +13,7 @@ const content = {
   title: "Nosebleed Treatment in Delhi | Nose Bleeding ENT Doctor",
   description: "How to stop a nosebleed, common causes, and when nose bleeding is an emergency. ENT clinics in Jasola, CR Park and Arjun Nagar, South Delhi.",
   h1: "Nosebleed (Epistaxis): First Aid and Treatment in Delhi",
+  hero: "nosebleed-first-aid",
   lead: [
     "Most nosebleeds come from small vessels at the front of the nose and stop with simple first aid.",
     "See an ENT doctor if bleeding keeps coming back. Heavy bleeding, or bleeding that does not stop with firm pressure, needs emergency care."
@@ -20,10 +21,17 @@ const content = {
   sections: [
     {
       heading: "How to stop a nosebleed",
+      intro: "This first aid is also called Trotter's method. It works for most nosebleeds.",
+      figures: {
+        cols: 4,
+        items: [
+          ["nosebleed-step-1-lean-forward", "1. Sit up and lean forward", "Blood comes out of the nose and does not go into the throat. Do not lie down."],
+          ["nosebleed-step-2-pinch-soft-part", "2. Pinch the soft part", "Press firmly with finger and thumb, just below the bone."],
+          ["nosebleed-step-3-breathe-through-mouth", "3. Breathe through the mouth", "Keep pressing for 10 to 15 minutes. Do not let go to check."],
+          ["nosebleed-do-not-tilt-head-back", "Do not tilt the head back", "Blood can run into the throat and cause choking or vomiting."],
+        ],
+      },
       list: [
-        "Sit up and lean slightly forward. Do not lie down or tilt your head back.",
-        "Pinch the soft part of the nose, just below the bone, firmly with finger and thumb.",
-        "Hold for 10 to 15 minutes without letting go to check. Breathe through your mouth.",
         "Spit out any blood instead of swallowing it.",
         "A cold pack on the nose may help, but pressure matters most.",
         "After it stops, do not blow or pick the nose, lift heavy weights or take very hot drinks for the rest of the day."
@@ -31,6 +39,12 @@ const content = {
     },
     {
       heading: "Why does the nose bleed?",
+      figures: {
+        cols: 1,
+        items: [
+          ["where-nosebleeds-start", "Where the blood comes from", "Most nosebleeds start at the front of the nose, in a spot called Little's area where several small vessels meet. Bleeding from the back of the nose is less common, but it is heavier and needs hospital care."],
+        ],
+      },
       cards: [
         [
           "Dry air",
@@ -60,19 +74,18 @@ const content = {
     },
     {
       heading: "What can an ENT doctor do for repeated nosebleeds?",
+      figures: {
+        cols: 2,
+        items: [
+          ["nosebleed-cautery", "Cautery", "After the nose is numbed, the vessel that bleeds is sealed with a chemical or a small electrical tip."],
+          ["nosebleed-nasal-packing", "Nasal packing", "A soft pack presses on the vessel while the bleeding is active."],
+        ],
+      },
       intro: "The nose is examined first to find the bleeding point.",
       cards: [
         [
           "Moisturising treatment",
           "Saline and a suitable ointment heal a dry, cracked lining."
-        ],
-        [
-          "Cautery",
-          "A visible vessel is sealed with a chemical or a small electrical tip after numbing the nose."
-        ],
-        [
-          "Packing",
-          "A soft pack puts pressure on the vessel when bleeding is active."
         ],
         [
           "Tests and surgery",

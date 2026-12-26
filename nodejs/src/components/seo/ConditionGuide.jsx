@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FaqAccordion } from "@/components/ui/custom";
 import AsideAppointmentForm from "@/components/ui/AsideAppointmentForm";
 import ClinicalBreadcrumbs from "@/components/ui/ClinicalBreadcrumbs";
+import { DIAGRAMS } from "@/data/entDiagrams";
 import { CLINICS } from "./clinics";
 import styles from "./ConditionGuide.module.css";
 
@@ -11,6 +12,7 @@ import styles from "./ConditionGuide.module.css";
 const SITE = "https://www.drdhirendrasinghkushwah.com";
 const PHONE = "tel:+919311449825";
 const WHATSAPP = "https://wa.me/919311449825";
+const ART = "/images/ent-diagrams";
 
 export function conditionMetadata({ path, title, description }) {
   const url = `${SITE}${path}`;
@@ -29,11 +31,45 @@ export function conditionMetadata({ path, title, description }) {
   };
 }
 
+// Animated diagram. Visitors who switch off motion get "#still", a motionless view of the same file.
+function Diagram({ name, eager = false }) {
+  const { w, h, alt } = DIAGRAMS[name];
+  const src = `${ART}/${name}.svg`;
+  return (
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcSet={`${src}#still`} />
+      <img src={src} width={w} height={h} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" />
+    </picture>
+  );
+}
+
+// items: [diagram, heading, text]. "compact" keeps two pictures side by side on phones,
+// "wide" lines a row of two up with the cards below it.
+function Figures({ title, cols = 1, compact = false, wide = false, items }) {
+  return (
+    <>
+      {title && <h3 className={styles.figuresTitle}>{title}</h3>}
+      <div className={`${styles.figures} ${styles[`cols${cols}`]} ${compact ? styles.compact : ""} ${wide ? styles.wide : ""}`}>
+        {items.map(([name, heading, text]) => (
+          <figure key={name} className={styles.figure}>
+            <Diagram name={name} />
+            <figcaption>
+              <strong>{heading}</strong>
+              {text && <span>{text}</span>}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </>
+  );
+}
+
 function Cards({ items }) {
   return (
-    <ul className={styles.grid}>
-      {items.map(([title, text]) => (
-        <li key={title} className={styles.card}>
+    <ul className={`${styles.grid} ${items.length === 4 ? styles.grid4 : ""}`}>
+      {items.map(([title, text, diagram]) => (
+        <li key={title} className={`${styles.card} ${diagram ? styles.pictured : ""}`}>
+          {diagram && <Diagram name={diagram} />}
           <h3>{title}</h3>
           <p>{text}</p>
         </li>
@@ -43,8 +79,15 @@ function Cards({ items }) {
 }
 
 export default function ConditionGuide({ content }) {
-  const { path, name, condition, h1, lead, sections, warning, local, india, faqs, related } = content;
+  const { path, name, condition, h1, hero, lead, sections, warning, local, india, faqs, related } = content;
   const url = `${SITE}${path}`;
+  const diagrams = [
+    hero,
+    ...[...sections, warning].flatMap(({ figures, cards }) => [
+      ...(figures?.items ?? []).map(([diagram]) => diagram),
+      ...(cards ?? []).map(([, , diagram]) => diagram),
+    ]),
+  ].filter(Boolean);
 
   const schema = {
     "@context": "https://schema.org",
@@ -56,6 +99,7 @@ export default function ConditionGuide({ content }) {
         name: h1,
         description: content.description,
         inLanguage: "en-IN",
+        ...(diagrams.length && { image: diagrams.map((diagram) => `${SITE}${ART}/${diagram}.svg`) }),
         ...(condition && { about: { "@type": "MedicalCondition", ...condition } }),
         publisher: { "@id": `${SITE}/#physician` },
       },
@@ -84,22 +128,32 @@ export default function ConditionGuide({ content }) {
               { label: name, href: path },
             ]}
           />
-          <h1>{h1}</h1>
-          {lead.map((text) => (
-            <p key={text} className={styles.lead}>{text}</p>
-          ))}
-          <div className={styles.actions}>
-            <a className={styles.primary} href={PHONE}>Call +91-9311449825</a>
-            <a className={styles.secondary} href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+          <div className={styles.heroGrid}>
+            <div>
+              <h1>{h1}</h1>
+              {lead.map((text) => (
+                <p key={text} className={styles.lead}>{text}</p>
+              ))}
+              <div className={styles.actions}>
+                <a className={styles.primary} href={PHONE}>Call +91-9311449825</a>
+                <a className={styles.secondary} href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+              </div>
+            </div>
+            {hero && (
+              <div className={styles.heroArt}>
+                <Diagram name={hero} eager />
+              </div>
+            )}
           </div>
         </div>
       </header>
 
-      {sections.map(({ heading, intro, cards, list, outro }, index) => (
+      {sections.map(({ heading, intro, figures, cards, list, outro }, index) => (
         <section key={heading} className={`${styles.section} ${index % 2 ? styles.tint : ""}`}>
           <div className={styles.wrap}>
             <h2>{heading}</h2>
             {intro && <p className={styles.intro}>{intro}</p>}
+            {figures && <Figures {...figures} wide={Boolean(cards)} />}
             {cards && <Cards items={cards} />}
             {list && (
               <ul className={styles.list}>
@@ -116,6 +170,7 @@ export default function ConditionGuide({ content }) {
           <div className={styles.warning}>
             <h2>{warning.heading}</h2>
             <p className={styles.intro}>{warning.intro}</p>
+            {warning.figures && <Figures {...warning.figures} />}
             <ul className={styles.list}>
               {warning.list.map((item) => <li key={item}>{item}</li>)}
             </ul>

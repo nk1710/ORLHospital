@@ -13,6 +13,7 @@ const content = {
   title: "Adenoids Treatment in Delhi | Child ENT Doctor",
   description: "Child snoring, breathing through the mouth or often having ear trouble? Learn adenoid symptoms, medicines and surgery. ENT clinics in Jasola, CR Park, Arjun Nagar.",
   h1: "Adenoids in Children: Symptoms and Treatment in Delhi",
+  hero: "child-mouth-breathing-snoring",
   lead: [
     "Adenoids are a small pad of tissue behind the nose. They help fight germs in early childhood and usually shrink by the teenage years.",
     "When they become too large, they block the nose and can affect sleep, hearing and growth. Many children improve with time or medicine. Some need surgery."
@@ -20,6 +21,13 @@ const content = {
   sections: [
     {
       heading: "Signs of enlarged adenoids",
+      figures: {
+        cols: 2,
+        items: [
+          ["adenoids-normal", "Normal adenoids", "There is space behind the nose, so air passes freely."],
+          ["adenoids-enlarged", "Enlarged adenoids", "The space is blocked, so the child breathes through the mouth and snores."],
+        ],
+      },
       list: [
         "Breathing through the mouth, day and night.",
         "Snoring, restless sleep or pauses in breathing.",
@@ -31,12 +39,14 @@ const content = {
     },
     {
       heading: "How are adenoids checked?",
+      figures: {
+        cols: 1,
+        items: [
+          ["adenoid-nasal-endoscopy", "What nasal endoscopy shows", "A thin camera goes in through the nostril and shows the adenoids at the back of the nose. The doctor can see how much of the space is blocked. Many children manage it with gentle preparation."],
+        ],
+      },
       intro: "Adenoids cannot be seen by simply looking in the mouth.",
       cards: [
-        [
-          "Nasal endoscopy",
-          "A thin camera shows the size of the adenoids. Many children manage it with gentle preparation."
-        ],
         [
           "X-ray",
           "A side-view X-ray of the neck may be used when endoscopy is not possible."

@@ -8,6 +8,7 @@ const content = {
   description:
     "Blocked ear or dull hearing? Ear wax removal and ear cleaning by an ENT doctor in Jasola, CR Park and Arjun Nagar, South Delhi. Know the safe methods and what to avoid.",
   h1: "Ear Wax Removal and Ear Cleaning in Delhi",
+  hero: "ear-wax-blockage",
   lead: [
     "Ear wax is normal. It protects the skin of the ear canal and usually moves out by itself, so most people never need their ears cleaned.",
     "Wax needs treatment when it blocks the ear, causes symptoms, or stops the doctor from seeing the eardrum. An ENT doctor can look inside, confirm that wax is the real problem, and remove it safely.",
@@ -30,22 +31,27 @@ const content = {
       heading: "How does an ENT doctor remove ear wax?",
       intro: "The method depends on how hard the wax is, the shape of your ear canal and the condition of the eardrum.",
       cards: [
-        ["Softening drops", "Hard wax may need drops for a few days first. Sometimes this is all that is needed."],
-        ["Suction", "A fine suction tube draws out the wax while the doctor looks through a microscope or endoscope. No water is used. You will hear a loud hissing sound."],
-        ["Instruments", "Small hooks, loops or forceps lift out solid pieces of wax under direct vision."],
-        ["Ear irrigation", "Body-temperature water washes out soft wax. It is avoided if you have a hole in the eardrum, a grommet, past ear surgery or an active infection."],
+        ["Softening drops", "Hard wax may need drops for a few days first. Sometimes this is all that is needed.", "ear-wax-softening-drops"],
+        ["Suction", "A fine suction tube draws out the wax while the doctor looks through a microscope or endoscope. No water is used. You will hear a loud hissing sound.", "ear-wax-suction"],
+        ["Instruments", "Small hooks, loops or forceps lift out solid pieces of wax under direct vision.", "ear-wax-instrument-removal"],
+        ["Ear irrigation", "Body-temperature water washes out soft wax. It is avoided if you have a hole in the eardrum, a grommet, past ear surgery or an active infection.", "ear-irrigation"],
       ],
       outro: "Removal is usually done in the OPD and often takes only a few minutes. You may feel pressure, noise or brief discomfort. Tell the doctor if it hurts. Very hard wax may need a second visit.",
     },
     {
       heading: "Ear cleaning at home: what is safe and what is not",
+      figures: {
+        cols: 2,
+        items: [
+          ["cotton-bud-pushes-ear-wax-deeper", "Not safe: cotton buds or pins", "They push wax deeper and can injure the canal or eardrum. Keys, hairpins and matchsticks are just as risky."],
+          ["clean-only-the-outer-ear", "Safe: a damp cloth outside", "Wipe only the outer ear. The canal does not need daily cleaning, and nothing should go into it."],
+        ],
+      },
       cards: [
-        ["Do not use cotton buds or pins", "They push wax deeper and can injure the canal or eardrum. Keys, hairpins and matchsticks are just as risky."],
         ["Avoid ear candles", "They do not remove wax and can cause burns."],
         ["Avoid roadside ear cleaning", "Unclean tools and poor light can lead to infection or a torn eardrum."],
         ["Be careful with camera ear picks", "Home cameras with metal or plastic tips can still scratch the ear if your hand slips."],
         ["Drops can help some people", "A few drops of olive oil or a pharmacy wax softener may help. Do not use drops if you have ear pain, discharge, a grommet, past ear surgery or a possible hole in the eardrum."],
-        ["Clean only the outside", "Wipe the outer ear with a damp cloth. The canal does not need daily cleaning."],
       ],
     },
     {

@@ -14,6 +14,7 @@ const content = {
   title: "Loss of Smell Treatment in Delhi | Anosmia ENT Doctor",
   description: "Lost your smell after a cold, COVID, allergy or injury? Learn causes, tests and smell training. ENT clinics in Jasola, CR Park and Arjun Nagar, South Delhi.",
   h1: "Loss of Smell (Anosmia): Causes and Treatment in Delhi",
+  hero: "loss-of-smell",
   lead: [
     "Smell can fade or disappear after a cold or COVID, with sinus disease or polyps, or after a head injury. Food then seems tasteless, because much of flavour comes from smell.",
     "Recovery depends on the cause. It is worth getting checked if smell has not returned within a few weeks."
@@ -21,6 +22,14 @@ const content = {
   sections: [
     {
       heading: "Why have I lost my sense of smell?",
+      figures: {
+        cols: 3,
+        items: [
+          ["smell-normal", "Normal smell", "Scent rises to the smell nerve at the top of the nose. The nerve sends a signal to the brain."],
+          ["smell-blocked-by-swelling-or-polyps", "Blocked nose", "Swelling or polyps stop scent from reaching the nerve."],
+          ["smell-nerve-damaged", "Damaged nerve", "A virus or head injury can harm the nerve itself, so recovery is slower."],
+        ],
+      },
       cards: [
         [
           "Viral infection",
@@ -55,6 +64,17 @@ const content = {
     },
     {
       heading: "Treatment for loss of smell",
+      figures: {
+        title: "Smell training: sniff each one for about 20 seconds, twice a day",
+        cols: 4,
+        compact: true,
+        items: [
+          ["smell-training-rose", "Rose"],
+          ["smell-training-lemon", "Lemon"],
+          ["smell-training-clove", "Clove"],
+          ["smell-training-eucalyptus", "Eucalyptus"],
+        ],
+      },
       cards: [
         [
           "Treat the nose",

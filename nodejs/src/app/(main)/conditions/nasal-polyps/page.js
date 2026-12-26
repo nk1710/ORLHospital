@@ -13,6 +13,7 @@ const content = {
   title: "Nasal Polyps Treatment in Delhi | Dr. D.S. Kushwah",
   description: "Blocked nose and loss of smell? Learn about nasal polyp symptoms, sprays, FESS surgery and recurrence. ENT clinics in Jasola, CR Park and Arjun Nagar, South Delhi.",
   h1: "Nasal Polyps Treatment in Delhi",
+  hero: "nasal-polyps",
   lead: [
     "Nasal polyps are soft, pale swellings that grow from the lining of the nose and sinuses. They are usually not cancer.",
     "They form because of long-term inflammation. Medicines control many cases, and surgery helps when medicines are not enough. Polyps can return, so long-term care matters."
@@ -52,6 +53,14 @@ const content = {
     },
     {
       heading: "Tests for nasal polyps",
+      figures: {
+        title: "What the doctor sees through the endoscope",
+        cols: 2,
+        items: [
+          ["endoscope-view-healthy-nose", "Healthy nose", "The doctor sees an open passage."],
+          ["endoscope-view-nasal-polyps", "Nose with polyps", "Pale, shiny swellings fill the passage."],
+        ],
+      },
       list: [
         "Nasal endoscopy to see the size and position of the polyps.",
         "CT scan of the sinuses, mainly before surgery or when the diagnosis is unclear.",
@@ -61,6 +70,12 @@ const content = {
     },
     {
       heading: "Treatment: medicines, FESS and follow-up",
+      figures: {
+        cols: 1,
+        items: [
+          ["fess-endoscopic-sinus-surgery", "How FESS works", "A thin camera and small instruments go in through the nostril, so there is no cut on the face. The polyps are removed and the sinus openings are widened so that sprays can reach them."],
+        ],
+      },
       cards: [
         [
           "Steroid sprays and rinses",
@@ -72,7 +87,7 @@ const content = {
         ],
         [
           "FESS surgery",
-          "Endoscopic sinus surgery removes polyps through the nostrils and opens the sinuses so sprays can reach them."
+          "Endoscopic sinus surgery is considered when medicines are not enough. The picture above shows how it is done."
         ],
         [
           "Injections (biologics)",

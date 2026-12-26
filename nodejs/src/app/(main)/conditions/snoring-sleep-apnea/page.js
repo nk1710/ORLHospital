@@ -8,6 +8,7 @@ const content = {
   description:
     "Loud snoring, choking at night or daytime sleepiness? Learn about sleep apnea tests, CPAP and surgery. ENT clinics in Jasola, CR Park and Arjun Nagar, South Delhi.",
   h1: "Snoring and Sleep Apnea Treatment in Delhi",
+  hero: "snoring-at-night",
   lead: [
     "Snoring happens when air passes through a narrow part of the nose or throat and makes the soft tissues vibrate. Many people snore now and then, and it is often harmless.",
     "Loud snoring on most nights, with pauses in breathing, gasping or daytime sleepiness, can be a sign of obstructive sleep apnea (OSA). OSA needs proper testing because untreated disease is linked with high blood pressure, heart problems and road accidents.",
@@ -15,6 +16,14 @@ const content = {
   sections: [
     {
       heading: "Is it simple snoring or sleep apnea?",
+      figures: {
+        cols: 3,
+        items: [
+          ["airway-normal-breathing", "Normal breathing", "The throat stays open and air moves quietly."],
+          ["airway-snoring", "Snoring", "The throat is narrow. The soft palate vibrates and makes the sound."],
+          ["airway-sleep-apnea", "Sleep apnea", "The throat closes, breathing stops for some seconds and oxygen can fall."],
+        ],
+      },
       intro: "You cannot tell from the sound alone. These signs make sleep apnea more likely, and a bed partner often notices them first.",
       list: [
         "Loud snoring on most nights.",
@@ -48,11 +57,17 @@ const content = {
     },
     {
       heading: "What are the treatment options for snoring and sleep apnea?",
+      figures: {
+        cols: 2,
+        items: [
+          ["sleep-on-your-side", "Sleeping on the side", "The tongue falls back less, so the throat stays more open. This helps some people."],
+          ["cpap-machine", "CPAP machine", "CPAP gently pushes air through a mask to keep the throat open. It is the standard treatment for moderate and severe sleep apnea."],
+        ],
+      },
       intro: "The right choice depends on the sleep study, the place of blockage and your general health. Many people need a combination.",
       cards: [
         ["Lifestyle changes", "Losing weight if needed, avoiding alcohol in the evening, stopping smoking and sleeping on your side can all help."],
         ["Treating the nose", "Medicines for allergy, or surgery for a bent septum or polyps, can improve airflow and make CPAP easier to use. Nasal treatment alone does not usually cure sleep apnea."],
-        ["CPAP machine", "CPAP gently pushes air through a mask to keep the throat open. It is the standard treatment for moderate and severe sleep apnea."],
         ["Oral appliance", "A custom device made by a trained dentist holds the lower jaw forward. It can suit snoring and mild to moderate sleep apnea."],
         ["Surgery", "Options include surgery on the tonsils, palate, tongue base or nose. It is considered for selected patients, often when CPAP has not worked or there is a clear blockage. Results vary, so a repeat sleep study is usually advised."],
       ],
