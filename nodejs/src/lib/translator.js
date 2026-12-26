@@ -815,3 +815,12 @@ export function getStoredLanguage() {
   } catch (e) {}
   return "en";
 }
+
+/**
+ * Language the site is shown in: the Google Translate cookie first, then the saved choice
+ */
+export function getActiveLanguage() {
+  if (typeof document === "undefined") return "en";
+  const code = document.cookie.match(/googtrans=\/en\/([a-z]{2})/i)?.[1];
+  return LANGUAGES.some((l) => l.code === code) ? code : getStoredLanguage();
+}

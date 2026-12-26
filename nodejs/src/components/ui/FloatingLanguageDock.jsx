@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { Globe, ChevronUp, Check, X } from "lucide-react";
-import { LANGUAGES, applyLanguage, getStoredLanguage } from "@/lib/translator";
+import { LANGUAGES, getActiveLanguage } from "@/lib/translator";
 
 export default function FloatingLanguageDock() {
   const [isOpen, setIsOpen] = useState(false);
@@ -11,20 +11,9 @@ export default function FloatingLanguageDock() {
 
   // Initialize from cookie or storage on mount and sync with translation engine
   useEffect(() => {
-    let activeLang = "en";
-    try {
-      const match = document.cookie.match(/googtrans=\/en\/([a-z]{2})/i);
-      if (match && match[1] && LANGUAGES.some((l) => l.code === match[1])) {
-        activeLang = match[1];
-      } else {
-        const saved = localStorage.getItem("orl_preferred_lang") || getStoredLanguage();
-        if (saved && LANGUAGES.some((l) => l.code === saved)) {
-          activeLang = saved;
-        }
-      }
-    } catch (e) {}
+    const activeLang = getActiveLanguage();
 
-    if (activeLang && activeLang !== "en") {
+    if (activeLang !== "en") {
       setCurrentLang(activeLang);
       if (["ar", "ur", "fa"].includes(activeLang)) {
         document.documentElement.dir = "rtl";

@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { ChevronRight, Home } from "lucide-react";
+import MenuWord from "./MenuWord";
 
 export default function ClinicalBreadcrumbs({ items = [] }) {
   if (!items || items.length === 0) return null;
@@ -63,7 +64,7 @@ export default function ClinicalBreadcrumbs({ items = [] }) {
                     href={item.href}
                     className="text-slate-600 hover:text-teal-700 transition"
                   >
-                    {item.label}
+                    <MenuWord text={item.label} />
                   </Link>
                 )}
                 {!isLast && (

@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, Phone, Calendar } from "lucide-react";
 import { CONDITION_GROUPS, SPECIALITIES } from "@/data/constants";
 import AppointmentModal from "@/components/ui/AppointmentModal";
+import MenuWord from "@/components/ui/MenuWord";
 import "../home/components/Navbar/Navbar.css";
 
 const Navbar = () => {
@@ -183,7 +184,7 @@ const Navbar = () => {
                 aria-haspopup="true"
                 aria-expanded={activeDesktopDropdown === "conditions"}
               >
-                <span>Conditions</span>
+                <MenuWord text="Conditions" />
                 <ChevronDown
                   size={14}
                   className={`transition-transform duration-200 ${
@@ -200,7 +201,7 @@ const Navbar = () => {
                   <div className="nav-condition-groups">
                     {CONDITION_GROUPS.map(({ title, links }) => (
                       <div key={title}>
-                        <p className="nav-condition-title">{title}</p>
+                        <p className="nav-condition-title"><MenuWord text={title} /></p>
                         {links.map(({ href, label }) => (
                           <Link
                             key={href}
@@ -220,7 +221,7 @@ const Navbar = () => {
                       onClick={() => setActiveDesktopDropdown(null)}
                       className="block px-3.5 py-2 text-sm font-semibold text-teal-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
                     >
-                      View All Conditions &rarr;
+                      <MenuWord text="View All Conditions →" />
                     </Link>
                     <Link
                       href="/patients-outside-delhi"
@@ -542,14 +543,14 @@ const Navbar = () => {
                 onClick={() => toggleMobileDropdown("conditions")}
                 className="w-full flex items-center justify-between px-3 py-2 text-base font-semibold text-slate-800"
               >
-                <span>Conditions We Treat</span>
+                <MenuWord text="Conditions We Treat" />
                 <ChevronDown size={18} className={`transition-transform ${mobileDropdowns.conditions ? "rotate-180" : ""}`} />
               </button>
               {mobileDropdowns.conditions && (
                 <div className="pl-4 space-y-1.5 mt-1 border-l-2 border-teal-100 ml-3">
                   {CONDITION_GROUPS.map(({ title, links }) => (
                     <div key={title} className="space-y-1.5">
-                      <p className="nav-condition-title">{title}</p>
+                      <p className="nav-condition-title"><MenuWord text={title} /></p>
                       {links.map(({ href, label }) => (
                         <Link key={href} href={href} onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
                           {label}
