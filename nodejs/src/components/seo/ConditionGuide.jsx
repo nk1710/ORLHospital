@@ -142,6 +142,9 @@ export default function ConditionGuide({ content }) {
             {hero && (
               <div className={styles.heroArt}>
                 <Diagram name={hero} eager />
+                <p className={styles.artNote}>
+                  Illustrations on this page are AI-generated, simplified and for education only.
+                </p>
               </div>
             )}
           </div>

@@ -3,12 +3,14 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, Phone, Calendar } from "lucide-react";
-import { SPECIALITIES } from "@/data/constants";
+import { CONDITION_GROUPS, SPECIALITIES } from "@/data/constants";
 import AppointmentModal from "@/components/ui/AppointmentModal";
 import "../home/components/Navbar/Navbar.css";
 
 const Navbar = () => {
+  const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileDropdowns, setMobileDropdowns] = useState({
     about: false,
@@ -79,7 +81,7 @@ const Navbar = () => {
     <>
       <AppointmentModal open={appointmentOpen} onClose={() => setAppointmentOpen(false)} />
 
-      <header className="nav sticky top-0 z-50 bg-white border-b border-slate-200/80 shadow-xs transition-all w-full">
+      <header className={`nav sticky top-0 z-50 bg-white border-b border-slate-200/80 shadow-xs transition-all w-full ${mobileMenuOpen ? "nav-menu-open" : ""}`}>
         <div className="nav-inner w-full max-w-[1600px] mx-auto px-3 sm:px-6 flex items-center justify-between h-16 sm:h-20">
           
           {/* Logo */}
@@ -107,7 +109,8 @@ const Navbar = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="nav-links nav-links-desktop" aria-label="Main Navigation">
+          {/* The key closes an open menu on arrival at a new page; the clicked link would otherwise keep it open */}
+          <nav key={pathname} className="nav-links nav-links-desktop" aria-label="Main Navigation">
             {/* About & Hospital Dropdown */}
             <div
               className="nav-item-dropdown relative group"
@@ -189,53 +192,44 @@ const Navbar = () => {
                 />
               </button>
               <div
-                className={`nav-dropdown-menu absolute left-0 top-full pt-1.5 w-64 z-50 ${
+                className={`nav-dropdown-menu nav-dropdown-wide absolute left-0 top-full pt-1.5 z-50 ${
                   activeDesktopDropdown === "conditions" ? "nav-dropdown-open" : ""
                 }`}
               >
                 <div className="bg-white rounded-xl shadow-xl border border-slate-100 p-2">
-                  <Link
-                    href="/conditions/ear-hearing"
-                    onClick={() => setActiveDesktopDropdown(null)}
-                    className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
-                  >
-                    Ear &amp; Hearing Care
-                  </Link>
-                  <Link
-                    href="/conditions/nose-sinus"
-                    onClick={() => setActiveDesktopDropdown(null)}
-                    className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
-                  >
-                    Nose, Sinus &amp; Allergy
-                  </Link>
-                  <Link
-                    href="/conditions/voice-throat-disorders-treatment-delhi"
-                    onClick={() => setActiveDesktopDropdown(null)}
-                    className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
-                  >
-                    Throat &amp; Voice Disorders
-                  </Link>
-                  <Link
-                    href="/conditions/vertigo"
-                    onClick={() => setActiveDesktopDropdown(null)}
-                    className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
-                  >
-                    Vertigo &amp; Balance Clinic
-                  </Link>
-                  <Link
-                    href="/conditions/paediatric-ent"
-                    onClick={() => setActiveDesktopDropdown(null)}
-                    className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
-                  >
-                    Pediatric ENT Care
-                  </Link>
-                  <Link
-                    href="/conditions/we-care"
-                    onClick={() => setActiveDesktopDropdown(null)}
-                    className="block px-3.5 py-2 text-sm font-semibold text-teal-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg border-t border-slate-100 mt-1 transition-colors"
-                  >
-                    View All Conditions &rarr;
-                  </Link>
+                  <div className="nav-condition-groups">
+                    {CONDITION_GROUPS.map(({ title, links }) => (
+                      <div key={title}>
+                        <p className="nav-condition-title">{title}</p>
+                        {links.map(({ href, label }) => (
+                          <Link
+                            key={href}
+                            href={href}
+                            onClick={() => setActiveDesktopDropdown(null)}
+                            className="block px-3.5 py-2 text-sm text-slate-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
+                          >
+                            {label}
+                          </Link>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                  <div className="nav-condition-more">
+                    <Link
+                      href="/conditions/we-care"
+                      onClick={() => setActiveDesktopDropdown(null)}
+                      className="block px-3.5 py-2 text-sm font-semibold text-teal-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
+                    >
+                      View All Conditions &rarr;
+                    </Link>
+                    <Link
+                      href="/patients-outside-delhi"
+                      onClick={() => setActiveDesktopDropdown(null)}
+                      className="block px-3.5 py-2 text-sm font-semibold text-teal-700 hover:bg-teal-50 hover:text-teal-800 rounded-lg transition-colors"
+                    >
+                      Patients Outside Delhi
+                    </Link>
+                  </div>
                 </div>
               </div>
             </div>
@@ -553,20 +547,18 @@ const Navbar = () => {
               </button>
               {mobileDropdowns.conditions && (
                 <div className="pl-4 space-y-1.5 mt-1 border-l-2 border-teal-100 ml-3">
-                  <Link href="/conditions/ear-hearing" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Ear &amp; Hearing
-                  </Link>
-                  <Link href="/conditions/nose-sinus" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Nose &amp; Sinus
-                  </Link>
-                  <Link href="/conditions/voice-throat-disorders-treatment-delhi" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Voice &amp; Throat
-                  </Link>
-                  <Link href="/conditions/vertigo" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Vertigo &amp; Balance Clinic
-                  </Link>
-                  <Link href="/conditions/paediatric-ent" onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
-                    Paediatric ENT
+                  {CONDITION_GROUPS.map(({ title, links }) => (
+                    <div key={title} className="space-y-1.5">
+                      <p className="nav-condition-title">{title}</p>
+                      {links.map(({ href, label }) => (
+                        <Link key={href} href={href} onClick={closeMobileMenu} className="block py-1.5 text-sm text-slate-600">
+                          {label}
+                        </Link>
+                      ))}
+                    </div>
+                  ))}
+                  <Link href="/patients-outside-delhi" onClick={closeMobileMenu} className="block py-1.5 text-sm font-semibold text-teal-700">
+                    Patients Outside Delhi
                   </Link>
                 </div>
               )}

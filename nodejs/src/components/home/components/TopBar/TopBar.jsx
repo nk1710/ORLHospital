@@ -7,7 +7,7 @@ const TopBar = () => (
     <div className="w-full max-w-7xl mx-auto flex items-center justify-between gap-2">
       
       {/* Contact & Hours Info */}
-      <div className="flex items-center gap-2.5 sm:gap-4 lg:gap-6 shrink min-w-0">
+      <div className="topbar-info">
         <a
           href="tel:+919311449825"
           className="flex items-center gap-1.5 text-teal-400 font-bold hover:text-teal-300 transition-colors shrink-0"
@@ -17,17 +17,17 @@ const TopBar = () => (
           <span className="tracking-tight text-xs sm:text-xs">+91-9311449825</span>
         </a>
 
-        <div className="hidden md:flex items-center gap-1.5 text-slate-300 text-xs">
+        <div className="topbar-places items-center gap-1.5 text-slate-300 text-xs">
           <MapPin size={12} className="text-slate-400 shrink-0" />
-          <span className="truncate">Jasola &middot; CR Park &middot; Safdarjung &middot; Palwal &middot; Dhampur</span>
+          <span>Jasola &middot; CR Park &middot; Safdarjung &middot; Palwal &middot; Dhampur</span>
         </div>
 
-        <div className="hidden sm:flex items-center gap-1.5 text-slate-300 text-xs shrink-0">
+        <div className="topbar-hours items-center gap-1.5 text-slate-300 text-xs">
           <Clock size={12} className="text-slate-400 shrink-0" />
           <span>Jasola: 9:30 AM &ndash; 3:30 PM &middot; CR Park: 6:30 &ndash; 9:00 PM (Mon&ndash;Sat)</span>
         </div>
 
-        <div className="flex items-center gap-1.5 text-emerald-400 font-medium text-xs shrink-0">
+        <div className="topbar-opd flex items-center gap-1.5 text-emerald-400 font-medium text-xs">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
           <span className="hidden xs:inline">Same-Day OPD Available</span>
           <span className="xs:hidden">OPD Open</span>

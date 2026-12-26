@@ -15,3 +15,41 @@ export const SPECIALITIES = [
   { href: "/specialities/pediatric-ent", label: "Pediatric ENT" },
   { href: "/specialities/head-neck-surgery", label: "Head & Neck" },
 ];
+
+// "Conditions" menu in the navbar, on desktop and phone. Add a new condition page here.
+export const CONDITION_GROUPS = [
+  {
+    title: "Ear & Face",
+    links: [
+      { href: "/conditions/ear-hearing", label: "Ear & Hearing Care" },
+      { href: "/conditions/ear-wax-removal", label: "Ear Wax Removal" },
+      { href: "/conditions/tinnitus", label: "Tinnitus (Ringing in Ears)" },
+      { href: "/conditions/vertigo", label: "Vertigo & Balance Clinic" },
+      { href: "/conditions/facial-paralysis", label: "Facial Paralysis" },
+    ],
+  },
+  {
+    title: "Nose",
+    links: [
+      { href: "/conditions/nose-sinus", label: "Nose, Sinus & Allergy" },
+      { href: "/conditions/nosebleed", label: "Nosebleed" },
+      { href: "/conditions/nasal-polyps", label: "Nasal Polyps" },
+      { href: "/conditions/loss-of-smell", label: "Loss of Smell" },
+    ],
+  },
+  {
+    title: "Throat & Neck",
+    links: [
+      { href: "/conditions/voice-throat-disorders-treatment-delhi", label: "Throat & Voice Disorders" },
+      { href: "/conditions/snoring-sleep-apnea", label: "Snoring & Sleep Apnea" },
+      { href: "/conditions/thyroid-neck-lump", label: "Thyroid & Neck Lump" },
+    ],
+  },
+  {
+    title: "Children",
+    links: [
+      { href: "/conditions/paediatric-ent", label: "Pediatric ENT Care" },
+      { href: "/conditions/adenoids", label: "Adenoids" },
+    ],
+  },
+];

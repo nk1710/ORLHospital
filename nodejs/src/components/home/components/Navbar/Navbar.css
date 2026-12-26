@@ -668,8 +668,21 @@
 
   .nav-links-desktop {
     display: flex !important;
-    gap: 6px !important;
+    gap: clamp(2px, calc(2px + (100vw - 1024px) / 16), 8px) !important; /* tightest at 1024px, grows with the screen */
     align-items: center !important;
+    flex-shrink: 1 !important;
+    min-width: 0;
+  }
+
+  /* In languages with long words the labels are shortened with "...", so that the
+     appointment button is never cut off. */
+  .nav-item-dropdown,
+  .nav-drop-trigger {
+    min-width: 0;
+  }
+  .nav-drop-trigger > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .nav-mobile-group {
@@ -682,7 +695,7 @@
 
   .nav-links-desktop > a,
   .nav-links-desktop .nav-drop-trigger {
-    padding: 6px 8px !important;
+    padding: 6px !important;
     font-size: 13px !important;
     font-weight: 500 !important;
     color: #334155 !important;
@@ -711,14 +724,42 @@
 ────────────────────────────────────────────────────────── */
 @media (min-width: 1280px) {
   .nav-inner {
-    padding: 0 24px !important;
+    padding: 0 20px !important;
     gap: 16px !important;
     height: 76px !important;
   }
 
-  /* Show doctor title cleanly on >= 1280px */
+  /* Show the doctor's name. In languages with long words it gives way before the menu does. */
+  .nav-logo {
+    gap: 6px !important;
+    flex-shrink: 99 !important;
+  }
   .nav-doctor-title {
     display: flex !important;
+    flex-shrink: 1 !important;
+    min-width: 0;
+  }
+  .nav-doctor-title span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nav-links-desktop {
+    gap: clamp(2px, calc(2px + (100vw - 1280px) / 12), 8px) !important;
+  }
+
+  .nav-links-desktop > a,
+  .nav-links-desktop .nav-drop-trigger {
+    padding: 7px !important;
+  }
+}
+
+/* ──────────────────────────────────────────────────────────
+   VIEWPORT >= 1440px (room for larger links beside the doctor's name)
+────────────────────────────────────────────────────────── */
+@media (min-width: 1440px) {
+  .nav-inner {
+    padding: 0 24px !important;
   }
 
   .nav-links-desktop {
@@ -738,9 +779,9 @@
 }
 
 /* ──────────────────────────────────────────────────────────
-   VIEWPORT >= 1440px (Wide Desktop Monitors & High-Res Laptops)
+   VIEWPORT >= 1536px (Wide Desktop Monitors & High-Res Laptops)
 ────────────────────────────────────────────────────────── */
-@media (min-width: 1440px) {
+@media (min-width: 1536px) {
   .nav-inner {
     padding: 0 32px !important;
     gap: 20px !important;
@@ -782,13 +823,101 @@
     display: inline !important;
   }
 
+  /* The longer titles need a wider bar and tighter spacing */
+  .nav-inner {
+    max-width: 1680px !important;
+  }
+
   .nav-links-desktop {
-    gap: 16px !important;
+    gap: 6px !important;
   }
 
   .nav-links-desktop > a,
   .nav-links-desktop .nav-drop-trigger {
-    padding: 8px 14px !important;
-    font-size: 14.5px !important;
+    padding: 8px 10px !important;
+    font-size: 14px !important;
   }
+}
+
+/* ──────────────────────────────────────────────────────────
+   CONDITIONS MENU (grouped, two columns on desktop)
+────────────────────────────────────────────────────────── */
+.nav-dropdown-wide {
+  width: 540px;
+}
+[dir="rtl"] .nav-dropdown-wide {
+  left: auto;
+  right: 0;
+}
+.nav-condition-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 12px;
+}
+.nav-condition-title {
+  margin: 0;
+  padding: 8px 12px 2px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0f766e;
+}
+.nav-dropdown-wide a {
+  padding: 8px 12px;
+}
+.nav-dropdown-wide a:hover {
+  padding-left: 16px;
+}
+.nav-condition-more {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 12px;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid #f1f5f9;
+}
+
+/* ──────────────────────────────────────────────────────────
+   PHONE AND TABLET MENU
+   The menu scrolls by itself, so its last links can always be reached.
+────────────────────────────────────────────────────────── */
+.nav-mobile-drawer {
+  max-height: calc(100vh - 104px);
+  max-height: calc(100dvh - 104px);
+  padding-bottom: 24px;
+  overscroll-behavior: contain;
+}
+/* While the menu is open it covers the floating contact, help and language buttons (z-index 9999) */
+.nav.nav-menu-open {
+  z-index: 10000 !important;
+}
+.nav-mobile-drawer .border-l-2 {
+  padding-left: 14px;
+}
+.nav-mobile-drawer .nav-condition-title {
+  padding: 10px 0 0;
+}
+@media (max-width: 767px) {
+  .nav-inner {
+    gap: 8px !important;
+  }
+  /* Leave room for the call and WhatsApp bar */
+  .nav-mobile-drawer {
+    max-height: calc(100vh - 170px);
+    max-height: calc(100dvh - 170px);
+  }
+}
+/* A long translated "Book OPD" is shortened, so that the menu button stays on screen */
+.nav-mobile-group,
+.nav-mobile-group > button {
+  min-width: 0;
+  flex-shrink: 1;
+}
+.nav-mobile-group > button:last-child {
+  flex-shrink: 0;
+}
+.nav-mobile-group > button > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
